@@ -1215,7 +1215,7 @@
 		<text>Показать HUD</text>
 	</string>
 	<string id="kb_turn_engine">
-		<text>Запустить двигатель</text>
+		<text>Запустить/заглушить двигатель</text>
 	</string>
 	<string id="kb_cam_1">
 		<text>Вид от 1-го лица</text>
@@ -1370,5 +1370,14 @@ Default следует за NVIDIA / OTA драйвера.</text>
 
 	<string id="ui_mm_minimap">
 		<text>Миникарта</text>
+	</string>
+	<string id="ui_mm_opt_caption_gameplay_4">
+		<text>Транспорт</text>
+	</string>
+	<string id="ui_mm_car_driver_hands">
+		<text>Руки водителя на руле</text>
+	</string>
+	<string id="ui_mm_car_manual_gearbox">
+		<text>Ручная коробка передач</text>
 	</string>
 </string_table>

@@ -1190,7 +1190,7 @@
 		<text>Show HUD</text>
 	</string>
 	<string id="kb_turn_engine">
-		<text>Start engine</text>
+		<text>Start/stop engine</text>
 	</string>
 	<string id="kb_cam_1">
 		<text>First-person view</text>
@@ -1345,5 +1345,14 @@ Default follows NVIDIA / driver OTA.</text>
 
 	<string id="ui_mm_minimap">
 		<text>Minimap</text>
+	</string>
+	<string id="ui_mm_opt_caption_gameplay_4">
+		<text>Vehicles</text>
+	</string>
+	<string id="ui_mm_car_driver_hands">
+		<text>Driver's hands on the wheel</text>
+	</string>
+	<string id="ui_mm_car_manual_gearbox">
+		<text>Manual gearbox</text>
 	</string>
 </string_table>

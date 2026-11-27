@@ -151,7 +151,7 @@
 		<text>Фонарик</text>
 	</string>
 	<string id="kb_turn_engine">
-		<text>Включить</text>
+		<text>Запустить/заглушить двигатель</text>
 	</string>
 	<string id="kb_up">
 		<text>Вверх</text>

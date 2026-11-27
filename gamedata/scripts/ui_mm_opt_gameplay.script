@@ -23,6 +23,10 @@ local vid_opt_params = {
     { "minimap",            "check", 0 },
     { "weapon_bobbing",           "check", 0 },
     { "switch_slot",           "check", 0 },
+
+    { "separator",               "separator", 0, "ui_mm_opt_caption_gameplay_4" },
+    { "car_driver_hands",       "check", 0 },
+    { "car_manual_gearbox",     "check", 0 },
 }
 
 

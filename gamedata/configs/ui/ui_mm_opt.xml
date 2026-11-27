@@ -722,6 +722,22 @@
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_mouse_wheel_switch_slot" group="mm_opt_gameplay"/>
 		</check_switch_slot>
+
+		<cap_car_driver_hands x="8" y="0" width="400" height="34">
+			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_car_driver_hands</text>
+		</cap_car_driver_hands>
+		<check_car_driver_hands x="424" y="7" width="20" height="20" stretch="1">
+			<texture>ui_inGame2_checkbox</texture>
+			<options_item entry="g_car_driver_hands" group="mm_opt_gameplay"/>
+		</check_car_driver_hands>
+
+		<cap_car_manual_gearbox x="8" y="0" width="400" height="34">
+			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_car_manual_gearbox</text>
+		</cap_car_manual_gearbox>
+		<check_car_manual_gearbox x="424" y="7" width="20" height="20" stretch="1">
+			<texture>ui_inGame2_checkbox</texture>
+			<options_item entry="g_car_manual_gearbox" group="mm_opt_gameplay"/>
+		</check_car_manual_gearbox>
 	</tab_gameplay>
 
 	<tab_controls>
