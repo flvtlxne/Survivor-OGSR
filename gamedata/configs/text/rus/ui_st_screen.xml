@@ -12,6 +12,21 @@
 	<string id="car_character_use">
 		<text>Открыть дверь ($$ACTION_USE$$)\nЗавести двигатель ($$ACTION_SHOW_DETECTOR$$) </text>
 	</string>
+	<string id="car_door_open">
+		<text>Открыть дверь ($$ACTION_USE$$)</text>
+	</string>
+	<string id="car_door_close">
+		<text>Закрыть дверь ($$ACTION_USE$$)</text>
+	</string>
+	<string id="car_door_close_enter">
+		<text>Сесть в машину (удерживать $$ACTION_USE$$)\nЗакрыть дверь ($$ACTION_USE$$)</text>
+	</string>
+	<string id="car_enter_hold">
+		<text>Сесть в машину (удерживать $$ACTION_USE$$)</text>
+	</string>
+	<string id="car_trunk_use">
+		<text>Открыть багажник ($$ACTION_USE$$)</text>
+	</string>
 	<string id="character_use">
 		<text>Говорить ($$ACTION_USE$$)</text>
 	</string>
