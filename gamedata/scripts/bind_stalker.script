@@ -85,9 +85,6 @@ function actor_binder:net_spawn(data)
 	
 	-- Переспавниваем имеющиеся тачки:
 	mod_functions.reload_car1()
-	mod_functions.reload_car2()
-	mod_functions.reload_car3()
-	mod_functions.reload_car4()
 	
 	start_real_timer(1, "mod_timer_functions.lights1")
 	start_real_timer(1, "mod_timer_functions.lights2")

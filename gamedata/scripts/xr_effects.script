@@ -8686,21 +8686,6 @@ function spawn_lonl_house_car()
 xr_effects.spawn_object(actor, nil, {"veh_uaz_buhanka","lonl_house_car_spawn_point","0","45"})
 end
 
-function spawn_village_car()
-xr_effects.spawn_object(actor, nil, {"veh_zaz","village_car_spawn_point","0","45"})
---start_real_timer(2, "mod_timer_functions.mark_village_car_action")
-end
-
-function spawn_kpp_car()
-xr_effects.spawn_object(actor, nil, {"veh_niva","kpp_car_spawn_point","0","45"})
---start_real_timer(2, "mod_timer_functions.mark_kpp_car_action")
-end
-
-function spawn_workshop_car()
-xr_effects.spawn_object(actor, nil, {"veh_zil_130","workshop_car_spawn_point","0","45"})
---start_real_timer(2, "mod_timer_functions.mark_workshop_car_action")
-end
-
 
 
 function spawn_razlom_scenario_maroders()

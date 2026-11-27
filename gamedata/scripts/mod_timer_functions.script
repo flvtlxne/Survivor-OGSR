@@ -226,33 +226,6 @@ function mark_lonl_house_car_action()
    end
 end
 
-function mark_village_car_action()
-   local obj = get_story_object("car_zaz")
-   local obj_id = obj:id()
-   if obj_id then
-   text = "Запорожец"
-	level.map_add_object_spot_ser(obj_id,"alife_presentation_squad_neutral",text)
-   end
-end
-
-function mark_kpp_car_action()
-   local obj = get_story_object("car_niva")
-   local obj_id = obj:id()
-   if obj_id then
-   text = "Нива"
-	level.map_add_object_spot_ser(obj_id,"alife_presentation_squad_neutral",text)
-   end
-end
-
-function mark_workshop_car_action()
-   local obj = get_story_object("car_zil")
-   local obj_id = obj:id()
-   if obj_id then
-   text = "ЗиЛ"
-	level.map_add_object_spot_ser(obj_id,"alife_presentation_squad_neutral",text)
-   end
-end
-
 
 function rnd_tasks_recharge_timer_action()
 news_manager.send_tip(db.actor, "rnd_tasks_recharge_timer_tip", nil, "default", 15000, nil)

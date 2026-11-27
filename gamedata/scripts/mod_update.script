@@ -141,9 +141,6 @@ if not xr_conditions.actor_in_zone(nil,nil,{"village_trap_house_room_zone"})
 		
 		-- переспавниваем транспорт:
 			mod_functions.reload_car1()
-			mod_functions.reload_car2()
-			mod_functions.reload_car3()
-			mod_functions.reload_car4()
 			
 		-- и выдаём все задания по новой:
 			start_real_timer(15, "mod_timer_functions.critical_health_effect_action3")
