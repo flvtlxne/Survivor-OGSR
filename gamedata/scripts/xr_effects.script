@@ -8683,7 +8683,7 @@ end
 
 
 function spawn_lonl_house_car()
-xr_effects.spawn_object(actor, nil, {"veh_uaz_buhanka","lonl_house_car_spawn_point","0","45"})
+xr_effects.spawn_object(actor, nil, {"veh_zaz968","lonl_house_car_spawn_point","0","45"})
 end
 
 
