@@ -13,7 +13,7 @@
 			<length_sec>65</length_sec>
 			<pause_state>on</pause_state>
 			<guard_key/>
-			<sound>Music\credits</sound>
+			<sound>music\survivor\cues\credits</sound>
 			<cursor_pos x="1024" y="768"/>
 			<pda_section/>
 			<grab_input>1</grab_input>

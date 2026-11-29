@@ -489,7 +489,7 @@ end
 
 
 function survival_logo_snd()
-s_play([[scenario\survival_logo_snd]])	
+s_play([[music\survivor\cues\logo]])	
 end
 
 
@@ -513,19 +513,8 @@ end
 
 
 function actor_play_guitar()
-rnd = math.random(1, 4)
-if rnd == 1 then 
-s_play([[scenario\actor_guitar_play_1]])
-end
-if rnd == 2 then 
-s_play([[scenario\actor_guitar_play_2]])
-end
-if rnd == 3 then 
-s_play([[scenario\actor_guitar_play_3]])
-end
-if rnd == 4 then 
-s_play([[scenario\actor_guitar_play_4]])
-end
+	local track = math.random(1, 4)
+	s_play([[scenario\actor_guitar_play_]] .. track)
 end
 
 

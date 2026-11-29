@@ -957,7 +957,7 @@
 	<endgame_sbu>
 		<global_wnd width="1024" height="768">
 			<pause_state>on</pause_state>
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_sbu</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture>intro\intro_back</texture>
 			</auto_static>
@@ -966,7 +966,7 @@
 			</auto_static>
 		</global_wnd>
 		<global_wnd_16 width="1024" height="768">
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_sbu</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture x="1" y="1" width="1024" height="758">intro\endgame_sbu</texture>
 			</auto_static>
@@ -1037,7 +1037,7 @@
 	<endgame_mercs>
 		<global_wnd width="1024" height="768">
 			<pause_state>on</pause_state>
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_mercs</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture>intro\intro_back</texture>
 			</auto_static>
@@ -1046,7 +1046,7 @@
 			</auto_static>
 		</global_wnd>
 		<global_wnd_16 width="1024" height="768">
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_mercs</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture x="1" y="1" width="1024" height="758">intro\endgame_mercs</texture>
 			</auto_static>
@@ -1108,7 +1108,7 @@
 	<endgame_fake>
 		<global_wnd width="1024" height="768">
 			<pause_state>on</pause_state>
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_fake</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture>intro\intro_back</texture>
 			</auto_static>
@@ -1117,7 +1117,7 @@
 			</auto_static>
 		</global_wnd>
 		<global_wnd_16 width="1024" height="768">
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_fake</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture x="1" y="1" width="1024" height="758">intro\survival_mod_outro_fake</texture>
 			</auto_static>
@@ -1144,7 +1144,7 @@
 	<endgame_mg>
 		<global_wnd width="1024" height="768">
 			<pause_state>on</pause_state>
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_mg</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture>intro\intro_back</texture>
 			</auto_static>
@@ -1153,7 +1153,7 @@
 			</auto_static>
 		</global_wnd>
 		<global_wnd_16 width="1024" height="768">
-			<sound>music\guitar_11</sound>
+			<sound>music\survivor\cues\outro_mg</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture x="1" y="1" width="1024" height="758">ui\button_invisible</texture>
 			</auto_static>
@@ -1209,7 +1209,7 @@
 	<intro_game>
 		<global_wnd width="1024" height="768">
 			<pause_state>on</pause_state>
-			<sound>music\intro</sound>
+			<sound>music\survivor\cues\intro</sound>
 			<auto_static width="1024" height="768" stretch="1">
 				<texture>intro\intro_back</texture>
 			</auto_static>
@@ -1218,7 +1218,6 @@
 			</auto_static>
 		</global_wnd>
 		<global_wnd_16 width="1024" height="768">
-			<!--sound>music\intro</sound-->
 			<auto_static width="1024" height="768" stretch="1">
 				<texture x="1" y="1" width="1024" height="758">intro\survival_mod_intro</texture>
 			</auto_static>
@@ -1306,7 +1305,6 @@
 	<item>
 			<length_sec>10</length_sec>
 			<grab_input>on</grab_input>
-			<sound>music\mg_intro</sound>
 			<function_check_start>xr_conditions.master_difficulty</function_check_start>
 			<main_wnd>
 				<auto_static  start_time="0" length_sec="15" x="0" y="32" width="1024" height="576" stretch="1">
@@ -1320,7 +1318,6 @@
 	<item>
 			<length_sec>10</length_sec>
 			<grab_input>on</grab_input>
-			<!--sound>music\intro</sound-->
 			<function_check_start>xr_conditions.master_difficulty</function_check_start>
 			<main_wnd>
 				<auto_static  start_time="0" length_sec="10" x="0" y="32" width="1024" height="576" stretch="1">
@@ -1334,7 +1331,6 @@
 	<item>
 			<length_sec>10</length_sec>
 			<grab_input>on</grab_input>
-			<!--sound>music\intro</sound-->
 			<function_check_start>xr_conditions.master_difficulty</function_check_start>
 			<main_wnd>
 				<auto_static  start_time="0" length_sec="10" x="0" y="32" width="1024" height="576" stretch="1">
@@ -1348,7 +1344,6 @@
 	<item>
 			<length_sec>10</length_sec>
 			<grab_input>on</grab_input>
-			<!--sound>music\intro</sound-->
 			<function_check_start>xr_conditions.master_difficulty</function_check_start>
 			<main_wnd>
 				<auto_static  start_time="0" length_sec="10" x="0" y="32" width="1024" height="576" stretch="1">
@@ -1362,7 +1357,6 @@
 	<item>
 			<length_sec>10</length_sec>
 			<grab_input>on</grab_input>
-			<!--sound>music\intro</sound-->
 			<function_check_start>xr_conditions.master_difficulty</function_check_start>
 			<main_wnd>
 				<auto_static  start_time="0" length_sec="10" x="0" y="32" width="1024" height="576" stretch="1">

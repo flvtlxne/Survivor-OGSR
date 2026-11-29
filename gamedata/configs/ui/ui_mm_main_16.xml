@@ -90,8 +90,10 @@
 	    <btn name="btn_quit"        caption="ui_mm_quit2windows" />
 	</menu_main_mm>
 
-	<menu_sound random="0" >
-		<menu_music>music\menu</menu_music>
+	<menu_sound random="1" >
+		<menu_music>music\survivor\menu\red_sparowes</menu_music>
+		<menu_music>music\survivor\menu\sunn_o_boris</menu_music>
+		<menu_music>music\survivor\menu\eldest_landscapes</menu_music>
     </menu_sound>
 
 	<!-- Survivor: left shade for the menu column -->
