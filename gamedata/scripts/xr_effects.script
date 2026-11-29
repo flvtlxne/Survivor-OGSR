@@ -454,6 +454,34 @@ function give_items(actor, npc, p)
 	end
 end
 
+-- Survivor: a weapon with a scope on it for the NPC: give_weapon_with_scope(wpn_ak_762:wpn_addon_scope_pk). Both go into his inventory,
+-- the scope is put on once both are there - as the player attaches it (CWeaponMagazined::Attach), so the S2WP scopes_sect entry
+-- follows the scope item and the server object gets it with the weapon's updates. If the NPC goes offline first, the scope stays in his inventory.
+function give_weapon_with_scope(actor, npc, p)
+	local pos, lv_id, gv_id, npc_id = npc:position(), npc:level_vertex_id(), npc:game_vertex_id(), npc:id()
+	local wpn = p[1] and alife():create(p[1], pos, lv_id, gv_id, npc_id)
+	local scope = wpn and p[2] and alife():create(p[2], pos, lv_id, gv_id, npc_id)
+	if not scope then
+		return
+	end
+	local wpn_id, scope_id, deadline = wpn.id, scope.id, time_global() + 10000
+	local function owned(id)
+		local obj = level.object_by_id(id)
+		local parent = obj and obj:parent()
+		return parent and parent:id() == npc_id and obj or nil
+	end
+	level.add_call(
+		function()
+			return time_global() > deadline or (owned(wpn_id) ~= nil and owned(scope_id) ~= nil)
+		end,
+		function()
+			local w, s = owned(wpn_id), owned(scope_id)
+			if w and s then
+				w:weapon_addon_attach(s)
+			end
+		end)
+end
+
 function give_rnd_item_medicine(actor, npc, p)
 local rand_item_table = { "medkit",
 						"antirad",
@@ -515,9 +543,9 @@ local rand_item_table = { "ammo_pkm_100",
 						"ammo_5.45x39_ap",
 						"ammo_5.56x45_ap",
 						"ammo_m209",
-						"wpn_addon_grenade_launcher_m203",
-						"wpn_addon_scope_detector",
-						"wpn_usp"}
+						"wpn_addon_grenade_launcher",
+						"wpn_addon_scope_pso_4x",
+						"wpn_colt1911"}
 	local pos, lv_id, gv_id, npc_id = npc:position(), npc:level_vertex_id(), npc:game_vertex_id(), npc:id()
 	alife():create(rand_item_table[math.random(#rand_item_table)], pos, lv_id, gv_id, npc_id )
 end
@@ -2715,7 +2743,7 @@ end
 
 function jup_b10_spawn_drunk_dead_items(actor, npc, p)
 	local items_all = {
-					["wpn_ak74"] = 1,
+					["wpn_ak_762"] = 1,
 					["ammo_5.45x39_fmj"] = 5,
 					["ammo_5.45x39_ap"] = 3,
 					["wpn_fort"] = 1,
@@ -2736,7 +2764,7 @@ function jup_b10_spawn_drunk_dead_items(actor, npc, p)
 
 	local items = {
 					[2] = 	{
-							["wpn_sig550_luckygun"] = 1,
+							["wpn_g36"] = 1,
 							},
 					[1] = 	{
 							["ammo_5.45x39_fmj"] = 5,
@@ -2895,12 +2923,12 @@ function zat_b202_spawn_random_loot(actor, npc, p)
 	}
 	si_table[5] = {
 		[1] = {item = {"wpn_val","ammo_9x39_ap","ammo_9x39_ap","ammo_9x39_ap"}},
-		[2] = {item = {"wpn_spas12","ammo_12x70_buck","ammo_12x70_buck","ammo_12x70_buck","ammo_12x70_buck"}},
-		[3] = {item = {"wpn_desert_eagle","ammo_11.43x23_fmj","ammo_11.43x23_fmj","ammo_11.43x23_hydro","ammo_11.43x23_hydro"}},
-		[4] = {item = {"wpn_abakan","ammo_5.45x39_ap","ammo_5.45x39_ap"}},
-		[5] = {item = {"wpn_sig550","ammo_5.56x45_ap","ammo_5.56x45_ap"}},
-		[6] = {item = {"wpn_ak74","ammo_5.45x39_fmj","ammo_5.45x39_fmj"}},
-		[7] = {item = {"wpn_l85","ammo_5.56x45_ss190","ammo_5.56x45_ss190"}}
+		[2] = {item = {"wpn_saiga","ammo_12x70_buck","ammo_12x70_buck","ammo_12x70_buck","ammo_12x70_buck"}},
+		[3] = {item = {"wpn_colt1911","ammo_11.43x23_fmj","ammo_11.43x23_fmj","ammo_11.43x23_hydro","ammo_11.43x23_hydro"}},
+		[4] = {item = {"wpn_ak_762","ammo_5.45x39_ap","ammo_5.45x39_ap"}},
+		[5] = {item = {"wpn_g36","ammo_5.56x45_ap","ammo_5.56x45_ap"}},
+		[6] = {item = {"wpn_ak_762","ammo_5.45x39_fmj","ammo_5.45x39_fmj"}},
+		[7] = {item = {"wpn_g36","ammo_5.56x45_ss190","ammo_5.56x45_ss190"}}
 	}
 	si_table[6] = {
 		[1] = {item = {"specops_outfit"}},
@@ -3053,7 +3081,7 @@ function damage_actor_items_on_start(actor, npc)
 		obj:set_condition(0.76)
 	end
 
-	obj = actor:object("wpn_pm_actor")
+	obj = actor:object("wpn_fort")
 	if obj ~= nil then
 		obj:set_condition(0.9)
 	end
@@ -3066,8 +3094,8 @@ function damage_actor_items_on_start(actor, npc)
 end
 
 function damage_pri_a17_gauss()
-	local obj = get_story_object("pri_a17_gauss_rifle")
-	--local obj = npc:object("pri_a17_gauss_rifle")
+	local obj = get_story_object("wpn_m701")
+	--local obj = npc:object("wpn_m701")
 	if obj ~= nil then
 		obj:set_condition(0.0)
 	end
@@ -3406,8 +3434,8 @@ function create_cutscene_actor_with_weapon(actor, npc, p)
 
 	local actor_weapon = alife():object(active_item:id())
 	local section_name = actor_weapon:section_name()
-	if section_name == "pri_a17_gauss_rifle" then
-		section_name = "wpn_gauss"
+	if section_name == "wpn_m701" then
+		section_name = "wpn_m701"
 	end
 
 	if (active_item) then
@@ -3416,7 +3444,7 @@ function create_cutscene_actor_with_weapon(actor, npc, p)
 													ptr:level_vertex_id(0),
 													ptr:game_vertex_id(0),
 													npc.id)
-		if section_name ~= "wpn_gauss" then
+		if section_name ~= "wpn_m701" then
 			new_weapon:clone_addons(actor_weapon)
 		end
 	end
@@ -3472,7 +3500,7 @@ function zat_b202_spawn_b33_loot(actor, npc, p)
 	}
 	local item_table = {}
 	item_table[1] = {
-		"wpn_fort_snag"
+		"wpn_fort"
 	}
 	item_table[2] = {
 		"medkit_scientic",
@@ -3488,7 +3516,7 @@ function zat_b202_spawn_b33_loot(actor, npc, p)
 		"bandage"
 	}
 	item_table[3] = {
-		"wpn_ak74u_snag"
+		"wpn_ak74u"
 	}
 	item_table[4] = {
 		"af_soul"
@@ -8406,22 +8434,22 @@ local random_treasure_table_mg = { "medkit",
 						"ammo_vog-25",
 						"bandage"}
 						
-local weapon_table = { "wpn_lr300",
-						"wpn_ak74_mg",
+local weapon_table = { "wpn_g36",
+						"wpn_ak_762",
 						"wpn_ak74u",
 						"wpn_toz34",
-						"wpn_bizon",
-						"wpn_sayga",
-						"wpn_m1891",
+						"wpn_zubr",
+						"wpn_saiga",
+						"wpn_m701",
 						"wpn_vintorez",
-						"wpn_fort500",
-						"wpn_vityaz",
-						"wpn_groza",
-						"wpn_desert_eagle",
+						"wpn_saiga_t",
+						"wpn_mp5_sd",
+						"wpn_val",
+						"wpn_colt1911",
 						"wpn_bm16",
-						"wpn_pm",
-						"wpn_usp",
-						"wpn_hpsa",
+						"wpn_fort",
+						"wpn_colt1911",
+						"wpn_colt1911",
 						"wpn_pb"}
 						
 local outfit_table = { "scientific_outfit",
@@ -8441,20 +8469,20 @@ local outfit_table = { "scientific_outfit",
 						"helm_respirator",
 						"helm_tactic"}
 						
-local addons_table = { "wpn_addon_silencer",
-						"scope_pu",
-						"wpn_addon_scope",
-						"wpn_addon_scope_x2.7",
-						"wpn_addon_scope_detector",
-						"wpn_addon_scope_night",
-						"wpn_addon_scope_susat",
-						"wpn_addon_scope_susat_x1.6",
-						--"wpn_addon_scope_susat_custom",
-						"wpn_addon_scope_susat_x3.0",
-						"wpn_addon_scope_susat_dusk",
-						"wpn_addon_scope_susat_night",
+local addons_table = { "wpn_addon_silencer_545",
+						"wpn_addon_scope_pso_4x",
+						"wpn_addon_scope_pso_4x",
+						"wpn_addon_scope_pso_4x",
+						"wpn_addon_scope_pso_4x",
+						"wpn_addon_scope_pso_4x",
+						"wpn_addon_scope_acog_4x",
+						"wpn_addon_scope_rds2",
+						--"wpn_addon_scope_acog_4x",
+						"wpn_addon_scope_acog_4x",
+						"wpn_addon_scope_acog_4x",
+						"wpn_addon_scope_acog_4x",
 						"wpn_addon_grenade_launcher",
-						"wpn_addon_grenade_launcher_m203",
+						"wpn_addon_grenade_launcher",
 						"svoboda_heavy_outfit"}
 						
 
@@ -8868,13 +8896,13 @@ local sim = alife()
 for i=1,65534 do
 local sobj = sim:object(i)
 	if sobj and isWeapon(sobj) 
-	and ( sobj:name():find("wpn_pm") or
-	sobj:name():find("wpn_ak74") or
+	and ( sobj:name():find("wpn_fort") or
+	sobj:name():find("wpn_ak_762") or
 	sobj:name():find("wpn_ak74u") or
 	sobj:name():find("wpn_bm16") or
-	sobj:name():find("wpn_lr300") or
+	sobj:name():find("wpn_g36") or
 	sobj:name():find("wpn_vintorez") or
-	sobj:name():find("wpn_hpsa") or
+	sobj:name():find("wpn_colt1911") or
 	sobj:name():find("wpn_toz34") )
 	and sobj.position:distance_to(db.actor:position()) < 15	then
 		alife():release(sobj, true)
@@ -8996,7 +9024,7 @@ end
 
 function workshop_scenar_maroder_guard1_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard1")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9004,7 +9032,7 @@ end
 
 function workshop_scenar_maroder_guard2_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard2")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9012,7 +9040,7 @@ end
 
 function workshop_scenar_maroder_guard3_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard3")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9020,7 +9048,7 @@ end
 
 function workshop_scenar_maroder_guard4_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard4")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9028,7 +9056,7 @@ end
 
 function workshop_scenar_maroder_guard5_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard5")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9036,7 +9064,7 @@ end
 
 function workshop_scenar_maroder_guard6_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard6")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9044,7 +9072,7 @@ end
 
 function workshop_scenar_maroder_guard7_wpn_remove()
 local npc = get_story_object("workshop_scenar_maroder_guard7")
-local item = npc:object("wpn_ak74")
+local item = npc:object("wpn_ak_762")
 	if item then
 		alife():release(alife():object(item:id()), true)
 	end
@@ -9202,10 +9230,10 @@ end
 
 function ambush_marodr_guard_weapons_remowe()
 local npc = get_story_object("ambush_scenar_maroder_guard1")
-local item1 = npc:object("wpn_pm")
+local item1 = npc:object("wpn_fort")
 local item2 = npc:object("wpn_bm16")
-local item3 = npc:object("wpn_lr300")
-local item4 = npc:object("wpn_ak74")
+local item3 = npc:object("wpn_g36")
+local item4 = npc:object("wpn_ak_762")
 local item5 = npc:object("wpn_ak74u")
 local item6 = npc:object("wpn_toz34")
 	if item1 then
@@ -10686,7 +10714,7 @@ alife():create('grenade_rgd5', db.actor:position(), db.actor:level_vertex_id(), 
 alife():create('wpn_knife', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 end
 if rnd == 2 then 
-alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -10709,7 +10737,7 @@ elseif db.actor:dont_has_info("actor_has_aksu") then
 	alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_12x76_zhekan', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-	alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_9x18_pmm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_9x18_pmm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('wpn_knife', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -10724,8 +10752,8 @@ if has_alife_info("actor_has_toz") then
 	alife():create('ammo_12x76_zhekan', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('wpn_knife', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 elseif db.actor:dont_has_info("actor_has_toz") then
-	alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-	alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	alife():create('ammo_9x18_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -14614,17 +14642,17 @@ start_real_timer(2, "xr_effects.village_seif1_actions2")
 end
 
 function village_seif1_actions2()
-xr_effects.spawn_object_in(actor, npc, {"wpn_sayga","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_lr300","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_ak74_mg","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_saiga","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_g36","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_ak_762","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"wpn_ak74u","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"wpn_toz34","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_bizon","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_m1891","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_fort500","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_vityaz","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_zubr","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_m701","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_saiga_t","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_mp5_sd","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"wpn_vintorez","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_groza","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_val","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_5.45x39_ap","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_5.45x39_ap","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_5.45x39_ap","village_seif1"})
@@ -14641,22 +14669,22 @@ xr_effects.spawn_object_in(actor, npc, {"ammo_12x76_zhekan","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_7.62x54_7h1","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_7.62x54_7h1","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_7.62x54_7h1","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"scope_pu","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_m209","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_m209","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_vog-25","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_vog-25","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_9x19_pbp","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_9x19_pbp","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_9x19_pbp","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_9x19_pbp","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"grenade_f1","village_seif1"})
-xr_effects.spawn_object_in(actor, npc, {"wpn_usp","village_seif1"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_colt1911","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_11.43x23_hydro","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_11.43x23_hydro","village_seif1"})
 xr_effects.spawn_object_in(actor, npc, {"ammo_9x39_ap","village_seif1"})
@@ -16459,22 +16487,22 @@ end
 function mg_airdrop_give_item2()
 rnd = math.random(1, 3)
 if rnd == 1 then 
-alife():create('wpn_fn2000', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_g36', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_5.56x45_ap', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_5.56x45_ap', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_5.56x45_ap', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_m209', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 end
 if rnd == 2 then 
-alife():create('wpn_gauss', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_m701', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_gauss', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_gauss', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_desert_eagle', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_11.43x23_hydro', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_11.43x23_hydro', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 end
 if rnd == 3 then 
-alife():create('wpn_protecta', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_saiga', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())

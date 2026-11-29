@@ -19,7 +19,7 @@ gather_items_enabled = false
 help_wounded_enabled = true
 corpse_detection_enabled = false
 wounded = wounded@no_wound
-on_info = {=health_le(0.35)} companion@2 %=give_items(wpn_pm)%
+on_info = {=health_le(0.35)} companion@2 %=give_items(wpn_fort)%
 on_actor_dist_le_nvis = 6|companion@2
 
 [companion@2]
@@ -30,8 +30,8 @@ help_wounded_enabled = true
 corpse_detection_enabled = false
 wounded = wounded@no_wound
 on_info = {=actor_dead} companion@4 %=play_sound(marodr_lider2_aktor_kill)%
-on_info2 = {=health_le(0.25) !npc_has_item(wpn_pm)} companion@3 %=give_items(wpn_pm)%
-on_info3 = {!actor_on_ai_net !npc_has_item(wpn_pm)} companion@3 %=give_items(wpn_pm)%
+on_info2 = {=health_le(0.25) !npc_has_item(wpn_fort)} companion@3 %=give_items(wpn_fort)%
+on_info3 = {!actor_on_ai_net !npc_has_item(wpn_fort)} companion@3 %=give_items(wpn_fort)%
 
 [companion@3]
 meet = no_meet

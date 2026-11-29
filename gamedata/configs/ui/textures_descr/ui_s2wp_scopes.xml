@@ -1,0 +1,53 @@
+<w>
+  <file name="wpn\scope_textures\wpn_crosshair_pso">
+    <texture id="wpn_crosshair_pso" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_pso2">
+    <texture id="wpn_crosshair_pso2" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_acog">
+    <texture id="wpn_crosshair_acog" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_susat">
+    <texture id="wpn_crosshair_susat" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_rnbw">
+    <texture id="wpn_crosshair_rnbw" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_pao">
+    <texture id="wpn_crosshair_pao" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_es1">
+    <texture id="wpn_crosshair_es2" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_es2">
+    <texture id="wpn_crosshair_es1" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_es1_1">
+    <texture id="wpn_crosshair_es2_1" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_es2_1">
+    <texture id="wpn_crosshair_es1_1" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_g3">
+    <texture id="wpn_crosshair_g3" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_g36">
+    <texture id="wpn_crosshair_g361" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_gauss">
+    <texture id="wpn_crosshair_gauss" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_pu">
+    <texture id="wpn_crosshair_pu" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_bino1">
+    <texture id="wpn_crosshair_bino1" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_bino2">
+    <texture id="wpn_crosshair_bino2" x="0" y="0" width="2048" height="2048" />
+   </file>
+  <file name="wpn\scope_textures\wpn_crosshair_bino3">
+    <texture id="wpn_crosshair_bino3" x="0" y="0" width="2048" height="2048" />
+   </file>
+</w>

@@ -1,0 +1,928 @@
+[wpn_vintorez]:identity_immunities,weapon_probability,default_weapon_params
+GroupControlSection     = spawn_group
+discovery_dependency    =
+$spawn						= "weapons\vintorez"                ; option for Level Editor
+$npc                    = off                                ; option for Level Editor
+$prefetch               = 8
+scheduled               = off                                ; option for ALife Simulator
+cform                   = skeleton
+class                   = WP_AK74
+min_radius              = 50
+max_radius              = 150
+description             = st_wpn_vintorez_descr
+
+ef_main_weapon_type     = 3
+ef_weapon_type          = 8
+
+
+shell_drop_mifire_delay = 0.7
+shell_drop_mifire = true
+
+scope_kick_scale  = 0.14
+scope_kick_return = 4.0
+scope_kick_power  = 0.8
+scope_kick_shift = 5.0
+
+def_hide_bones = scope_rail
+
+default_to_ruck         = false
+sprint_allowed       	= true
+;control_inertion_factor = 1.0
+
+;---DOF-------------------------------------------------------------------------
+;zoom_dof						= 0.5, 1.0, 180
+reload_dof					= 0.0, 0.5, 5, 1.7
+;-------------------------------------------------------------------------------
+upgrades                = up_gr_a_vintorez, up_gr_b_vintorez, up_gr_c_vintorez, up_gr_d_vintorez, up_gr_e_vintorez
+installed_upgrades      =
+upgrade_scheme          = upgrade_scheme_u7a
+
+;-------------------------------------------------------------------------------
+holder_range_modifier   = 2.0                       ; во сколько раз увеличивается eye_range
+holder_fov_modifier     = 0.3              ; во сколько раз увеличивается eye_fov
+;-------------------------------------------------------------------------------
+
+cost                    = 12000
+weapon_class            = sniper_rifle        ; Type of the weapon
+
+misfire_probability        = 0.005 ;вероятность осечки при максимальном износе  !!!old - now not working
+;изношенность, при которой появляется шанс осечки
+misfire_start_condition		= 0.6
+;изношеность при которой шанс осечки становится константным
+misfire_end_condition		= 0.1
+;шанс осечки при изношености больше чем misfireStartCondition
+misfire_start_prob	     	= 0.005
+;шанс осечки при изношености больше чем misfireEndCondition
+misfire_end_prob	     	= 0.063
+;увеличение изношености при одиночном выстреле
+condition_shot_dec      	= 0.0009
+;увеличение изношености при выстреле очередью
+condition_queue_shot_dec	= 0.0011
+
+ammo_limit              = 180
+ammo_current            = 90
+ammo_elapsed            = 10
+
+ammo_mag_size           = 10
+ammo_class              = ammo_9x39_pab9, ammo_9x39_ap ;ammo_9x39_sp5
+grenade_class           = ammo_m209
+fire_modes              = 1, -1
+launch_speed            = 0
+hand_dependence         = 1
+single_handed           = 0
+
+slot                    = 2                ; // secondary
+animation_slot          = 2                ; type of the animation that will be used
+
+inv_name                = st_wpn_vintorez
+inv_name_short          = st_wpn_vintorez
+inv_weight              = 3.2
+
+inv_grid_width          = 5
+inv_grid_height         = 2
+inv_grid_x              = 0
+inv_grid_y              = 4
+
+kill_msg_x              = 98
+kill_msg_y              = 0
+kill_msg_width          = 78
+kill_msg_height         = 25
+
+;-------------------------------------------------------------------------------
+;базовая дисперсия
+fire_dispersion_base    = 0.17        ;угол (в градусах) базовой дисперсии оружия (оружия зажатого в тисках)
+control_inertion_factor = 1.2f
+
+;отдача
+cam_relax_speed         = 3.5        ;скорость возврата в исходное положение
+cam_relax_speed_ai      = 360		;скорость возврата в исходное положение
+cam_dispersion          = 0.45        ;увеличения угла (в градусах) с каждым выстрелом
+cam_dispersion_inc      = 0.45        ;увеличениe cam_dispersion с каждым выстрелом
+cam_dispersion_frac     = 1.0        ;ствол будет подыматься на cam_dispersion*cam_dispersion_frac +- cam_dispersion*(1-cam_dispersion_frac)
+cam_max_angle           = 5.0        ;максимальный угол отдачи
+cam_max_angle_horz      = 5.0        ;(degree) maximum shot horizontal degree
+cam_step_angle_horz     = 0.45        ;(degree) size of step camera moved in horizontal position while shooting
+
+zoom_cam_relax_speed        = 3.5    ; scope & ironsight
+zoom_cam_relax_speed_ai     = 120.75
+zoom_cam_dispersion         = 0.4
+zoom_cam_dispersion_inc     = 0.4
+zoom_cam_dispersion_frac    = 1.0
+zoom_cam_max_angle          = 5.0
+zoom_cam_max_angle_horz     = 5.0
+zoom_cam_step_angle_horz    = 0.4
+
+fire_dispersion_condition_factor = 5        ;увеличение дисперсии в процентах при максимальном износе
+;-------------------------------------------------------------------------------
+
+        orientation                      = 0.000000, 0.000000, 0.000000
+        position                         = -0.026000, -0.081000, 0.000000
+
+fire_point              = 0.000000,0.137000,0.649000
+fire_point2             = 0.0, 0.097, 0.722
+
+;flame_particles         = weapons\generic_weapon05
+smoke_particles         = ghost_particles\weapons\flame_eft_sks
+grenade_flame_particles = weapons\generic_weapon01
+
+;overheating_particles = weapons\group_new\muzzle_smoke_sil_pistol_dist
+overheating_flame_particles  = weapons\generic_weapon05
+overheating_after_shoot_particles = ghost_particles\weapons\wpn_grp\generic_smoke_eft_barrel_smoke_trail
+overheating_shot_inc = 0.015
+overheating_shot_dec = 0.001
+overheating_rpm_factor = 0.1
+overheating_misfire_factor = 0.005
+overheating_condition_factor = 0.0001
+
+shell_point		 		= 0.0, 0.174, 0.078
+shell_dir		 		= 0.0, 1.0, 0.0
+shell_particles         = weapons\9x39
+
+PDM_disp_base           = 1.0
+PDM_disp_vel_factor     = 1.45
+PDM_disp_accel_factor   = 1.45
+PDM_disp_crouch         = 1.0
+PDM_disp_crouch_no_acc  = 1.0
+
+; ttc
+hit_power				= 0.95
+hit_impulse				= 100
+hit_type				= fire_wound
+
+hit_probability_gd_novice  = 0.45
+hit_probability_gd_stalker = 0.50
+hit_probability_gd_veteran = 0.55
+hit_probability_gd_master  = 0.60
+
+fire_distance           = 400
+bullet_speed            = 250
+rpm                     = 600
+rpm_empty_click         = 200
+; end ttc
+
+use_aim_bullet          = true                ;Поддерживается ли первая суппер пуля
+time_to_aim             = 1.0
+
+hud                     = wpn_vintorez_hud
+
+;--STRAP PARAMETERS-----------------------------------------------------------------
+;под мишкой
+strap_position          = -0.26,-0.11,0.25                        	; position (offset) and orientation of the weapon when it is strapped
+strap_orientation       = -15,-9,110                                	; (3rd person view in degrees)
+strap_bone0             = bip01_spine2
+strap_bone1             = bip01_spine1
+
+startup_ammo            = 90
+visual                  = dynamics\weapons\wpn_vintorez\wpn_vintorez.ogf
+
+light_disabled				= true
+light_color             = 0.6,0.5,0.3
+light_range             = 0.01
+light_var_color         = 0.05
+light_var_range         = 0.5
+light_time              = 0.2
+
+ph_mass                 = 4
+;cost                   = 2100
+
+;addons
+scope_status            = 2
+silencer_status         = 1
+grenade_launcher_status = 0
+
+scopes_sect = scope_vintorez_pso_4x, scope_vintorez_pso_8x, scope_vintorez_acog_4x, scope_vintorez_rnbw_2x, scope_vintorez_pao_2x, scope_vintorez_nightforce_4x, scope_vintorez_nightforce_6x, scope_vintorez_ss_en1, scope_vintorez_ss_en2, scope_vintorez_rds1, scope_vintorez_rds2, scope_vintorez_rds3, scope_vintorez_rds4, scope_vintorez_rds5, scope_vintorez_rds6, scope_vintorez_pk, scope_vintorez_susat_4x
+
+
+zoom_enabled			= true
+zoom_rotate_time		= 0.25
+scope_zoom_factor	    = 80		;ПСО-1 4X
+
+scope_name              = wpn_addon_scope
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+silencer_name           = wpn_addon_silencer
+silencer_x              = 221
+silencer_y              = 16
+grenade_launcher_name   = wpn_addon_grenade_launcher_m203
+grenade_launcher_x      = 109
+grenade_launcher_y      = 30
+
+snd_draw                                           = weapons\vintorez\vintorez_draw
+snd_holster                                        = weapons\vintorez\vintorez_holster
+
+snd_zoom_in           = weapons\aimin\aim_in_1, 0.3
+snd_zoom_out             = weapons\aimout\aim_out_1, 0.3
+
+snd_shoot               				                          = wpn_val_snd_shoot
+snd_shoot_actor													  = wpn_val_snd_shoot_actor
+snd_silncer_shot				                                  = wpn_val_snd_shoot
+snd_silncer_shoot_actor				                              = wpn_val_snd_shoot_actor
+
+snd_empty                                          = weapons\vintorez\vintorez_empty, 0.8
+snd_reload                                         = weapons\vintorez\vintorez_reload
+snd_reload_empty                                   = weapons\vintorez\vintorez_reload_empty
+snd_reload_misfire                                 = weapons\vintorez\vintorez_misfire
+
+snd_changefiremode   = weapons\firemode, 1.0, 0, 1.0
+
+
+;настройки для глушителя
+silencer_hit_power      = 0.95
+silencer_hit_impulse    = 120
+silencer_fire_distance  = 250
+silencer_bullet_speed   = 600
+
+
+
+
+
+silencer_light_color    = 0.6,0.5,0.3
+silencer_light_range    = 0.01
+silencer_light_var_color= 0.05
+silencer_light_var_range= 0.5
+silencer_light_time     = 0.2
+shell3d_enable = true ; OGSR
+CartridgeInTheChamberEnabled = true ; OGSR
+
+
+[wpn_vintorez_hud]:hud_base
+
+blend_aim_start = aim_start, 1.3, 0.1    ; анимация входа в прицеливание
+blend_aim_end   = aim_end_abakan, 1.2, 0.5   ; анимация выхода из прицеливания  
+blend_aim_start_g = aim_start, 1.3, 0.1 ; анимация входа в прицеливание с активным ПГ
+blend_aim_end_g = aim_end_abakan, 1.2, 0.5   ; анимация выхода из прицеливания с активным ПГ
+blend_fakeshot  = fakeshot, 1.0, 1.0  ; анимация попытки выстрела при пустом магазине или клине
+
+
+zoom_hide_crosshair		= true
+attach_place_idx	= 0
+item_visual		= dynamics\weapons\wpn_vintorez\wpn_vintorez_hud.ogf
+
+hands_position				= 0.012775,0.038725,-0.123800
+hands_orientation			= 0.769999,0.505000,0.000000
+
+hands_position_16x9				= 0.012775,0.038725,-0.123800
+hands_orientation_16x9			= 0.769999,0.505000,0.000000
+
+aim_hud_offset_pos				= -0.076100,0.035150,-0.105400
+aim_hud_offset_rot				= 0.009500,0.013500,0.000000
+
+aim_hud_offset_pos_16x9				= -0.076100,0.035150,-0.105400
+aim_hud_offset_rot_16x9				= 0.009500,0.013500,0.000000
+
+item_position									   = 0,0,0
+item_orientation								   = 0,0,0
+
+shell_bone                                         = shell
+shell_dir                                          = 0.0, 1.0, 0.0
+shell_point                                        = 0,0,-0.06
+
+fire_bone                                          = sight
+fire_bone2                                         = sight
+fire_point                                         = 0,0,0
+fire_point2                                        = 0,0,0
+
+anm_show             							   = vss_draw
+anm_hide             							   = vss_hide
+anm_idle             							   = vss_idle
+anm_idle_sprint        		 					   = vss_sprint
+anm_idle_aim_moving            	    			   = vss_aim_walk
+anm_idle_aim_moving_slow            	    			   = vss_aim_walk, 0.7
+anm_idle_aim_moving_crouch            	    			   = vss_aim_walk, 0.7
+anm_idle_aim_moving_crouch_slow            	    			   = vss_aim_walk, 0.6
+
+anm_idle_aim_scope_moving            	    			   = vss_aim_walk
+anm_idle_aim_scope_moving_slow            	    			   = vss_aim_walk, 0.7
+anm_idle_aim_scope_moving_crouch            	    			   = vss_aim_walk, 0.7
+anm_idle_aim_scope_moving_crouch_slow            	    			   = vss_aim_walk, 0.6
+anm_idle_moving_slow    						   = vss_walk_slow
+anm_idle_moving 								   = vss_walk
+anm_idle_moving_crouch							   = vss_walk_slow_down
+anm_idle_moving_crouch_slow							   = vss_walk_slow_down, 0.7
+anm_shoot               						   = vss_shoot, shoot
+anm_reload              						   = vss_reload, reload
+anm_reload_empty        						   = vss_reload_full, reload_empty
+anm_reload_misfire								   = vss_revival, misfire
+anm_reload_misfire_empty								   = vss_revival, misfire
+anm_idle_aim           							   = vss_idle_aim
+anm_bore										   = vss_idle_aim
+anm_shoot_aim               				   = vss_aim_shoot, shoot
+anm_changefiremode                    				   = vss_firemode
+anm_shoot_aim_scope               				   = vss_aim_shoot_scope, shoot
+
+anm_idle_sprint_start         						   = vss_sprint_start
+anm_idle_sprint         						   = vss_sprint
+anm_idle_sprint_end         						       = vss_sprint_end
+
+anm_show_jammed             							   = vss_draw, idle_misfire
+anm_hide_jammed             							   = vss_hide, idle_misfire
+anm_idle_jammed             							   = vss_idle, idle_misfire
+anm_idle_sprint_jammed        		 					   = vss_sprint, idle_misfire
+anm_idle_aim_moving_jammed            	    			   = vss_aim_walk, idle_misfire
+anm_idle_aim_moving_slow_jammed            	    			   = vss_aim_walk, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_jammed            	    			   = vss_aim_walk, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_slow_jammed            	    			   = vss_aim_walk, idle_misfire, 0.6
+
+anm_idle_aim_scope_moving_jammed            	    			   = vss_aim_walk, idle_misfire
+anm_idle_aim_scope_moving_slow_jammed            	    			   = vss_aim_walk, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_jammed            	    			   = vss_aim_walk, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_slow_jammed            	    			   = vss_aim_walk, idle_misfire, 0.6
+anm_idle_moving_slow_jammed   						   = vss_walk_slow, idle_misfire
+anm_idle_moving_jammed 								   = vss_walk, idle_misfire
+anm_idle_moving_crouch_jammed							   = vss_walk_slow_down, idle_misfire
+anm_idle_moving_crouch_slow_jammed							   = vss_walk_slow_down, idle_misfire, 0.7
+anm_shoot_jammed               						   = vss_shoot, shoot_misfire
+anm_idle_aim_jammed           							   = vss_idle_aim, idle_misfire
+anm_bore_jammed										   = vss_idle_aim, idle_misfire
+anm_shoot_aim_jammed               				   = vss_aim_shoot, shoot_misfire
+anm_changefiremode_jammed                    				   = vss_firemode, idle_misfire
+anm_shoot_aim_scope_jammed               				   = vss_aim_shoot_scope, shoot_misfire
+
+anm_idle_sprint_start_jammed         						   = vss_sprint_start, idle_misfire
+anm_idle_sprint_jammed         						   = vss_sprint, idle_misfire
+anm_idle_sprint_end_jammed         						       = vss_sprint_end, idle_misfire
+
+
+
+gl_hud_offset_pos	= -0.053000,-0.059000,0.000000
+gl_hud_offset_rot	= -0.145000,0.000000,0.000000
+
+lean_hud_offset_pos	= 0,0,0
+lean_hud_offset_rot	= 0,0,0
+
+
+
+grenade_bone            = grenade
+
+[wpn_vintorez_up]:wpn_vintorez
+$spawn						= "weapons\vintorez_up"
+
+upgrades                = up_gr_a_vintorez, up_gr_b_vintorez, up_gr_c_vintorez, up_gr_d_vintorez, up_gr_e_vintorez
+installed_upgrades      = up_a_vintorez, up_b_vintorez, up_c_vintorez, up_d_vintorez, up_e_vintorez,
+upgrade_scheme          = upgrade_scheme_u7a
+
+
+[wpn_merc]:wpn_vintorez
+
+cost                    = 24000
+
+ammo_mag_size           = 20
+description             = st_wpn_merc_descr
+
+inv_name                = st_wpn_merc
+inv_name_short          = st_wpn_merc
+inv_weight              = 3.3
+
+inv_grid_x         = 33
+inv_grid_y         = 22
+
+fire_dispersion_base    = 0.14
+
+fire_distance           = 450
+bullet_speed            = 350 
+
+silencer_fire_distance  = 450
+silencer_bullet_speed   = 350 
+
+
+hud                     = wpn_merc_hud
+visual                  = dynamics\weapons\wpn_vintorez\wpn_merc.ogf
+
+[wpn_merc_hud]:wpn_vintorez_hud
+
+item_visual		= dynamics\weapons\wpn_vintorez\wpn_merc_hud.ogf
+
+anm_reload              						   = val_reload, reload
+anm_reload_empty        						   = val_reload_full, reload_empty
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PK
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+[scope_vintorez_pk_attach]
+
+scope_name 					= wpn_addon_scope_pk
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_pk.ogf
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.004000, 0.020100, -0.006800
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.004000, 0.020100, -0.006800
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 0.9
+hud_attach_scale             = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.075100, 0.007900, -0.141900
+        aim_hud_offset_rot_16x9          = 0.011150, 0.012200, 0.000000
+		
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PSO4X
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+[scope_vintorez_pso_4x_attach]
+
+scope_name 					= wpn_addon_scope_pso_4x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_pso_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_pso_4x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.004000, 0.021200, -0.006800
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.004000, 0.021200, -0.006800
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 0.95
+hud_attach_scale             = 0.95
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.066011, 0.005571, -0.030026 ; OGSR: was -0.065900, -0.002000, -0.056800
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was -0.005650, 0.007900, 0.000000
+		
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PSO8X
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_pso_8x_attach]
+
+scope_name 					= wpn_addon_scope_pso_8x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_pso_8x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_pso_8x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.004000, 0.021200, -0.006800
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.004000, 0.021200, -0.006800
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+		
+world_attach_scale            = 0.95
+hud_attach_scale             = 0.95
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.065814, 0.005788, 0.002264 ; OGSR: was -0.065900, -0.002000, -0.026800
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was -0.005650, 0.007900, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    SUSAT
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_susat_4x_attach]
+
+scope_name 					= wpn_addon_scope_susat_4x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_susat_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_susat_4x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.017900
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.017900
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.075777, 0.000270, -0.114693 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+				
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    ACOG4x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_acog_4x_attach]
+
+scope_name 					= wpn_addon_scope_acog_4x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_acog_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_acog_4x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076854, 0.002098, -0.069823 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    RNBW2x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rnbw_2x_attach]
+
+scope_name 					= wpn_addon_scope_rnbw_2x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_rnbw_2x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_rnbw_2x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076983, -0.006741, -0.072595 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PAO2x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_pao_2x_attach]
+
+scope_name 					= wpn_addon_scope_pao_2x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_pao_2x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_pao_2x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076898, -0.004084, -0.075975 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    nightforce_4x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_nightforce_4x_attach]
+
+scope_name 					= wpn_addon_scope_nightforce_4x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_nightforce_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_nightforce_4x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076724, -0.005590, -0.060063 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    nightforce_6x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_nightforce_6x_attach]
+
+scope_name 					= wpn_addon_scope_nightforce_6x
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_nightforce_6x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_nightforce_6x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076072, -0.002019, -0.059107 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   ss_en1
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_ss_en1_attach]
+
+scope_name 					= wpn_addon_scope_ss_en1
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_en1_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_en1.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.077084, -0.000013, -0.003381 ; OGSR: was -0.076900, 0.004650, -0.044050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   ss_en2
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_ss_en2_attach]
+
+scope_name 					= wpn_addon_scope_ss_en2
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_en2_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_en2.ogf ; OGSR
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.018400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.018400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076773, -0.007828, -0.044659 ; OGSR: was -0.076900, 0.004650, -0.074050
+        aim_hud_offset_rot_16x9          = 0.008815, 0.013438, 0.000118 ; OGSR: was 0.022600, 0.015000, 0.000000
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 1 (small collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds1_attach]
+
+scope_name 					= wpn_addon_scope_rds1
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_collimator_sight.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.075700, 0.009450, -0.083050
+        aim_hud_offset_rot_16x9          = 0.014800, 0.011300, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 2 (holo collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds2_attach]
+
+scope_name 					= wpn_addon_scope_rds2
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_holo_sight.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.075400, -0.009950, -0.069150
+        aim_hud_offset_rot_16x9          = 0.001500, 0.008300, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 3 (open collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds3_attach]
+
+scope_name 					= wpn_addon_scope_rds3
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.076000, -0.012550, -0.054050
+        aim_hud_offset_rot_16x9          = -0.011100, 0.011300, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 4 (OKP collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds4_attach]
+
+scope_name 					= wpn_addon_scope_rds4
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_okp.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.076200, -0.000250, -0.063150
+        aim_hud_offset_rot_16x9          = -0.001600, 0.012500, 0.007000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 5 (sotnik collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds5_attach]
+
+scope_name 					= wpn_addon_scope_rds5
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_sotnik.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.076400, -0.007250, -0.067150
+        aim_hud_offset_rot_16x9          = 0.009000, 0.010600, 0.000000
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 6 (margach collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_vintorez_rds6_attach]
+
+scope_name 					= wpn_addon_scope_rds6
+scope_x                     = 57		; offset in inventory icon
+scope_y                     = 3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_margach.ogf
+
+attach_bone_hud = scope_attach_pica
+
+        hud_attach_offset                = 0.000600, 0.006300, -0.025400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000600, 0.006300, -0.025400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.076000, -0.007650, -0.054050
+        aim_hud_offset_rot_16x9          = 0.019300, 0.010600, 0.000000
+
+
+

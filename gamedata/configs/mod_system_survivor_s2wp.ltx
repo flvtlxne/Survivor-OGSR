@@ -1,0 +1,363 @@
+; Survivor: changes to the S2WP weapon pack (configs\weapons\s2wp, as in the pack). DLTX (engine Xr_ini.cpp): ![sect] changes a section,
+; !key deletes a key, >key / <key add to / remove from a list. Applied after the whole system.ltx, parents resolved after that.
+
+; --- the keys the pack adds to the base sections (its defines.ltx). hud_fov_radians, axr_anims: the engine's AXR flags (s2wp_axr)
+![hud_base]
+hud_collision_enabled                   = true
+hud_collision_offset_pos                = 0.2,-0.035,0
+hud_collision_offset_pos_16x9           = 0.2,-0.035,0
+hud_collision_offset_rot                = -0.035,-1.0,0
+hud_collision_offset_rot_16x9           = -0.035,-1.0,0
+nearwall_target_hud_fov                 = 0.9
+nearwall_dist_min                       = 0.5
+nearwall_dist_max                       = 1.0
+nearwall_speed_mod                      = 10.0
+hud_fov_radians                         = true
+axr_anims                               = true
+
+![default_weapon_params]
+enable_bore_state                       = false
+scope_kick_scale                        = 0.12
+scope_kick_return                       = 4.0
+scope_kick_power                        = 0.7
+scope_kick_shift                        = 3.0
+walk_enabled                            = true
+walk_hud_offset_pos                     = 0.003,0.009, -0.025
+walk_hud_offset_rot                     = 1.0,-2.0, 0.0
+walk_transition_time                    = 0.36
+strafe_enabled                          = true
+strafe_transition_time                  = 0.25
+strafe_hud_offset_pos                   = 0.015,0.0,0.00
+strafe_hud_offset_rot                   = 0.0,0.0,4.5
+strafe_aim_enabled                      = false
+strafe_aim_transition_time              = 0.15
+strafe_aim_hud_offset_pos               = 0.005,0.0,0.00
+strafe_aim_hud_offset_rot               = 0.0,0.0,2.5
+
+![identity_immunities]
+hud_collision_enabled                   = true
+hud_collision_offset_pos                = 0.2,-0.035,0
+hud_collision_offset_pos_16x9           = 0.2,-0.035,0
+hud_collision_offset_rot                = -320.035,-320.0,0
+hud_collision_offset_rot_16x9           = -320.035,-320.0,0
+nearwall_target_hud_fov                 = 0.5
+nearwall_dist_min                       = 0.5
+nearwall_dist_max                       = 1.0
+nearwall_speed_mod                      = 10.0
+
+; --- pistols: Survivor's own pistol slot (12, key 4); the pack has the CoP pistol slot 1, here the first weapon slot
+![wpn_pm]
+slot = 12
+
+![wpn_fort]
+slot = 12
+
+![wpn_pb]
+slot = 12
+
+![wpn_colt1911]
+slot = 12
+
+; --- the arsenal: Survivor's upgrade tree of the weapon it replaces (the PM's on the Fort-12, the HPSA's on the Colt, the USP's on the MP5, the LR-300's on the G36); scopes right away (in the pack only after an upgrade); no 12x76 dart in Survivor
+![wpn_fort]
+upgrades = up_gr_firstab_pm, up_gr_seconab_pm, up_gr_thirdab_pm, up_gr_fourtab_pm, up_gr_fifthab_pm, up_gr_fifthcd_pm
+upgrade_scheme = upgrade_scheme_pm
+installed_upgrades =
+
+![wpn_pb]
+upgrades = up_gr_firstab_pb, up_gr_seconab_pb, up_gr_thirdab_pb, up_gr_fourtab_pb, up_gr_fifthab_pb
+upgrade_scheme = upgrade_scheme_pb
+installed_upgrades =
+scope_status = 2
+
+![wpn_colt1911]
+upgrades = up_gr_firstab_hpsa, up_gr_seconab_hpsa, up_gr_thirdab_hpsa, up_gr_fourtab_hpsa, up_gr_fifthab_hpsa, up_gr_fifthcd_hpsa
+upgrade_scheme = upgrade_scheme_hpsa
+installed_upgrades =
+
+![wpn_mp5]
+upgrades = up_gr_firstab_usp, up_gr_seconab_usp, up_gr_thirdab_usp, up_gr_fourtab_usp, up_gr_fifthab_usp
+upgrade_scheme = upgrade_scheme_usp
+installed_upgrades =
+scope_status = 2
+
+![wpn_zubr]
+upgrades = up_gr_firstab_abakan, up_gr_seconab_abakan, up_gr_thirdab_abakan, up_gr_fourtab_abakan, up_gr_fifthab_abakan
+upgrade_scheme = upgrade_scheme_abakan
+installed_upgrades =
+scope_status = 2
+
+![wpn_bm16]
+upgrades = up_gr_firstab_bm16, up_gr_seconab_bm16, up_gr_thirdab_bm16
+upgrade_scheme = upgrade_scheme_bm16
+installed_upgrades =
+<ammo_class = ammo_12x76_dart
+
+![wpn_toz34]
+upgrades = up_gr_firstab_toz34, up_gr_seconab_toz34, up_gr_thirdab_toz34
+upgrade_scheme = upgrade_scheme_toz34
+installed_upgrades =
+<ammo_class = ammo_12x76_dart
+
+![wpn_saiga]
+upgrades = up_gr_firstab_protecta, up_gr_seconab_protecta, up_gr_thirdab_protecta, up_gr_fourtab_protecta
+upgrade_scheme = upgrade_scheme_protecta
+installed_upgrades =
+scope_status = 2
+<ammo_class = ammo_12x76_dart
+
+![wpn_saiga_t]
+upgrades = up_gr_firstab_protecta, up_gr_seconab_protecta, up_gr_thirdab_protecta, up_gr_fourtab_protecta
+upgrade_scheme = upgrade_scheme_protecta
+installed_upgrades =
+<ammo_class = ammo_12x76_dart
+
+![wpn_ak74u]
+upgrades = up_gr_firstab_ak74u, up_gr_seconab_ak74u, up_gr_thirdab_ak74u, up_gr_fourtab_ak74u, up_gr_fifthab_ak74u
+upgrade_scheme = upgrade_scheme_ak74u
+installed_upgrades =
+scope_status = 2
+scopes_sect = scope_ak74u_rds1, scope_ak74u_rds2, scope_ak74u_rds3, scope_ak74u_rds4, scope_ak74u_rds5, scope_ak74u_rds6 ; NATO collimators only
+
+![wpn_ak_762]
+upgrades = up_gr_firstab_ak74, up_gr_seconab_ak74, up_gr_thirdab_ak74, up_gr_fourtab_ak74, up_gr_fifthab_ak74, up_gr_fifthcd_ak74
+upgrade_scheme = upgrade_scheme_ak74
+installed_upgrades =
+scope_status = 2
+<grenade_class = ammo_vog-25p ; no VOG-25P in Survivor
+
+![wpn_g36]
+upgrades = up_gr_firstab_lr300, up_gr_seconab_lr300, up_gr_thirdab_lr300, up_gr_fourtab_lr300, up_gr_fifthab_lr300
+upgrade_scheme = upgrade_scheme_lr300
+installed_upgrades =
+
+![wpn_m701]
+upgrades = up_gr_firstab_svd, up_gr_seconab_svd, up_gr_thirdab_svd, up_gr_fourtab_svd, up_gr_fourtcd_svd, up_gr_fourtef_svd
+upgrade_scheme = upgrade_scheme_svd
+installed_upgrades =
+
+![wpn_m702]
+upgrades = up_gr_firstab_svd, up_gr_seconab_svd, up_gr_thirdab_svd, up_gr_fourtab_svd, up_gr_fourtcd_svd, up_gr_fourtef_svd
+upgrade_scheme = upgrade_scheme_svd
+installed_upgrades =
+
+![wpn_vintorez]
+upgrades = up_gr_firstab_vintorez, up_gr_seconab_vintorez, up_gr_thirdab_vintorez, up_gr_fourtab_vintorez, up_gr_fourtcd_vintorez, up_gr_fourtef_vintorez
+upgrade_scheme = upgrade_scheme_vintorez
+installed_upgrades =
+
+![wpn_val]
+upgrades = up_gr_firstab_val, up_gr_seconab_val, up_gr_thirdab_val, up_gr_fourtab_val, up_gr_fifthab_val
+upgrade_scheme = upgrade_scheme_val
+installed_upgrades =
+ammo_mag_size = 30
+
+; the AK-74 tree on the AKM: no scope mount (scopes right away) and no 5.56 conversion
+![up_sect_fiftha_ak74]
+!scope_status
+!scopes_sect
+
+![up_sect_fifthc_ak74]
+!ammo_class
+
+; the HPSA tree on the Colt: no 9x18 conversion; the USP tree on the MP5: the full-auto upgrade keeps its burst mode
+![up_sect_fifthc_hpsa]
+!ammo_class
+
+![up_sect_firste_usp]
+!fire_modes
+
+; --- the unique MP5 (instead of the Vityaz): built-in silencer and holographic sight (HCO), better numbers
+[wpn_mp5_sd]:wpn_mp5
+silencer_status = 1
+scope_status = 1
+scopes_sect = scope_mp5_rds2
+hit_power = 0.825
+fire_dispersion_base = 0.320
+cam_dispersion = 0.170
+condition_shot_dec = 0.0007
+condition_queue_shot_dec = 0.0008
+misfire_start_prob = 0.0020
+misfire_end_prob = 0.0285
+cost = 6000
+inv_name = st_wpn_mp5_sd
+inv_name_short = st_wpn_mp5_sd
+description = st_wpn_mp5_sd_descr
+
+; --- icons (generated by icons.py)
+; temporary: the pack atlas ui_icon_equipment_s2wp (configs\ui\textures_descr\ui_icon_equipment_s2wp.xml), stretched over the item cells
+![ammo_7.62x39_ap]
+icon_name = s2wp_icon_ammo_7.62x39_ap
+
+![ammo_7.62x39_fmj]
+icon_name = s2wp_icon_ammo_7.62x39_fmj
+
+![ammo_7.62x51_ap]
+icon_name = s2wp_icon_ammo_7.62x51_ap
+
+![ammo_7.62x51_fmj]
+icon_name = s2wp_icon_ammo_7.62x51_fmj
+
+![bolt]
+icon_name = s2wp_icon_bolt
+
+![grenade_f1]
+icon_name = s2wp_icon_grenade_f1
+
+![grenade_rgd5]
+icon_name = s2wp_icon_grenade_rgd5
+
+![wpn_addon_grenade_launcher]
+icon_name = s2wp_icon_wpn_addon_grenade_launcher
+
+![wpn_addon_grenade_launcher_m203]
+icon_name = s2wp_icon_wpn_addon_grenade_launcher_m203
+
+![wpn_addon_scope]
+icon_name = s2wp_icon_wpn_addon_scope
+
+![wpn_addon_scope_acog_4x]
+icon_name = s2wp_icon_wpn_addon_scope_acog_4x
+
+![wpn_addon_scope_g36]
+icon_name = s2wp_icon_wpn_addon_scope_g36
+
+![wpn_addon_scope_nightforce_4x]
+icon_name = s2wp_icon_wpn_addon_scope_nightforce_4x
+
+![wpn_addon_scope_nightforce_6x]
+icon_name = s2wp_icon_wpn_addon_scope_nightforce_6x
+
+![wpn_addon_scope_pao_2x]
+icon_name = s2wp_icon_wpn_addon_scope_pao_2x
+
+![wpn_addon_scope_pk]
+icon_name = s2wp_icon_wpn_addon_scope_pk
+
+![wpn_addon_scope_pso_4x]
+icon_name = s2wp_icon_wpn_addon_scope_pso_4x
+
+![wpn_addon_scope_pso_8x]
+icon_name = s2wp_icon_wpn_addon_scope_pso_8x
+
+![wpn_addon_scope_rds1]
+icon_name = s2wp_icon_wpn_addon_scope_rds1
+
+![wpn_addon_scope_rds2]
+icon_name = s2wp_icon_wpn_addon_scope_rds2
+
+![wpn_addon_scope_rds3]
+icon_name = s2wp_icon_wpn_addon_scope_rds3
+
+![wpn_addon_scope_rds4]
+icon_name = s2wp_icon_wpn_addon_scope_rds4
+
+![wpn_addon_scope_rds5]
+icon_name = s2wp_icon_wpn_addon_scope_rds5
+
+![wpn_addon_scope_rds6]
+icon_name = s2wp_icon_wpn_addon_scope_rds6
+
+![wpn_addon_scope_rds_pistol]
+icon_name = s2wp_icon_wpn_addon_scope_rds_pistol
+
+![wpn_addon_scope_rnbw_2x]
+icon_name = s2wp_icon_wpn_addon_scope_rnbw_2x
+
+![wpn_addon_scope_ss_en1]
+icon_name = s2wp_icon_wpn_addon_scope_ss_en1
+
+![wpn_addon_scope_ss_en2]
+icon_name = s2wp_icon_wpn_addon_scope_ss_en2
+
+![wpn_addon_scope_susat]
+icon_name = s2wp_icon_wpn_addon_scope_susat
+
+![wpn_addon_scope_susat_4x]
+icon_name = s2wp_icon_wpn_addon_scope_susat_4x
+
+![wpn_addon_silencer]
+icon_name = s2wp_icon_wpn_addon_silencer
+
+![wpn_addon_silencer_45]
+icon_name = s2wp_icon_wpn_addon_silencer_45
+
+![wpn_addon_silencer_545]
+icon_name = s2wp_icon_wpn_addon_silencer_545
+
+![wpn_addon_silencer_556]
+icon_name = s2wp_icon_wpn_addon_silencer_556
+
+![wpn_addon_silencer_918]
+icon_name = s2wp_icon_wpn_addon_silencer_918
+
+![wpn_addon_silencer_919]
+icon_name = s2wp_icon_wpn_addon_silencer_919
+
+![wpn_addon_silencer_s_nato]
+icon_name = s2wp_icon_wpn_addon_silencer_s_nato
+
+![wpn_ak74]
+icon_name = s2wp_icon_wpn_ak74
+
+![wpn_ak74u]
+icon_name = s2wp_icon_wpn_ak74u
+
+![wpn_ak_762]
+icon_name = s2wp_icon_wpn_ak_762
+
+![wpn_binoc]
+icon_name = s2wp_icon_wpn_binoc
+
+![wpn_bm16]
+icon_name = s2wp_icon_wpn_bm16
+
+![wpn_colt1911]
+icon_name = s2wp_icon_wpn_colt1911
+
+![wpn_fort]
+icon_name = s2wp_icon_wpn_fort
+
+![wpn_g36]
+icon_name = s2wp_icon_wpn_g36
+
+![wpn_knife]
+icon_name = s2wp_icon_wpn_knife
+
+![wpn_m701]
+icon_name = s2wp_icon_wpn_m701
+
+![wpn_m702]
+icon_name = s2wp_icon_wpn_m702
+
+![wpn_mp5]
+icon_name = s2wp_icon_wpn_mp5
+
+![wpn_mp5_sd]
+icon_name = s2wp_icon_wpn_mp5_sd
+
+![wpn_pb]
+icon_name = s2wp_icon_wpn_pb
+
+![wpn_rpg7]
+icon_name = s2wp_icon_wpn_rpg7
+
+![wpn_saiga]
+icon_name = s2wp_icon_wpn_saiga
+
+![wpn_saiga_t]
+icon_name = s2wp_icon_wpn_saiga_t
+
+![wpn_toz34]
+icon_name = s2wp_icon_wpn_toz34
+
+![wpn_val]
+icon_name = s2wp_icon_wpn_val
+
+![wpn_vintorez]
+icon_name = s2wp_icon_wpn_vintorez
+
+![wpn_zubr]
+icon_name = s2wp_icon_wpn_zubr
+
+; --- end of icons

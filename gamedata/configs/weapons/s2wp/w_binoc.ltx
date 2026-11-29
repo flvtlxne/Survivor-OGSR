@@ -1,0 +1,303 @@
+[wpn_binoc]:identity_immunities,weapon_probability,default_weapon_params
+GroupControlSection			= spawn_group
+discovery_dependency		=
+$spawn						= "weapons\binocular"
+$npc						= on
+$prefetch 					= 8
+scheduled					= off
+cform						= skeleton
+class						= WP_BINOC
+hud							= wpn_binoc_hud
+
+ef_main_weapon_type			= 5
+ef_weapon_type				= 0
+
+reload_dof				= 0.0, 0.5, 5, 1.7
+
+flame_particles		   		= weapons\generic_weapon05
+smoke_particles		   		= weapons\generic_shoot_00
+
+fire_point               	= 0.0, 0.133, 0.161
+shell_point		 			= 0.0, 0.133, 0.047
+shell_dir		 			= 0.0, 0.0, 0.4
+shell_particles	 			= weapons\generic_shells
+
+position					= -0.08 , -0.05 , 0.05
+normal						= 0, 1, 0
+direction					= 0, 0, 1
+orientation					= 0 , -90, 70
+
+attach_angle_offset			= 3.080506,-1.493053,-1.202040
+attach_position_offset		= 0.080000,0.021273,0.100000
+attach_bone_name			= bip01_r_hand
+auto_attach					= false
+
+visual						= dynamics\devices\dev_binoculars\dev_binoculars.ogf
+description					= enc_equipment_devic_binocul1
+hand_dependence		 		= 1
+single_handed				= 0
+
+slot 			 		= 4
+animation_slot			= 13
+default_to_ruck			= false
+sprint_allowed			= true
+control_inertion_factor	= 1
+
+ammo_limit		 			= 0
+ammo_current		 		= 0
+ammo_elapsed		 		= 0
+
+ammo_mag_size		 		= 0
+ammo_class		 			= ammo_9x19_fmj
+
+inv_name		 			= binocular
+inv_name_short				= binocular
+inv_weight		 			= 1.0
+
+show_ammo					= false
+
+inv_grid_width				= 2
+inv_grid_height				= 1
+inv_grid_x					= 16
+inv_grid_y					= 8
+
+min_radius					= 100
+max_radius					= 150
+
+cost						= 200
+
+cam_relax_speed				= 5.5
+cam_dispersion				= 2
+cam_max_angle				= 5
+cam_max_angle_horz			= 5.0
+cam_step_angle_horz			= 0.5
+
+disp_vel_factor				= 0.1
+disp_crouch_factor			= 0.75
+disp_jump_factor			= 3
+
+ph_mass						= 1
+
+scope_status				= 1
+silencer_status				= 0
+grenade_launcher_status		= 0
+
+zoom_enabled				= true
+scope_texture					= wpn_crosshair_bino
+scope_zoom_factor			= 7.5
+
+fire_dispersion_base		= 0.1
+
+cam_relax_speed         	= 1.5
+cam_dispersion          	= 1.5
+cam_max_angle				= 7
+cam_max_angle_horz			= 10.0
+cam_step_angle_horz			= 1.5
+
+fire_dispersion_condition_factor = 5
+misfire_probability        = 0.0001
+misfire_start_condition		= 0.6
+misfire_end_condition		= 0.1
+misfire_start_prob	     	= 0.001
+misfire_end_prob	     	= 0.02
+condition_shot_dec      	= 0.00001
+condition_queue_shot_dec	= 0.00002
+
+PDM_disp_base           = 1.0
+PDM_disp_vel_factor     = 1.0
+PDM_disp_accel_factor   = 1.0
+PDM_disp_crouch         = 1.0
+PDM_disp_crouch_no_acc  = 1.0
+
+hit_power                	= 1
+hit_impulse		 		 	= 1
+hit_type					= fire_wound
+
+fire_distance            	= 1
+bullet_speed		 	 	= 1
+rpm                      	= 1
+rpm_empty_click 	 		= 1
+
+light_color		 			= 0.6,0.5,0.3
+light_range		 			= 3.0
+light_var_color		 		= 0.05
+light_var_range		 		= 0.5
+light_time 		 			= 0.2
+
+snd_draw					= weapons\binoculars\bino_draw
+snd_holster					= weapons\binoculars\bino_holster
+snd_gyro					= weapons\binoculars_gyro
+snd_zoomin					= weapons\bino_aim_in_1
+snd_zoomout					= weapons\bino_aim_out_1
+snd_shoot					= weapons\n_pb_shot
+snd_empty					= weapons\pistol_empty
+snd_reload					= weapons\pm_reload, 0.8
+snd_close					= weapons\generic_close
+
+vision_present				= true
+vis_frame_speed				= 4
+vis_frame_color				= 0.7,0.7,0.7,1.0
+found_snd					= detectors\DA-2_beep1
+
+[wpn_binoc_hud]:hud_base
+hud_collision_enabled							= false
+item_visual                 = dynamics\devices\dev_binoculars\dev_binoculars_hud
+zoom_hide_crosshair			= true
+attach_place_idx            = 0
+
+        item_orientation                 = 0.000000, 0.000000, 0.000000
+        item_position                    = 0.000000, 0.000000, 0.005500
+		
+        hands_orientation           = 6.000000, 5.000000, 4.000000
+        hands_position             = 0.035800, -0.106900, 0.125801
+		
+		hands_orientation_16x9           = 6.000000, 5.000000, 4.000000
+        hands_position_16x9              = 0.035800, -0.106900, 0.125801
+
+		aim_hud_offset_pos          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot          = -0.697134, 0.108560, -0.040080
+		
+        aim_hud_offset_pos_16x9          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot_16x9          = -0.697134, 0.108560, -0.040080
+        
+anm_show										   = binoculars_draw
+anm_hide										   = binoculars_holster
+anm_idle										   = binoculars_idle
+anm_idle_aim									   = binoculars_idle
+anm_idle_moving_slow							   = binoculars_idle_moving_slow
+anm_idle_moving									   = binoculars_idle_moving
+anm_idle_moving_crouch							   = binoculars_idle_moving_crouch
+anm_bore										   = binoculars_idle
+anm_idle_sprint                                    = binoculars_sprint
+
+anm_idle_sprint_start         					   = binoculars_sprint_start
+anm_idle_sprint_end          					   = binoculars_sprint_end
+
+
+blend_aim_start = aim_start, 1.3, 0.05    ; анимация входа в прицеливание
+blend_aim_end   = aim_end_abakan, 1.2, 0.2   ; анимация выхода из прицеливания  
+blend_aim_start_g = aim_start, 1.3, 0.05 ; анимация входа в прицеливание с активным ПГ
+blend_aim_end_g = aim_end_abakan, 1.2, 0.2   ; анимация выхода из прицеливания с активным ПГ
+blend_fakeshot  = fakeshot, 1.0, 1.0  ; анимация попытки выстрела при пустом магазине или клине
+
+
+
+[wpn_binoc1]:wpn_binoc
+cost						= 1000
+inv_weight		 			= 1.0
+hud							= wpn_binoc1_hud
+
+inv_grid_x			= 32
+inv_grid_y			= 30
+
+scope_texture					= wpn_crosshair_bino1
+scope_zoom_factor			= 20
+vision_present				= true
+
+scope_dynamic_zoom = false
+
+vis_frame_speed				= 0
+vis_frame_color				= 0.0,0.0,0.0,0.0
+found_snd					= weapons\draw_silent
+
+inv_name		 			= binocular1
+inv_name_short				= binocular1
+visual						= dynamics\devices\dev_binoculars\dev_binoculars1.ogf
+description					= enc_equipment_devic_binocular1
+
+
+[wpn_binoc1_hud]:wpn_binoc_hud
+hud_collision_enabled							= false
+item_visual                 = dynamics\devices\dev_binoculars\dev_binoculars1_hud
+
+        hands_orientation           = 6.000000, 5.000000, 4.000000
+        hands_position             = 0.035800, -0.106900, 0.125801
+		
+		hands_orientation_16x9           = 6.000000, 5.000000, 4.000000
+        hands_position_16x9              = 0.035800, -0.106900, 0.125801
+
+        item_orientation                 = 0.000000, 0.000000, 0.000000
+        item_position                    = 0.000200, -0.011100, 0.016800
+		
+		aim_hud_offset_pos          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot          = -0.697134, 0.108560, -0.040080
+		
+        aim_hud_offset_pos_16x9          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot_16x9          = -0.697134, 0.108560, -0.040080
+
+[wpn_binoc2]:wpn_binoc
+cost						= 2500
+inv_weight		 			= 1.0
+hud							= wpn_binoc2_hud
+
+inv_grid_x			= 34
+inv_grid_y			= 30
+
+scope_dynamic_zoom = true
+
+scope_texture					= wpn_crosshair_bino2
+scope_zoom_factor			= 7.5
+vision_present				= true
+vis_frame_speed				= 0
+vis_frame_color				= 0.0,0.0,0.0,0.0
+found_snd					= weapons\draw_silent
+
+inv_name		 			= binocular2
+inv_name_short				= binocular2
+visual						= dynamics\devices\dev_binoculars\dev_binoculars2.ogf
+description					= enc_equipment_devic_binocular2
+
+
+[wpn_binoc2_hud]:wpn_binoc_hud
+hud_collision_enabled							= false
+item_visual                 = dynamics\devices\dev_binoculars\dev_binoculars2_hud
+
+        hands_orientation           = 6.000000, 5.000000, 4.000000
+        hands_position             = 0.035800, -0.106900, 0.125801
+		
+		hands_orientation_16x9           = 6.000000, 5.000000, 4.000000
+        hands_position_16x9              = 0.035800, -0.106900, 0.125801
+		
+        aim_hud_offset_pos         = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot          = -0.646434, 0.108560, -0.040080
+		
+        aim_hud_offset_pos_16x9          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot_16x9          = -0.646434, 0.108560, -0.040080
+
+[wpn_binoc3]:wpn_binoc
+cost						= 5000
+inv_weight		 			= 1.0
+hud							= wpn_binoc3_hud
+
+inv_grid_x			= 36
+inv_grid_y			= 30
+scope_dynamic_zoom = true
+
+scope_texture					= wpn_crosshair_bino3
+scope_zoom_factor			= 6.5
+vision_present				= true
+
+inv_name		 			= binocular3
+inv_name_short				= binocular3
+visual						= dynamics\devices\dev_binoculars\dev_binoculars3.ogf
+description					= enc_equipment_devic_binocular3
+
+
+[wpn_binoc3_hud]:wpn_binoc_hud
+hud_collision_enabled							= false
+item_visual                 = dynamics\devices\dev_binoculars\dev_binoculars3_hud
+
+        hands_orientation           = 6.000000, 5.000000, 4.000000
+        hands_position             = 0.035800, -0.106900, 0.125801
+		
+		hands_orientation_16x9           = 6.000000, 5.000000, 4.000000
+        hands_position_16x9              = 0.035800, -0.106900, 0.125801
+		
+		item_orientation                 = 0.000000, 0.000000, 0.000000
+        item_position                    = 0.000000, 0.000000, 0.009500
+		
+        aim_hud_offset_pos          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot          = -0.659834, 0.108560, -0.040080
+		
+        aim_hud_offset_pos_16x9          = -0.051900, -0.182800, -0.270100
+        aim_hud_offset_rot_16x9          = -0.659834, 0.108560, -0.040080

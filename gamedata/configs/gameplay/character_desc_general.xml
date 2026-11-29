@@ -19,7 +19,7 @@
     <visual>actors\marouder_regular_3</visual>
     <supplies>
       	[spawn] \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
 
     </supplies>
@@ -43,9 +43,9 @@
     <visual>actors\marouder_scav_strong</visual>
     <supplies>
       	[spawn] \n
-      	wpn_fn2000 \n
-		wpn_desert_eagle \n
-		wpn_protecta \n
+      	wpn_g36 \n
+		wpn_colt1911 \n
+		wpn_saiga \n
       	ammo_5.56x45_ap \n
 		ammo_9x39_pab9 \n
 		ammo_12x76_zhekan \n
@@ -73,7 +73,7 @@
      <visual>actors\stalker_neutral\stalker_neutral_nauchniy</visual>
     <supplies>
       	[spawn] \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
 
     </supplies>
@@ -99,7 +99,7 @@
     <supplies>
       	[spawn] \n
       	mg_courier_pda \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
 
     </supplies>
@@ -664,8 +664,8 @@
       	[spawn] \n
       	device_torch \n
       	wpn_binoc \n
-      	wpn_pkm \n
-      	ammo_pkm_100 \n
+      	wpn_ak_762 \n
+      	ammo_7.62x39_ap \n
       	grenade_rgd5 \n
 
 	ammo_5.45x39_fmj \n
@@ -903,7 +903,7 @@
     <visual>actors\marouder_regular_4</visual>
     <supplies>
       	[spawn] \n
-      	wpn_m1891 = 1, scope \n
+      	wpn_m702 = 1, scope \n
       	ammo_12x70_buck \n
 
 	ammo_5.45x39_fmj \n
@@ -911,7 +911,7 @@
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
 	ammo_9x39_pab9 \n
-	ammo_7.62x54_7h1 \n
+	ammo_7.62x51_fmj \n
 
     </supplies>
 #include "gameplay\character_criticals_4.xml"
@@ -1029,7 +1029,7 @@
 		<crouch_type>0</crouch_type>
 		<supplies>
 			[spawn]\n
-      		wpn_pm \n
+      		wpn_fort \n
       		ammo_9x18_fmj = 1 \n
 			ammo_5.45x39_fmj \n
 			ammo_11.43x23_fmj \n
@@ -1058,7 +1058,7 @@
 		<crouch_type>0</crouch_type>
 		<supplies>
 			[spawn]\n
-      		wpn_pm \n
+      		wpn_fort \n
       		ammo_9x18_fmj = 1 \n
 			ammo_5.45x39_fmj \n
 			ammo_11.43x23_fmj \n
@@ -1087,7 +1087,7 @@
 		<crouch_type>0</crouch_type>
 		<supplies>
 			[spawn]\n
-      		wpn_pm \n
+      		wpn_fort \n
       		ammo_9x18_fmj = 1 \n
 			ammo_5.45x39_fmj \n
 			ammo_11.43x23_fmj \n
@@ -1479,7 +1479,7 @@
 		<crouch_type>0</crouch_type>
 		<supplies>
 			[spawn]\n
-      		wpn_pm \n
+      		wpn_fort \n
       		ammo_9x18_fmj = 1 \n
 
     </supplies>
@@ -1732,7 +1732,7 @@
     <visual>actors\stalker_hero\stalker_hero_military</visual>
     <supplies>
       [spawn] \n
-      wpn_pm \n
+      wpn_fort \n
       ammo_9x18_pmm \n
       grenade_f1 = 1 \n
 
@@ -1763,7 +1763,7 @@
     <visual>actors\stalker_soldier\stalker_soldier_4</visual>
     <supplies>
       [spawn] \n
-      wpn_pm \n
+      wpn_fort \n
       ammo_9x18_pmm \n
       grenade_f1 = 1 \n
 
@@ -1974,10 +1974,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2007,10 +2007,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2040,10 +2040,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2074,10 +2074,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2107,10 +2107,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2140,10 +2140,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2173,10 +2173,10 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_ak74 = 1, launcher \n
+      	wpn_ak_762 = 1, launcher \n
       	ammo_vog-25 \n
 
-	ammo_5.45x39_fmj \n
+	ammo_7.62x39_fmj \n
 	ammo_11.43x23_fmj \n
 	ammo_5.56x45_ss190 \n
 	ammo_9x19_fmj \n
@@ -2211,7 +2211,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
       	grenade_rgd5 \n
 
@@ -2530,7 +2530,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
 
 	ammo_5.45x39_fmj \n
@@ -2873,7 +2873,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
       	grenade_rgd5 \n
 
@@ -2910,7 +2910,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
       	grenade_rgd5 \n
       	marouder_lider_3pda \n
@@ -2984,7 +2984,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
       	grenade_rgd5 \n
 
@@ -3021,7 +3021,7 @@
     <supplies>
       	[spawn] \n
       	device_torch \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_9x18_fmj \n
       	grenade_rgd5 \n
 
@@ -3062,7 +3062,7 @@
       	[spawn] \n
       	device_torch \n
       	wpn_binoc \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_5.45x39_ap \n
       	ammo_5.56x45_ap \n
       	ammo_11.43x23_hydro \n
@@ -3094,7 +3094,7 @@
       	[spawn] \n
       	device_torch \n
       	wpn_binoc \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_5.45x39_ap \n
       	ammo_5.56x45_ap \n
       	ammo_11.43x23_hydro \n
@@ -3126,7 +3126,7 @@
       	[spawn] \n
       	device_torch \n
       	wpn_binoc \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_5.45x39_ap \n
       	ammo_5.56x45_ap \n
       	ammo_11.43x23_hydro \n
@@ -3158,7 +3158,7 @@
       	[spawn] \n
       	device_torch \n
       	wpn_binoc \n
-      	wpn_pm \n
+      	wpn_fort \n
       	ammo_5.45x39_ap \n
       	ammo_5.56x45_ap \n
       	ammo_11.43x23_hydro \n

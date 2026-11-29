@@ -1,0 +1,63 @@
+<w>
+	<!-- Survivor: temporary icons of the S2WP arsenal, the pack atlas as it is (100 px cells). Items pick them by icon_name (mod_system_survivor_s2wp.ltx). -->
+	<file name="ui\ui_icon_equipment_s2wp">
+		<texture id="s2wp_icon_ammo_7.62x39_ap" x="2500" y="1500" width="200" height="100" />
+		<texture id="s2wp_icon_ammo_7.62x39_fmj" x="2500" y="1400" width="200" height="100" />
+		<texture id="s2wp_icon_ammo_7.62x51_ap" x="2100" y="2000" width="200" height="100" />
+		<texture id="s2wp_icon_ammo_7.62x51_fmj" x="2100" y="2100" width="200" height="100" />
+		<texture id="s2wp_icon_bolt" x="2000" y="300" width="100" height="100" />
+		<texture id="s2wp_icon_grenade_f1" x="900" y="900" width="100" height="100" />
+		<texture id="s2wp_icon_grenade_rgd5" x="1000" y="900" width="100" height="100" />
+		<texture id="s2wp_icon_wpn_addon_grenade_launcher" x="2100" y="1100" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_grenade_launcher_m203" x="2100" y="1000" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope" x="1800" y="200" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_acog_4x" x="2300" y="100" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_g36" x="2500" y="600" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_nightforce_4x" x="2300" y="300" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_nightforce_6x" x="2300" y="200" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_pao_2x" x="2100" y="200" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_pk" x="2700" y="0" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_pso_4x" x="2100" y="0" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_pso_8x" x="2100" y="100" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds1" x="2300" y="500" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds2" x="2100" y="400" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds3" x="2100" y="500" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds4" x="2500" y="500" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds5" x="2500" y="400" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds6" x="2500" y="300" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rds_pistol" x="2500" y="100" width="100" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_rnbw_2x" x="2300" y="0" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_ss_en1" x="2300" y="400" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_ss_en2" x="2100" y="300" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_susat" x="1900" y="100" width="100" height="100" />
+		<texture id="s2wp_icon_wpn_addon_scope_susat_4x" x="2600" y="100" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer" x="1800" y="100" width="100" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_45" x="2300" y="800" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_545" x="2100" y="600" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_556" x="2300" y="700" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_918" x="2100" y="700" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_919" x="2100" y="900" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_addon_silencer_s_nato" x="2100" y="800" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_ak74" x="500" y="500" width="500" height="200" />
+		<texture id="s2wp_icon_wpn_ak74u" x="0" y="1600" width="400" height="200" />
+		<texture id="s2wp_icon_wpn_ak_762" x="1000" y="500" width="500" height="200" />
+		<texture id="s2wp_icon_wpn_binoc" x="1600" y="800" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_bm16" x="600" y="100" width="300" height="100" />
+		<texture id="s2wp_icon_wpn_colt1911" x="1800" y="400" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_fort" x="1200" y="700" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_g36" x="0" y="3200" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_knife" x="1800" y="800" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_m701" x="600" y="3600" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_m702" x="3300" y="100" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_mp5" x="0" y="1000" width="400" height="200" />
+		<texture id="s2wp_icon_wpn_mp5_sd" x="0" y="1000" width="400" height="200" />
+		<texture id="s2wp_icon_wpn_pb" x="1500" y="600" width="200" height="100" />
+		<texture id="s2wp_icon_wpn_rpg7" x="0" y="3400" width="500" height="200" />
+		<texture id="s2wp_icon_wpn_saiga" x="3300" y="3600" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_saiga_t" x="2700" y="2200" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_toz34" x="0" y="2700" width="600" height="200" />
+		<texture id="s2wp_icon_wpn_val" x="1200" y="200" width="500" height="200" />
+		<texture id="s2wp_icon_wpn_vintorez" x="0" y="400" width="500" height="200" />
+		<texture id="s2wp_icon_wpn_zubr" x="2300" y="3600" width="500" height="200" />
+	</file>
+</w>

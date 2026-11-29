@@ -1,5 +1,5 @@
 function pri_b301_zulus_reward(first_speaker, second_speaker)
-	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_pkm_zulus")
+	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_ak_762")
 end
 
 function pri_a17_reward(first_speaker, second_speaker)
@@ -13,7 +13,7 @@ function pri_a17_reward(first_speaker, second_speaker)
 end
 
 function actor_has_pri_a17_gauss_rifle(first_speaker, second_speaker)
-	return db.actor:object("pri_a17_gauss_rifle") ~= nil
+	return db.actor:object("wpn_m701") ~= nil
 end
 
 function actor_hasnt_pri_a17_gauss_rifle(first_speaker, second_speaker)
@@ -68,7 +68,7 @@ end
 -- Pripyat B35
 
 function pri_b35_transfer_svd(first_speaker, second_speaker)
-	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_svd")
+	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_m701")
 	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "ammo_7.62x54_7h1")
 end
 
@@ -217,7 +217,7 @@ function pri_b305_sell_strelok_notes(first_speaker, second_speaker)
 		end
 	end
 
-	if db.actor:object("wpn_gauss") ~= nil then
+	if db.actor:object("wpn_m701") ~= nil then
 		dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "ammo_gauss", 2)
 	else
 		dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "medkit_scientic", 3)

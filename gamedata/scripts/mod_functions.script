@@ -423,7 +423,7 @@ function clear_weapons_around()
 local sim = alife()
 for i=1,65534 do
 local sobj = sim:object(i)
-	if sobj and isWeapon(sobj) and sobj:name():find("wpn_lr300") and sobj.position:distance_to(db.actor:position()) < 20 then
+	if sobj and isWeapon(sobj) and sobj:name():find("wpn_g36") and sobj.position:distance_to(db.actor:position()) < 20 then
 		--alife():release(alife():object(db.actor:object(obj):id()), true)
 		alife():release(sobj, true)
 	end
@@ -512,7 +512,7 @@ end
 
 
 function lw_stranger_give_weapon(first_speaker, second_speaker)
-    dialogs.relocate_item_section(second_speaker, "wpn_pm", "in")
+    dialogs.relocate_item_section(second_speaker, "wpn_fort", "in")
 	dialogs.relocate_item_section(second_speaker, "ammo_9x18_fmj", "in")
 	dialogs.relocate_item_section(second_speaker, "ammo_9x18_fmj", "in")
 	dialogs.relocate_item_section(second_speaker, "ammo_9x18_fmj", "in")
@@ -853,19 +853,19 @@ end
 function lider_treasure_set1()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
@@ -963,57 +963,57 @@ end
 function lider_treasure_set6()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set7()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_x2.7","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_x2.7","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_x2.7","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_x2.7","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_x2.7","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set8()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher_m203","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_grenade_launcher","scenar_maroder_lider5_treasure"})
 end
 end
 
@@ -1083,57 +1083,57 @@ end
 function lider_treasure_set11()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_detector","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set12()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set13()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x1.6","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_rds2","scenar_maroder_lider5_treasure"})
 end
 end
 
@@ -1213,38 +1213,38 @@ end
 function lider_treasure_set16()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x3.0","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x3.0","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x3.0","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x3.0","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_x3.0","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set17()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_night","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_night","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_night","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_night","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_night","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_pso_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
@@ -1348,38 +1348,38 @@ end
 function lider_treasure_set21()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_night","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_night","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_night","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_night","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_night","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
 function lider_treasure_set22()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_dusk","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_dusk","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_dusk","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_dusk","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_susat_dusk","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_scope_acog_4x","scenar_maroder_lider5_treasure"})
 end
 end
 
@@ -1430,19 +1430,19 @@ end
 function lider_treasure_set24()
 rnd = math.random(1, 5)
 if rnd == 1 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider1_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider1_treasure"})
 end
 if rnd == 2 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider2_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider2_treasure"})
 end
 if rnd == 3 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider3_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider3_treasure"})
 end
 if rnd == 4 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider4_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider4_treasure"})
 end
 if rnd == 5 then 
-xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer","scenar_maroder_lider5_treasure"})
+xr_effects.spawn_object_in(actor, npc, {"wpn_addon_silencer_545","scenar_maroder_lider5_treasure"})
 end
 end
 

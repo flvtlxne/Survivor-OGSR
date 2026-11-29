@@ -60,8 +60,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_ap = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_ap = 1 \n
       wpn_pb \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 2 \n
@@ -98,8 +98,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_svu \n
-      ammo_7.62x54_7h1 = 1 \n
+      wpn_m701 \n
+      ammo_7.62x51_ap = 1 \n
       wpn_pb \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 1 \n
@@ -136,8 +136,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_ap = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_ap = 1 \n
       wpn_pb \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 2 \n
@@ -174,7 +174,7 @@
 
       [spawn] \n
 	  wpn_fort \n
-	  wpn_groza \n
+	  wpn_val \n
       ammo_9x18_pmm = 1 \n
       ammo_9x39_ap = 1 \n
       grenade_f1 = 2 \n
@@ -227,7 +227,7 @@
 		<supplies>
 
       [spawn] \n
-      pri_a17_gauss_rifle \n
+      wpn_m701 \n
       wpn_colt1911 = 1 \n
 	  ammo_gauss = 1 \n
       ammo_11.43x23_fmj = 1 \n
@@ -351,8 +351,8 @@
 		<supplies>
 
       [spawn] \n
-	  wpn_abakan \n
-	  ammo_5.45x39_ap = 1 \n
+	  wpn_ak_762 \n
+	  ammo_7.62x39_ap = 1 \n
 	  wpn_fort \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 1 \n
@@ -431,8 +431,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_ap = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_ap = 1 \n
 	  wpn_fort \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 1 \n
@@ -467,8 +467,8 @@
 		<supplies>
 
       [spawn] \n
-	  wpn_ak74 \n
-	  ammo_5.45x39_fmj = 1 \n
+	  wpn_ak_762 \n
+	  ammo_7.62x39_fmj = 1 \n
 	  wpn_fort \n
       ammo_9x18_fmj = 1 \n
       grenade_f1 = 1 \n
@@ -506,8 +506,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_fmj = 1 \n
 	  wpn_fort \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 1 \n
@@ -542,8 +542,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_ak74 = 1, launcher \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 = 1, launcher \n
+      ammo_7.62x39_fmj = 1 \n
 	  wpn_fort \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 2 \n
@@ -679,8 +679,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_ap = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_ap = 1 \n
       wpn_fort \n
       ammo_9x18_fmj = 1 \n
       grenade_f1 = 2 \n
@@ -838,7 +838,7 @@
 
       [spawn] \n
       device_torch \n
-      wpn_pkm_zulus = 1 \n
+      wpn_ak_762 = 1 \n
       ammo_pkm_100 = 1 \n
 
 #include "gameplay\character_items.xml"
@@ -895,8 +895,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_ak74 \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 \n
+      ammo_7.62x39_fmj = 1 \n
 
 #include "gameplay\character_items.xml"
 #include "gameplay\character_food.xml"
@@ -924,8 +924,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_ak74 \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 \n
+      ammo_7.62x39_fmj = 1 \n
 
 #include "gameplay\character_items.xml"
 #include "gameplay\character_food.xml"
@@ -953,8 +953,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_ak74 \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 \n
+      ammo_7.62x39_fmj = 1 \n
 
 #include "gameplay\character_items.xml"
 #include "gameplay\character_food.xml"
@@ -982,8 +982,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_ak74 \n
-      ammo_5.45x39_fmj = 1 \n
+      wpn_ak_762 \n
+      ammo_7.62x39_fmj = 1 \n
 
 #include "gameplay\character_items.xml"
 #include "gameplay\character_food.xml"
@@ -1014,7 +1014,7 @@
 		<supplies>
 
       [spawn] \n
-      wpn_groza \n
+      wpn_val \n
       ammo_9x39_ap = 1 \n
       wpn_fort \n
       ammo_9x18_pmm = 1 \n
@@ -1061,7 +1061,7 @@
       [spawn] \n
       wpn_g36 \n
       ammo_5.56x45_ap = 1 \n
-      wpn_usp \n
+      wpn_colt1911 \n
       ammo_11.43x23_hydro = 1 \n
       grenade_f1 = 1 \n
 
@@ -1093,7 +1093,7 @@
 		<supplies>
       [spawn] \n
       wpn_rpg7 \n
-      wpn_usp = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
       grenade_rgd5 = 1 \n
 
@@ -1126,7 +1126,7 @@
 
       [spawn] \n
       wpn_rpg7 \n
-      wpn_usp = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
       grenade_rgd5 = 1 \n
 
@@ -1158,7 +1158,7 @@
 		<supplies>
 
       [spawn] \n
-      wpn_usp = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
 	  pri_b35_lab_x8_key \n
 
@@ -1190,9 +1190,9 @@
 		<supplies>
 
       [spawn] \n
-      wpn_lr300 = 1, scope \n
+      wpn_g36 = 1, scope \n
       ammo_5.56x45_ap = 1 \n
-      wpn_usp = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
 
 #include "gameplay\character_items_nd.xml"
@@ -1223,9 +1223,9 @@
 		<supplies>
 
       [spawn] \n
-      wpn_lr300 = 1, scope \n
+      wpn_g36 = 1, scope \n
       ammo_5.56x45_ap = 1 \n
-      wpn_usp = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
 
 #include "gameplay\character_items_nd.xml"
@@ -1257,8 +1257,8 @@
 		<supplies>
 
       [spawn] \n
-      wpn_svd = 1 \n
-      ammo_7.62x54_7h1 = 3 \n
+      wpn_m701 = 1 \n
+      ammo_7.62x51_ap = 3 \n
       wpn_colt1911 = 1 \n
       ammo_11.43x23_fmj = 1 \n
       grenade_f1 = 1 \n
@@ -1289,9 +1289,9 @@
 		<supplies>
 
       [spawn] \n
-      wpn_protecta = 1 \n
+      wpn_saiga = 1 \n
       ammo_12x76_zhekan = 1 \n
-      wpn_desert_eagle = 1 \n
+      wpn_colt1911 = 1 \n
       ammo_11.43x23_hydro = 1 \n
       grenade_f1 = 1 \n
 	  pri_b36_monolith_hiding_place_pda = 1 \n
@@ -1399,8 +1399,8 @@
     <supplies>
       [spawn] \n
 
-      wpn_abakan = 1, scope \n
-      ammo_5.45x39_ap = 1 \n
+      wpn_ak_762 = 1, scope \n
+      ammo_7.62x39_ap = 1 \n
       wpn_fort \n
       ammo_9x18_pmm = 1 \n
       grenade_f1 = 2 \n
@@ -1436,9 +1436,9 @@
       
       wpn_vintorez \n
       ammo_9x39_ap = 1 \n
-	  wpn_sig220 = 1 \n
+	  wpn_colt1911 = 1 \n
 	  ammo_11.43x23_hydro = 1 \n
-      wpn_spas12 \n
+      wpn_saiga \n
       ammo_12x76_zhekan = 1 \n
       grenade_f1 = 4 \n
 

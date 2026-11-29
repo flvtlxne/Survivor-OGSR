@@ -3484,10 +3484,10 @@ end
 -- Survivor: кнопка "Разобрать всё". Сколько наборов деталей даёт каждый
 -- ствол - так же, как у кнопок для отдельного оружия.
 local take_apart_parts = {
-	wpn_pm = 1, pm_wrecked = 1, wpn_pb = 1, wpn_bm16 = 1, wpn_usp = 1,
-	wpn_hpsa = 1, wpn_toz34 = 2, wpn_ak74u = 2, aksu_wrecked = 2,
-	wpn_ak74 = 2, wpn_lr300 = 2, wpn_vintorez = 2, wpn_bizon = 1,
-	wpn_sayga = 2, wpn_m1891 = 1,
+	wpn_fort = 1, pm_wrecked = 1, wpn_pb = 1, wpn_bm16 = 1, wpn_mp5 = 1,
+	wpn_colt1911 = 1, wpn_toz34 = 2, wpn_ak74u = 2, aksu_wrecked = 2,
+	wpn_ak_762 = 2, wpn_g36 = 2, wpn_vintorez = 2, wpn_zubr = 1,
+	wpn_saiga = 2, wpn_m701 = 1,
 }
 
 -- Всё оружие в рюкзаке, которое можно разобрать. Оружие в слотах пропускаем.
@@ -3619,19 +3619,19 @@ end
 -- Survivor: доступность кнопок пересчитываем каждый кадр, а не только при
 -- открытии окна: разобранное оружие пропадает из инвентаря с задержкой.
 function mechanical_take_apart:refresh_buttons()
-	self.btn_1:Enable(actor_has_all("wpn_pm") or actor_has_all("pm_wrecked"))
+	self.btn_1:Enable(actor_has_all("wpn_fort") or actor_has_all("pm_wrecked"))
 	self.btn_2:Enable(actor_has_all("wpn_pb"))
 	self.btn_3:Enable(actor_has_all("wpn_bm16"))
-	self.btn_4:Enable(actor_has_all("wpn_usp"))
-	self.btn_5:Enable(actor_has_all("wpn_hpsa"))
+	self.btn_4:Enable(actor_has_all("wpn_mp5"))
+	self.btn_5:Enable(actor_has_all("wpn_colt1911"))
 	self.btn_6:Enable(actor_has_all("wpn_toz34"))
 	self.btn_7:Enable(actor_has_all("wpn_ak74u") or actor_has_all("aksu_wrecked"))
-	self.btn_8:Enable(actor_has_all("wpn_ak74"))
-	self.btn_9:Enable(actor_has_all("wpn_lr300"))
+	self.btn_8:Enable(actor_has_all("wpn_ak_762"))
+	self.btn_9:Enable(actor_has_all("wpn_g36"))
 	self.btn_10:Enable(actor_has_all("wpn_vintorez"))
-	self.btn_11:Enable(actor_has_all("wpn_bizon"))
-	self.btn_12:Enable(actor_has_all("wpn_sayga"))
-	self.btn_13:Enable(actor_has_all("wpn_m1891"))
+	self.btn_11:Enable(actor_has_all("wpn_zubr"))
+	self.btn_12:Enable(actor_has_all("wpn_saiga"))
+	self.btn_13:Enable(actor_has_all("wpn_m701"))
 	for i = 1, 13 do
 		self["ind_" .. i]:Show(self["btn_" .. i]:IsEnabled())
 	end
@@ -3665,9 +3665,9 @@ end
 
 function mechanical_take_apart:btn1()
 	
-	if db.actor:object("wpn_pm") ~= nil then
+	if db.actor:object("wpn_fort") ~= nil then
 		if xr_conditions.actor_in_slot_pm() == false then
-			take_apart_remove("wpn_pm")
+			take_apart_remove("wpn_fort")
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
 			xr_effects.dec_counter(db.actor, nil, {"generator",1})
@@ -3717,9 +3717,9 @@ end
 
 function mechanical_take_apart:btn4()
 
-	if db.actor:object("wpn_usp") ~= nil then
+	if db.actor:object("wpn_mp5") ~= nil then
 		if xr_conditions.actor_in_slot_usp() == false then
-			take_apart_remove("wpn_usp")
+			take_apart_remove("wpn_mp5")
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
 			xr_effects.dec_counter(db.actor, nil, {"generator",1})
@@ -3732,9 +3732,9 @@ end
 
 function mechanical_take_apart:btn5()
 
-	if db.actor:object("wpn_hpsa") ~= nil then
+	if db.actor:object("wpn_colt1911") ~= nil then
 		if xr_conditions.actor_in_slot_hpsa() == false then
-			take_apart_remove("wpn_hpsa")
+			take_apart_remove("wpn_colt1911")
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
 			xr_effects.dec_counter(db.actor, nil, {"generator",1})
@@ -3787,9 +3787,9 @@ end
 
 function mechanical_take_apart:btn8()
 
-	if db.actor:object("wpn_ak74") ~= nil then
+	if db.actor:object("wpn_ak_762") ~= nil then
 		if xr_conditions.actor_in_slot_ak74() == false then
-			take_apart_remove("wpn_ak74")
+			take_apart_remove("wpn_ak_762")
 			mod_achievements.give_parts()
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
@@ -3803,9 +3803,9 @@ end
 
 function mechanical_take_apart:btn9()
 
-	if db.actor:object("wpn_lr300") ~= nil then
+	if db.actor:object("wpn_g36") ~= nil then
 		if xr_conditions.actor_in_slot_lr300() == false then
-			take_apart_remove("wpn_lr300")
+			take_apart_remove("wpn_g36")
 			mod_achievements.give_parts()
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
@@ -3835,9 +3835,9 @@ end
 
 function mechanical_take_apart:btn11()
 
-	if db.actor:object("wpn_bizon") ~= nil then
+	if db.actor:object("wpn_zubr") ~= nil then
 		if xr_conditions.actor_in_slot_bizon() == false then
-			take_apart_remove("wpn_bizon")
+			take_apart_remove("wpn_zubr")
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
 			xr_effects.dec_counter(db.actor, nil, {"generator",1})
@@ -3850,9 +3850,9 @@ end
 
 function mechanical_take_apart:btn12()
 
-	if db.actor:object("wpn_sayga") ~= nil then
+	if db.actor:object("wpn_saiga") ~= nil then
 		if xr_conditions.actor_in_slot_sayga() == false then
-			take_apart_remove("wpn_sayga")
+			take_apart_remove("wpn_saiga")
 			mod_achievements.give_parts()
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
@@ -3866,9 +3866,9 @@ end
 
 function mechanical_take_apart:btn13()
 
-	if db.actor:object("wpn_m1891") ~= nil then
+	if db.actor:object("wpn_m701") ~= nil then
 		if xr_conditions.actor_in_slot_mosin() == false then
-			take_apart_remove("wpn_m1891")
+			take_apart_remove("wpn_m701")
 			mod_achievements.give_parts()
 			soundtrack.repair_sounds()
 			xr_effects.dec_counter(db.actor, nil, {"generator",1})
@@ -4047,7 +4047,7 @@ function mechanical_construct:btn1()
 	mod_craft.take("usp_part2", 1)
 	mod_craft.take("usp_part3", 1)
 	mod_craft.take("usp_part4", 1)
-	alife():create('wpn_usp', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_mp5', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	db.actor:give_info_portion("actor_has_usp")
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
@@ -4059,7 +4059,7 @@ function mechanical_construct:btn2()
 	mod_craft.take("hpsa_part2", 1)
 	mod_craft.take("hpsa_part3", 1)
 	mod_craft.take("hpsa_part4", 1)
-	alife():create('wpn_hpsa', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	--db.actor:give_info_portion("actor_has_hpsa")
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
@@ -4096,7 +4096,7 @@ function mechanical_construct:btn5()
 	mod_craft.take("ak_part2", 1)
 	mod_craft.take("ak_part3", 1)
 	mod_craft.take("ak_part4", 1)
-	alife():create('wpn_ak74', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_ak_762', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	--db.actor:give_info_portion("actor_has_ak74")
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
@@ -4109,7 +4109,7 @@ function mechanical_construct:btn6()
 	mod_craft.take("trs_part3", 1)
 	mod_craft.take("trs_part4", 1)
 	mod_craft.take("trs_part5", 1)
-	alife():create('wpn_lr300', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_g36', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	--db.actor:give_info_portion("actor_has_lr300")
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
@@ -4134,7 +4134,7 @@ function mechanical_construct:btn8()
 	mod_craft.take("bizon_part_3", 1)
 	mod_craft.take("bizon_part_4", 1)
 	mod_craft.take("aksu_part4", 1)
-	alife():create('wpn_bizon', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_zubr', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
 
@@ -4145,7 +4145,7 @@ function mechanical_construct:btn9()
 	mod_craft.take("sayga_part_2", 1)
 	mod_craft.take("sayga_part_3", 1)
 	mod_craft.take("sayga_part_4", 1)
-	alife():create('wpn_sayga', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	alife():create('wpn_saiga', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	xr_effects.dec_counter(db.actor, nil, {"generator",1})
 end
 

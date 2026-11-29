@@ -15,7 +15,7 @@ function spawn_some()
 
 --xr_effects.spawn_object(actor, nil, {"veh_uaz_buhanka","travel_point_lonl_house","0","45"})
 
---alife():create('wpn_ak74', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_ak_762', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.45x39_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.45x39_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.45x39_fmj', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -23,21 +23,21 @@ function spawn_some()
 --alife():create('wpn_ak74u', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('wpn_bm16', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('grenade_f1', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_hpsa', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_lr300', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_g36', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.56x45_ss190', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.56x45_ss190', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_5.56x45_ss190', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('wpn_pb', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('grenade_rgd5', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('wpn_toz34', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_usp', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('wpn_vintorez', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_sayga', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_saiga', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_12x70_buck', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -49,7 +49,7 @@ function spawn_some()
 
 --alife():create('novice_outfit', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_addon_silencer', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_silencer_545', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
 --alife():create('usp_part1', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('usp_part2', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -143,18 +143,18 @@ function spawn_some()
 --alife():create('car_item_wiring', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('car_item_akumulator', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_addon_scope', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_x2.7', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_detector', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_night', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_silencer', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_pso_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_pso_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_pso_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_pso_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_silencer_545', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('wpn_addon_grenade_launcher', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_susat', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_susat_x1.6', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_susat_x3.0', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_susat_dusk', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_scope_susat_night', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_grenade_launcher_m203', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_acog_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_rds2', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_acog_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_acog_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_acog_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_grenade_launcher', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
 --alife():create('detector_simple', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('detector_advanced', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -169,7 +169,7 @@ function spawn_some()
 --xr_effects.workshop_artefact_spawn()
 
 --alife():create('af_teleport_item', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_bizon', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_zubr', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
 --alife():create('item_komp_monitor', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('item_komp_block', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -198,7 +198,7 @@ function spawn_some()
 
 --alife():create('m_cat_e', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
 
---xr_effects.spawn_object_in(actor, npc, {"wpn_sayga","lonl_house_invbox_3"})
+--xr_effects.spawn_object_in(actor, npc, {"wpn_saiga","lonl_house_invbox_3"})
 
 --xr_effects.spawn_object(actor, nil, {"static_bloodsucker","lonl_house_pnt3_walk"})
 
@@ -217,8 +217,8 @@ function spawn_some()
 --alife():create('medkit', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('bandage', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_m1891', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('scope_pu', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_m701', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_scope_pso_4x', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('ammo_7.62x54_7h1', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('upgr_item_mosin_1', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 --alife():create('upgr_item_mosin_2', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
@@ -246,8 +246,8 @@ function spawn_some()
 
 --alife():create('mg_legend_npc9', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id())
 
---alife():create('wpn_fort500', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_m1891', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_saiga_t', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_m701', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
 --xr_effects.spawn_object(actor, nil, {"veh_hl2baggi","test_car_point1", "0","-90"})
 
@@ -282,8 +282,8 @@ function spawn_some()
 
 --alife():create('novice_outfit', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 
---alife():create('wpn_fn2000', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
---alife():create('wpn_addon_silencer', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_g36', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+--alife():create('wpn_addon_silencer_545', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 	
 end
 
@@ -355,16 +355,16 @@ end
 
 
 function spawn_details()
-alife():create('wpn_ak74', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_ak_762', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('wpn_ak74u', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_bizon', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_zubr', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('wpn_bm16', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_pm', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_fort', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('wpn_pb', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_hpsa', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_lr300', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_g36', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('wpn_toz34', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
-alife():create('wpn_usp', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+alife():create('wpn_colt1911', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('wpn_vintorez', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('upgr_item_ak74_1', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
 alife():create('upgr_item_ak74_2', db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())

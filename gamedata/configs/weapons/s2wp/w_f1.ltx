@@ -1,0 +1,133 @@
+[grenade_f1]:identity_immunities,weapon_probability,default_weapon_params
+grenade_remove_time		= 60000
+detonation_threshold_hit= 200
+GroupControlSection		= spawn_group
+discovery_dependency	=
+$spawn 					= "weapons\grenades\f1"
+$prefetch				= 128
+class					= G_F1
+cform					= skeleton
+visual					= dynamics\weapons\wpn_grenades\wpn_f1
+inv_name				= st_grenade_f1
+inv_name_short			= st_grenade_f1
+inv_weight				= 0.3
+description				= st_grenade_f1_descr
+ef_weapon_type			= 10
+default_to_ruck			= false
+sprint_allowed			= true
+control_inertion_factor	= 1
+
+enable_bore_state		= false
+
+inv_grid_width			= 1
+inv_grid_height			= 1
+inv_grid_x				= 9
+inv_grid_y				= 9
+
+kill_msg_x				= 1
+kill_msg_y				= 232
+kill_msg_width			= 13
+kill_msg_height			= 23
+
+animation_slot			= 7
+single_handed			= 1
+
+slot					= 3
+hud						= grenade_f1_hud
+force_min				= 10
+force_const				= 25
+force_max				= 30
+force_grow_speed		= 15
+easy_second_throw = true
+
+destroy_time			= 2500
+
+cost					= 500
+
+blast					= 3.20
+blast_r					= 10
+blast_impulse			= 150
+
+blast_impulse_factor	 = 1
+
+frags					= 24
+frags_r					= 26
+frag_hit				= 0.99
+frag_hit_impulse		= 50
+
+hit_type_blast			= explosion
+hit_type_frag			= fire_wound
+
+up_throw_factor			= 1.2
+
+explode_particles		 = explosions\explosion_01
+
+light_color		         = 1.9,1.4,0.5
+light_range		         = 25.0
+light_time 		         = 0.85
+
+fragment_speed				= 50
+explode_duration			= 3
+
+snd_draw						 = weapons\grenade\draw
+snd_holster						= weapons\grenade\hide, 0.6
+snd_explode = grenade_f1_snd_explode
+snd_checkout = weapons\generic_checkout, 1.0, 0.4
+snd_throw               = weapons\grenade_throw
+attach_position_offset	= -0.053,-0.089,0.0
+attach_angle_offset		= 0,0,0
+attach_bone_name		=
+
+bone_name				= bip01_r_hand
+position_offset			 = 0.0,0.0,0.0
+angle_offset			 = 1.570790,1.570790,3.92699
+
+throw_point = 0.3, 0.45, 0.5
+throw_point2 = 0.19, 0.0, 0.53
+throw_dir				 = 0,0,1
+wm_size                  = 0.1
+
+wallmark_section		 =explosion_marks
+
+[grenade_f1_hud]:hud_base
+hud_collision_enabled							= false
+fire_point				= 0,0,0
+fire_bone				= wpn_body
+
+attach_place_idx			= 0
+item_visual				= dynamics\weapons\wpn_grenades\wpn_f1_hud
+
+
+item_position							= 0, 0, 0
+item_orientation						= 0, 0, 0
+
+        hands_orientation           = 9.000000, -2.000000, 3.190000
+        hands_position              = 0.068424, -0.008896, 0.037366
+
+        hands_orientation_16x9           = 9.000000, -2.000000, 3.190000
+        hands_position_16x9              = 0.068424, -0.008896, 0.037366
+
+
+
+anm_hide								= hoc_grenade_holster, f1_holster
+anm_idle								= hoc_grenade_idle, idle
+anm_idle_moving							= hoc_grenade_walk_ik, f1_walk
+
+anm_idle_sprint_start         						  = hoc_grenade_sprint_start, f1_holster
+anm_idle_sprint_end         						   = hoc_grenade_sprint_end, f1_draw
+
+
+
+anm_idle_sprint							= hoc_grenade_sprint, idle
+anm_show								= hoc_grenade_draw, f1_draw
+anm_throw_begin							= hoc_grenade_strong_throw_start, f1_throw_strong_start
+anm_throw_idle							= hoc_grenade_strong_throw_idle, f1_throw_strong_idle
+anm_throw								= hoc_grenade_strong_throw_end, f1_throw_strong_end
+anm_throw_begin_secondary 				= hoc_grenade_light_throw_start, f1_throw_strong_start
+anm_throw_idle_secondary				= hoc_grenade_light_throw_idle
+anm_throw_secondary      				= hoc_grenade_light_throw_end, f1_throw_strong_end
+
+third_person_throw_point_offset                    = -0.05,0.848,0.706
+throw_dir                                          = 0,0,1
+throw_point                                        = 0.0,0.4,0.3
+

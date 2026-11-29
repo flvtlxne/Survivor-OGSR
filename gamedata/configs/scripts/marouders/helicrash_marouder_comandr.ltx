@@ -13,10 +13,11 @@ on_hit = hit
 [walker@start]
 path_walk = helicrash_pnt1_walk
 path_look = helicrash_pnt1_look
-on_info = {+actor_has_usp} walker@1 %=give_items(wpn_usp)%
-on_info2 = {+actor_has_hpsa} walker@1 %=give_items(wpn_hpsa)%
-on_info3 = {+actor_has_aksu} walker@1 %=give_items(wpn_ak74u)%
-on_info4 = {-actor_has_aksu -actor_has_usp -actor_has_hpsa} walker@1
+on_info = {+actor_has_ak74} walker@1 %=give_weapon_with_scope(wpn_ak_762:wpn_addon_scope_pk)%
+on_info2 = {+actor_has_usp} walker@1 %=give_items(wpn_mp5)%
+on_info3 = {+actor_has_hpsa} walker@1 %=give_items(wpn_colt1911)%
+on_info4 = {+actor_has_aksu} walker@1 %=give_items(wpn_ak74u)%
+on_info5 = {-actor_has_ak74 -actor_has_aksu -actor_has_usp -actor_has_hpsa} walker@1
 
 [walker@1]
 path_walk = helicrash_pnt1_walk

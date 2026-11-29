@@ -588,15 +588,15 @@ end
 
 function is_pistol(npc, item)
 	local section = item:section()
-	if(section=="wpn_beretta")
+	if(section=="wpn_colt1911")
 	or(section=="wpn_colt1911")
-	or(section=="wpn_desert_eagle")
+	or(section=="wpn_colt1911")
 	or(section=="wpn_fort")
-	or(section=="wpn_hpsa")
+	or(section=="wpn_colt1911")
 	or(section=="wpn_pb")
-	or(section=="wpn_pm")
-	or(section=="wpn_usp")
-	or(section=="wpn_walther") then
+	or(section=="wpn_fort")
+	or(section=="wpn_colt1911")
+	or(section=="wpn_colt1911") then
 		db.actor.pistol = section
 	end
 end
@@ -624,11 +624,11 @@ end
 
 function is_gun(npc, item)
 	local section = item:section()
-	if(section=="wpn_abakan")
-	or(section=="wpn_ak74")
+	if(section=="wpn_ak_762")
+	or(section=="wpn_ak_762")
 	or(section=="wpn_ak74u")
-	or(section=="wpn_groza")
-	or(section=="wpn_sig550")
+	or(section=="wpn_val")
+	or(section=="wpn_g36")
 	or(section=="wpn_vintorez") then
 		db.actor.gun = section
 	end
@@ -659,8 +659,8 @@ function is_shootgun(npc, item)
 	local section = item:section()
 	if(section=="wpn_bm16")
 	or(section=="wpn_toz34")
-	or(section=="wpn_wincheaster1300")
-	or(section=="wpn_spas12") then
+	or(section=="wpn_saiga")
+	or(section=="wpn_saiga") then
 		db.actor.shootgun = section
 	end
 end

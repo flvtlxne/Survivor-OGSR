@@ -1260,18 +1260,18 @@ end
 
 function actor_has_nimble_weapon(actor, npc)
 	local need_item = {}
-	need_item["wpn_groza_nimble"] = true
-	need_item["wpn_desert_eagle_nimble"] = true
-	need_item["wpn_fn2000_nimble"] = true
-	need_item["wpn_g36_nimble"] = true
-	need_item["wpn_protecta_nimble"] = true
-	need_item["wpn_mp5_nimble"] = true
-	need_item["wpn_sig220_nimble"] = true
-	need_item["wpn_spas12_nimble"] = true
-	need_item["wpn_usp_nimble"] = true
-	need_item["wpn_vintorez_nimble"] = true
-	need_item["wpn_svu_nimble"] = true
-	need_item["wpn_svd_nimble"] = true
+	need_item["wpn_val"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_g36"] = true
+	need_item["wpn_g36"] = true
+	need_item["wpn_saiga"] = true
+	need_item["wpn_mp5"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_saiga"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_vintorez"] = true
+	need_item["wpn_m701"] = true
+	need_item["wpn_m701"] = true
 	for k,v in pairs(need_item) do
 		if actor:object(k) ~= nil then
 			return true
@@ -1282,18 +1282,18 @@ end
 
 function actor_has_active_nimble_weapon(actor, npc)
 	local need_item = {}
-	need_item["wpn_groza_nimble"] = true
-	need_item["wpn_desert_eagle_nimble"] = true
-	need_item["wpn_fn2000_nimble"] = true
-	need_item["wpn_g36_nimble"] = true
-	need_item["wpn_protecta_nimble"] = true
-	need_item["wpn_mp5_nimble"] = true
-	need_item["wpn_sig220_nimble"] = true
-	need_item["wpn_spas12_nimble"] = true
-	need_item["wpn_usp_nimble"] = true
-	need_item["wpn_vintorez_nimble"] = true
-	need_item["wpn_svu_nimble"] = true
-	need_item["wpn_svd_nimble"] = true
+	need_item["wpn_val"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_g36"] = true
+	need_item["wpn_g36"] = true
+	need_item["wpn_saiga"] = true
+	need_item["wpn_mp5"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_saiga"] = true
+	need_item["wpn_colt1911"] = true
+	need_item["wpn_vintorez"] = true
+	need_item["wpn_m701"] = true
+	need_item["wpn_m701"] = true
 
 	if actor:item_in_slot(2) ~= nil and need_item[actor:item_in_slot(2):section()] == true then
 		return true
@@ -1919,7 +1919,7 @@ end
 
 function has_last_pm()
 	local item_sections	= {
-		[1] = "wpn_pm"
+		[1] = "wpn_fort"
 	}
 	local needed = 1
 	local count	= 0
@@ -1998,7 +1998,7 @@ function actor_weapon_in_slots(section)
 end
 
 function actor_in_slot_pm()
-	return actor_weapon_in_slots("wpn_pm")
+	return actor_weapon_in_slots("wpn_fort")
 end
 
 function actor_in_slot_pb()
@@ -2010,11 +2010,11 @@ function actor_in_slot_obrez()
 end
 
 function actor_in_slot_usp()
-	return actor_weapon_in_slots("wpn_usp")
+	return actor_weapon_in_slots("wpn_mp5")
 end
 
 function actor_in_slot_hpsa()
-	return actor_weapon_in_slots("wpn_hpsa")
+	return actor_weapon_in_slots("wpn_colt1911")
 end
 
 function actor_in_slot_toz()
@@ -2026,11 +2026,11 @@ function actor_in_slot_aksu()
 end
 
 function actor_in_slot_ak74()
-	return actor_weapon_in_slots("wpn_ak74")
+	return actor_weapon_in_slots("wpn_ak_762")
 end
 
 function actor_in_slot_lr300()
-	return actor_weapon_in_slots("wpn_lr300")
+	return actor_weapon_in_slots("wpn_g36")
 end
 
 function actor_in_slot_vintorez()
@@ -2038,15 +2038,15 @@ function actor_in_slot_vintorez()
 end
 
 function actor_in_slot_bizon()
-	return actor_weapon_in_slots("wpn_bizon")
+	return actor_weapon_in_slots("wpn_zubr")
 end
 
 function actor_in_slot_sayga()
-	return actor_weapon_in_slots("wpn_sayga")
+	return actor_weapon_in_slots("wpn_saiga")
 end
 
 function actor_in_slot_mosin()
-	return actor_weapon_in_slots("wpn_m1891")
+	return actor_weapon_in_slots("wpn_m701")
 end
 
 
@@ -2055,10 +2055,10 @@ function actor_shotguns_use()
 if db.actor and db.actor:alive() and db.actor:active_item() and 
 ( db.actor:active_item():section()=="wpn_bm16"
 or db.actor:active_item():section()=="wpn_toz34" 
-or db.actor:active_item():section()=="wpn_spas12" 
-or db.actor:active_item():section()=="wpn_protecta" 
-or db.actor:active_item():section()=="wpn_sayga" 
-or db.actor:active_item():section()=="wpn_wincheaster1300" )  
+or db.actor:active_item():section()=="wpn_saiga" 
+or db.actor:active_item():section()=="wpn_saiga" 
+or db.actor:active_item():section()=="wpn_saiga" 
+or db.actor:active_item():section()=="wpn_saiga" )  
 and ( db.actor:active_item():section()~="grenade_f1" or db.actor:active_item():section()~="grenade_rgd5" ) then
 	return true
 	end
@@ -2456,7 +2456,7 @@ end
 
 function actor_armed_mosin()
 if db.actor and db.actor:alive() and db.actor:active_item() and 
- db.actor:active_item():section()=="wpn_m1891"
+ db.actor:active_item():section()=="wpn_m701"
 and ( db.actor:active_item():section()~="grenade_f1" or db.actor:active_item():section()~="grenade_rgd5" ) then
 		return true
 	end

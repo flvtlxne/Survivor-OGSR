@@ -98,5 +98,98 @@
       <texture>wpn_crosshair_add_r</texture>
     </auto_static>
   </wpn_crosshair_bino>
+  <!-- Survivor: overlays of the S2WP pack scopes -->
+  <wpn_crosshair_empty x="0" y="0" width="1024" height="768">
+    <auto_static x="85" y="0" width="854" height="768" stretch="1">
+      <texture></texture>
+    </auto_static>
+    <auto_static x="0" y="0" width="86" height="768" stretch="1">
+      <texture></texture>
+    </auto_static>
+    <auto_static x="939" y="0" width="85" height="768" stretch="1">
+      <texture></texture>
+    </auto_static>
+  </wpn_crosshair_empty>
+  <wpn_crosshair_bino1 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_bino1</texture>
+    </auto_static>
+  </wpn_crosshair_bino1>
+  <wpn_crosshair_bino2 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_bino2</texture>
+    </auto_static>
+  </wpn_crosshair_bino2>
+  <wpn_crosshair_bino3 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_bino3</texture>
+    </auto_static>
+  </wpn_crosshair_bino3>
+  <wpn_crosshair_pso x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_pso</texture>
+    </auto_static>
+  </wpn_crosshair_pso>
+  <wpn_crosshair_pso2 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_pso2</texture>
+    </auto_static>
+  </wpn_crosshair_pso2>
+  <wpn_crosshair_acog x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_acog</texture>
+    </auto_static>
+  </wpn_crosshair_acog>
+  <wpn_crosshair_susat x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_susat</texture>
+    </auto_static>
+  </wpn_crosshair_susat>
+  <wpn_crosshair_rnbw x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_rnbw</texture>
+    </auto_static>
+  </wpn_crosshair_rnbw>
+  <wpn_crosshair_pao x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_pao</texture>
+    </auto_static>
+  </wpn_crosshair_pao>
+  <wpn_crosshair_es2 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_es2</texture>
+    </auto_static>
+  </wpn_crosshair_es2>
+  <wpn_crosshair_es1 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_es1</texture>
+    </auto_static>
+  </wpn_crosshair_es1>
+  <wpn_crosshair_es2_1 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_es2_1</texture>
+    </auto_static>
+  </wpn_crosshair_es2_1>
+  <wpn_crosshair_g3 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_g3</texture>
+    </auto_static>
+  </wpn_crosshair_g3>
+  <wpn_crosshair_es1_1 x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_es1_1</texture>
+    </auto_static>
+  </wpn_crosshair_es1_1>
+  <wpn_crosshair_gauss x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_gauss</texture>
+    </auto_static>
+  </wpn_crosshair_gauss>
+  <wpn_crosshair_pu x="0" y="0" width="1024" height="768">
+    <auto_static x="0" y="0" width="1024" height="768" stretch="1">
+      <texture>wpn_crosshair_pu</texture>
+    </auto_static>
+  </wpn_crosshair_pu>
+
 </w>
 

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="windows-1251" ?>
+<string_table>
+	<string id="kb_switch_nv">
+		<text>ПНВ прицела</text>
+	</string>
+	<string id="kb_switch_reticle">
+		<text>Смена типа прицельной сетки</text>
+	</string>
+</string_table>

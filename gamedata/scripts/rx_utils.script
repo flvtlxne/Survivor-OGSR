@@ -404,6 +404,9 @@ function parse_item_weapon_packet(ret,stpk)
 	ret.addon_flags = stpk:r_u8()
 	ret.ammo_type = stpk:r_u8()
 	ret.xz1 = stpk:r_u8()
+	-- Survivor (S2WP engine, SPAWN_VERSION 131): the scopes_sect entry of the attached scope, the last byte of the weapon state;
+	-- set_weapon_data must write it back, or the engine reads a stray byte as the entry
+	ret.cur_scope = stpk:r_elapsed() > 0 and stpk:r_u8() or 0
 	return ret
 end
 
@@ -457,7 +460,27 @@ function fill_item_weapon_packet(ret,stpk)
 	stpk:w_u8(ret.addon_flags)
 	stpk:w_u8(ret.ammo_type)
 	stpk:w_u8(ret.xz1)
+	stpk:w_u8(ret.cur_scope or 0)
 	return ret
+end
+
+-- Survivor: the scopes_sect entry (from 0, repeats skipped, as the engine counts them) a scope item goes into when attached:
+-- the last entry with that scope_name, as CWeaponMagazined::Attach picks it. nil - the weapon does not take it
+function scope_entry_index(wpn_sec, scope_sec)
+	local ini = system_ini()
+	local idx, seen, n = nil, {}, 0
+	for _, e in ipairs(parse_list(nil, wpn_sec, "scopes_sect")) do
+		local att = e .. "_attach"
+		local sect = (ini:section_exist(att) and ini:line_exist(att, "attach_hud_visual")) and att or e
+		if not seen[sect] and ini:section_exist(sect) then
+			seen[sect] = true
+			if ini:line_exist(sect, "scope_name") and ini:r_string(sect, "scope_name") == scope_sec then
+				idx = n
+			end
+			n = n + 1
+		end
+	end
+	return idx
 end
 
 function writevu8uN(pk,v)

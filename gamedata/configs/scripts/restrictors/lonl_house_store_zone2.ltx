@@ -17,20 +17,20 @@ on_game_timer = 10|sr_idle@3
 ; Выдаём инфопоршены за стволы:
 [sr_idle@3]
 on_info = {=actor_has_item(wpn_ak74u) -actor_has_aksu} sr_idle@3_1
-on_info2 = {=actor_has_item(wpn_ak74) -actor_has_ak74} sr_idle@3_2
-on_info3 = {=actor_has_item(wpn_hpsa) -actor_has_hpsa} sr_idle@3_3
-on_info4 = {=actor_has_item(wpn_lr300) -actor_has_lr300} sr_idle@3_4
+on_info2 = {=actor_has_item(wpn_ak_762) -actor_has_ak74} sr_idle@3_2
+on_info3 = {=actor_has_item(wpn_colt1911) -actor_has_hpsa} sr_idle@3_3
+on_info4 = {=actor_has_item(wpn_g36) -actor_has_lr300} sr_idle@3_4
 on_info5 = {=actor_has_item(wpn_toz34) -actor_has_toz} sr_idle@3_5
-on_info6 = {=actor_has_item(wpn_usp) -actor_has_usp} sr_idle@3_6
+on_info6 = {=actor_has_item(wpn_mp5) -actor_has_usp} sr_idle@3_6
 on_info7 = {=actor_has_item(wpn_vintorez) -actor_has_vss} sr_idle@3_7
-on_info8 = {=actor_has_item(wpn_bizon) -actor_has_bizon} sr_idle@3_8
-on_info9 = {=actor_has_item(wpn_sayga) -actor_has_sayga} sr_idle@3_9
-on_info10 = {=actor_has_item(wpn_m1891) -actor_has_mosin} sr_idle@3_10
+on_info8 = {=actor_has_item(wpn_zubr) -actor_has_bizon} sr_idle@3_8
+on_info9 = {=actor_has_item(wpn_saiga) -actor_has_sayga} sr_idle@3_9
+on_info10 = {=actor_has_item(wpn_m701) -actor_has_mosin} sr_idle@3_10
 ; это только для "Мастера":
-on_info11 = {=actor_has_item(wpn_ak74_mg) -actor_has_ak74} sr_idle@3_2
-on_info12 = {=actor_has_item(wpn_fort500) -actor_has_fort500} sr_idle@3_11
-on_info13 = {=actor_has_item(wpn_vityaz) -actor_has_vityaz} sr_idle@3_12
-on_info14 = {=actor_has_item(wpn_groza) -actor_has_groza} sr_idle@3_13
+on_info11 = {=actor_has_item(wpn_ak_762) -actor_has_ak74} sr_idle@3_2
+on_info12 = {=actor_has_item(wpn_saiga_t) -actor_has_fort500} sr_idle@3_11
+on_info13 = {=actor_has_item(wpn_mp5_sd) -actor_has_vityaz} sr_idle@3_12
+on_info14 = {=actor_has_item(wpn_val) -actor_has_groza} sr_idle@3_13
 
 [sr_idle@3_1]
 on_game_timer = 1|sr_idle@3 %+actor_has_aksu%

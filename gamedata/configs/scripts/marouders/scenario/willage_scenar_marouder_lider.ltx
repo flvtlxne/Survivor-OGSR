@@ -14,8 +14,8 @@ scenar_maroder_lider1_info
 [walker@start]
 path_walk = willage_avtoritet2_walk1
 path_look = willage_avtoritet2_look
-on_info = {+actor_has_usp} remark@1 %=give_items(wpn_usp)%
-on_info2 = {+actor_has_hpsa} remark@1 %=give_items(wpn_hpsa)%
+on_info = {+actor_has_usp} remark@1 %=give_items(wpn_mp5)%
+on_info2 = {+actor_has_hpsa} remark@1 %=give_items(wpn_colt1911)%
 on_info3 = {+actor_has_aksu} remark@1 %=give_items(wpn_ak74u)%
 on_info4 = {-actor_has_aksu -actor_has_usp -actor_has_hpsa} remark@1
 
@@ -84,7 +84,7 @@ combat_ignore_keep_when_attacked = true
 def_state_moving1 = sprint
 def_state_moving2 = sprint
 def_state_moving3 = sprint
-on_signal       = arriwed|walker@alarm2 %=spawn_maroder_boss1ambush =give_items(wpn_pm)%
+on_signal       = arriwed|walker@alarm2 %=spawn_maroder_boss1ambush =give_items(wpn_fort)%
 
 [walker@alarm2]
 path_walk = willage_avtoritet2_walk2

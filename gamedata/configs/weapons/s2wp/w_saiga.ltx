@@ -1,0 +1,1142 @@
+[wpn_saiga]:identity_immunities,weapon_probability,default_weapon_params
+GroupControlSection     = spawn_group
+discovery_dependency    =
+$spawn               	= "weapons\ak-74u"   ; name and section in level editor
+$npc              		= on
+$prefetch               = 8
+scheduled               = off                                ; option for ALife Simulator
+cform                   = skeleton
+class                = WP_AK74         ; class of the weapon that corresponding to CPP class
+min_radius           = 30           ; [] for AI
+max_radius           = 100          ; [] for AI
+description          = st_wpn_saiga_descr
+
+shell_drop_mifire_delay = 0.7
+shell_drop_mifire = true
+
+scope_kick_scale  = 0.24
+scope_kick_return = 3.4
+scope_kick_power  = 0.7
+scope_kick_shift = 8.0
+
+def_hide_bones = scope_rail
+
+
+ef_main_weapon_type     = 2
+ef_weapon_type          = 6
+
+default_to_ruck         = false
+sprint_allowed          = true
+control_inertion_factor = 1.0
+
+;---DOF-------------------------------------------------------------------------
+zoom_dof             = 0.5, 1.0, 180
+reload_dof           = 0.0, 0.5, 5, 1.7
+;-------------------------------------------------------------------------------
+
+;-------------------------------------------------------------------------------
+holder_range_modifier   = 1.0                       ; во сколько раз увеличивается eye_range
+holder_fov_modifier     = 0.7              ; во сколько раз увеличивается eye_fov
+;-------------------------------------------------------------------------------
+upgrades                = up_gr_ab_ak74u, up_gr_cd_ak74u, up_gr_ef_ak74u, up_gr_k_ak74u
+installed_upgrades      =
+upgrade_scheme          = upgrade_scheme_u9d
+
+
+cost              		= 5500            ; the price of the item
+
+ammo_limit              = 2102          ; obsolete
+
+misfire_probability        = 0.005 ;вероЯтность осечки при максимальном износе  !!!old - now not working
+;изношенность, при которой поЯвлЯетсЯ шанс осечки
+misfire_start_condition		= 0.6
+;изношеность при которой шанс осечки становитсЯ константным
+misfire_end_condition		= 0.1
+;шанс осечки при изношености больше чем misfireStartCondition
+misfire_start_prob	     	= 0.003
+;шанс осечки при изношености больше чем misfireEndCondition
+misfire_end_prob	     	= 0.045
+;увеличение изношености при одиночном выстреле
+condition_shot_dec      	= 0.0028
+;увеличение изношености при выстреле очередью
+condition_queue_shot_dec	= 0.0028
+weapon_class			 	= shotgun
+
+
+ammo_elapsed            = 10           ; obsolete
+ammo_mag_size        	= 10           ; clip (magazine) size
+fire_modes           	= 1
+
+ammo_class		 			= ammo_12x70_buck, ammo_12x76_zhekan, ammo_12x76_dart
+grenade_class        	= ammo_vog-25, ammo_vog-25p         ; name of the ltx-section of used grenades
+
+launch_speed            = 0
+hand_dependence         = 1
+single_handed           = 0
+
+slot                    = 2                ; // secondary
+animation_slot          = 8                ; type of the animation that will be used
+
+inv_name          		= st_wpn_saiga                    ; name in inventory
+inv_name_short       	= st_wpn_saiga
+inv_weight									= 3.81						; weight in inventory
+inv_grid_width     = 6
+inv_grid_height    = 2
+inv_grid_x         = 33
+inv_grid_y         = 36
+
+kill_msg_x			= 0
+kill_msg_y			= 123
+kill_msg_width		= 69
+kill_msg_height		= 30
+
+;-------------------------------------------------------------------------------
+;params of weapon recoil
+fire_dispersion_base       = 0.45      ;угол (в градусах) базовой дисперсии оружия (оружия зажатого в тисках)
+control_inertion_factor    = 1.1f
+
+;отдача
+cam_relax_speed         = 12	;скорость возврата в исходное положение
+cam_relax_speed_ai      = 360
+cam_dispersion          = 4.5	;увеличениЯ угла (в градусах) с каждым выстрелом
+cam_dispersion_inc		= 4.5	;увеличениe cam_dispersion с каждым выстрелом
+cam_dispersion_frac		= 0.95
+cam_max_angle			= 24.0	;максимальный угол отдачи
+cam_max_angle_horz		= 24.0	;(degree) maximum shot horizontal degree
+cam_step_angle_horz		= 5.0	;(degree) size of step camera moved in horizontal position while shooting
+
+zoom_cam_relax_speed		= 12     ; scope & ironsight
+zoom_cam_relax_speed_ai		= 120.75
+zoom_cam_dispersion			= 4.2
+zoom_cam_dispersion_inc		= 4.2
+zoom_cam_dispersion_frac	= 0.95
+zoom_cam_max_angle			= 20.0
+zoom_cam_max_angle_horz		= 20.0
+zoom_cam_step_angle_horz	= 4.0
+
+fire_dispersion_condition_factor    = 15         ;увеличение дисперсии в процентах при максимальном износе
+;-------------------------------------------------------------------------------
+
+
+        orientation                      = 0.000000, 0.000000, 0.000000
+        position                         = -0.026000, -0.171000, -0.013000
+
+fire_point             		=  0.0, 0.262, 0.447		; position (3rd person view) for particles of fire
+fire_point2            		=  0.0, 0.262, 0.547		; position (3rd person view) for particles of fire (when shooting with secondary fire)
+
+flame_particles								= ghost_particles\weapons\flame_eft_sa58
+smoke_particles								= ghost_particles\weapons\flame_eft_shotgun
+silencer_smoke_particles   					= weapons\new_effects\smoke_silencer_sniper_rifle
+grenade_flame_particles = weapons\generic_weapon01
+;overheating_particles = weapons\group_new\muzzle_smoke_sil_pistol_dist
+overheating_flame_particles  = weapons\generic_weapon05
+overheating_after_shoot_particles = ghost_particles\weapons\wpn_grp\generic_smoke_eft_barrel_smoke_trail
+overheating_shot_inc = 0.008
+overheating_shot_dec = 0.0015
+overheating_rpm_factor = 0.1
+overheating_misfire_factor = 0.005
+overheating_condition_factor = 0.0001
+
+shell_point             = -0.020000,0.167000,0.082000
+shell_dir               = 0.0, 0.0, 0.4
+shell_particles         = weapons\12ga
+
+
+
+PDM_disp_base 				= 1.0
+PDM_disp_vel_factor 		= 1.3
+PDM_disp_accel_factor 		= 1.3
+PDM_disp_crouch	 			= 1.0
+PDM_disp_crouch_no_acc		= 1.0
+
+; ttc
+hit_power        			= 1.1
+hit_impulse      			= 120
+hit_type 					= fire_wound
+
+
+hit_probability_gd_novice  = 0.45
+hit_probability_gd_stalker = 0.50
+hit_probability_gd_veteran = 0.55
+hit_probability_gd_master  = 0.60
+
+fire_distance            	= 50
+bullet_speed			 	= 220		
+rpm											= 280
+rpm_empty_click         = 200
+; end ttc
+
+use_aim_bullet          = true                ;Поддерживается ли первая суппер пуля
+time_to_aim             = 1.0
+
+
+
+hud                        = wpn_saiga_hud            ; name of the section of the hud
+
+;--STRAP PARAMETERS-----------------------------------------------------------------
+;под мишкой
+        strap_bone0                      = bip01_spine2
+        strap_bone1                      = bip01_spine1
+        strap_orientation                = -0.174533, -0.087266, 0.174533
+        strap_position                   = -0.224000, -0.387000, 0.056000
+
+startup_ammo            = 90
+visual                  = dynamics\weapons\wpn_saiga\wpn_saiga.ogf
+
+light_disabled                                = false
+light_color             = 0.6,0.5,0.3
+light_range             = 5
+light_var_color         = 0.05
+light_var_range         = 0.5
+light_time              = 0.2
+
+ph_mass                 = 4
+;cost                   = 2100
+
+
+scopes_sect = scope_saiga_pso_4x, scope_saiga_pso_8x, scope_saiga_acog_4x, scope_saiga_rnbw_2x, scope_saiga_pao_2x, scope_saiga_nightforce_4x, scope_saiga_nightforce_6x, scope_saiga_ss_en2, scope_saiga_rds1, scope_saiga_rds2, scope_saiga_rds3, scope_saiga_rds4, scope_saiga_rds5, scope_saiga_rds6, scope_saiga_pk, scope_saiga_susat_4x
+
+
+;addons
+scope_status               = 0                     ; 0 - no addon
+silencer_status            = 0                   ; 1 - permanent
+grenade_launcher_status    = 0                   ; 2 - attachable
+
+zoom_enabled            = true                                                ; (on,off)zoom mode (right mouse button)
+zoom_rotate_time        = 0.25
+scope_zoom_factor       = 80                                                 ; fov for zoom mode
+
+;scope_name              = wpn_addon_scope       ; section name for the attachable scope
+scope_x                     = 43		; offset in inventory icon
+scope_y                     = -10
+silencer_name           = wpn_addon_silencer_545    ; section name for the attachable silencer
+silencer_x                  = 150		; offset in inventory icon
+silencer_y                  = 11
+;grenade_launcher_name   = wpn_addon_grenade_launcher; section name for the attachable grenade launcher
+;grenade_launcher_x      = 126                ; offset in inventory icon
+;grenade_launcher_y      = 24
+
+snd_draw                                          = weapons\vepr\show
+snd_holster                                       = weapons\vepr\hide
+
+snd_zoom_in           = weapons\aimin\aim_in_1, 0.3
+snd_zoom_out             = weapons\aimout\aim_out_1, 0.3
+
+snd_shoot               				                          = wpn_saiga_snd_shoot
+snd_shoot_actor													  = wpn_saiga_snd_shoot_actor
+snd_silncer_shot				                                  = wpn_545_c_snd_silenced
+snd_silncer_shoot_actor				                              = wpn_545_c_snd_silenced_actor
+
+snd_empty                                          = weapons\ak74u\ak74u_empty
+snd_reload                          = weapons\ak12\ak12_reload
+snd_reload_empty                    = weapons\ak12\ak12_reload_empty
+snd_reload_misfire                  = weapons\ak12\ak12_misfire
+
+snd_changefiremode   = weapons\firemode, 1.0, 0, 1.0
+
+;настройки для глушителя
+silencer_hit_power      = 0.55, 0.55, 0.55, 0.55
+silencer_hit_impulse    = 120
+silencer_fire_distance  = 250
+silencer_bullet_speed   = 600
+
+
+
+
+silencer_light_color    = 0.6,0.5,0.3
+silencer_light_range    = 0.01
+silencer_light_var_color= 0.05
+silencer_light_var_range= 0.5
+silencer_light_time     = 0.2
+shell3d_enable = true ; OGSR
+CartridgeInTheChamberEnabled = true ; OGSR
+
+
+[wpn_saiga_hud]:hud_base
+
+blend_aim_start = aim_start, 1.3, 0.1    ; анимация входа в прицеливание
+blend_aim_end   = aim_end_abakan, 1.2, 0.5   ; анимация выхода из прицеливания  
+blend_aim_start_g = aim_start, 1.3, 0.1 ; анимация входа в прицеливание с активным ПГ
+blend_aim_end_g = aim_end_abakan, 1.2, 0.5   ; анимация выхода из прицеливания с активным ПГ
+blend_fakeshot  = fakeshot, 1.0, 1.0  ; анимация попытки выстрела при пустом магазине или клине
+
+zoom_hide_crosshair        = true
+attach_place_idx        = 0
+item_visual                = dynamics\weapons\wpn_saiga\wpn_saiga_hud.ogf
+
+
+
+attach_place_idx                                   = 0
+fire_bone                                          = wpn_body
+fire_bone2                                         = wpn_body
+        fire_point                       = -0.004675, -0.002950, 0.345626
+fire_point2                                        = 0.000000,-0.048600,0.264600
+
+shell_bone                                         = wpn_body
+shell_dir                                          = 0.0, 1.0, 0.0
+shell_point                                        = 0.000000,0.000000,-0.118500
+zoom_hide_crosshair                                = true
+
+        hands_orientation           = 0.000000, 0.000000, 0.000000
+        hands_position              = 0.011525, -0.011350, 0.055900
+        hands_orientation_16x9           = 0.000000, 0.000000, 0.000000
+        hands_position_16x9              = 0.011525, -0.011350, 0.055900
+        aim_hud_offset_pos          = -0.069800, 0.020800, -0.063090
+        aim_hud_offset_rot          = -0.011050, 0.000750, 0.000000
+        aim_hud_offset_pos_16x9          = -0.069800, 0.020800, -0.063090
+        aim_hud_offset_rot_16x9          = -0.011050, 0.000750, 0.000000
+
+        gl_hud_offset_pos           = -0.051100, -0.256099, 0.064100
+        gl_hud_offset_rot           = -0.467960, 0.037690, 0.052000
+		
+        gl_hud_offset_pos_16x9           = -0.051100, -0.256099, 0.064100
+        gl_hud_offset_rot_16x9           = -0.467960, 0.037690, 0.052000
+	
+
+item_position									   = 0,0,0
+item_orientation								   = 0,0,0
+
+anm_show										   = ak12_draw
+anm_hide                						   = ak12_holster
+anm_idle                						   = ak12_idle
+anm_idle_aim            						   = ak12_idle_aim
+anm_idle_sprint         						   = ak12_sprint
+anm_idle_moving         						   = ak12_moving
+anm_idle_moving_slow    						   = ak12_moving_slow
+anm_idle_moving_crouch							   = ak12_crouch
+anm_idle_moving_crouch_slow							   = ak12_crouch, 0.7
+anm_shoot_aim              				   = ak12_shoot_aim, shoot
+anm_shoot               						   = ak12_shoot, shoot
+anm_reload              						   = ak12_reload, reload
+anm_reload_empty             					   = ak12_reload_empty, reload_empty
+anm_reload_misfire								   = ak12_misfire, misfire
+anm_reload_misfire_empty								   = ak12_misfire, misfire_empty
+anm_bore                						   = ak12_idle_aim
+anm_idle_aim_moving                 			   = ak12_moving_aim
+anm_idle_aim_moving_slow                 			   = ak12_moving_aim, 0.7
+anm_idle_aim_moving_crouch                 			   = ak12_moving_aim, 0.7
+anm_idle_aim_moving_crouch_slow                 			   = ak12_moving_aim, 0.6
+
+anm_idle_aim_scope_moving                 			   = ak12_moving_aim
+anm_idle_aim_scope_moving_slow                 			   = ak12_moving_aim, 0.7
+anm_idle_aim_scope_moving_crouch                 			   = ak12_moving_aim, 0.7
+anm_idle_aim_scope_moving_crouch_slow                 			   = ak12_moving_aim, 0.6
+anm_shoot_aim_scope              				   = ak12_shoot_aim, shoot
+anm_shoot_aim_scope_last             			   = ak12_shoot_aim, idle_empty
+anm_shoot_aim_scope_w_gl 						   = ak12_w_gl_shoot_aim, shoot_w_gl
+anm_shoot_aim_scope_last_w_gl					   = ak12_w_gl_shoot_aim, idle_w_gl_empty
+
+anm_idle_sprint_start         						   = ak12_sprint_start
+anm_idle_sprint         						   = ak12_sprint
+anm_idle_sprint_end         						   	   = ak12_sprint_end
+
+anm_idle_aim_moving_empty           			   = ak12_moving_aim, idle_empty
+anm_idle_aim_moving_slow_empty                 			   = ak12_moving_aim, idle_empty, 0.7
+anm_idle_aim_moving_crouch_empty                 			   = ak12_moving_aim, idle_empty, 0.7
+anm_idle_aim_moving_crouch_slow_empty                 			   = ak12_moving_aim, idle_empty, 0.6
+
+anm_idle_aim_scope_moving_empty           			   = ak12_moving_aim, idle_empty
+anm_idle_aim_scope_moving_slow_empty                 			   = ak12_moving_aim, idle_empty, 0.7
+anm_idle_aim_scope_moving_crouch_empty                 			   = ak12_moving_aim, idle_empty, 0.7
+anm_idle_aim_scope_moving_crouch_slow_empty                 			   = ak12_moving_aim, idle_empty, 0.6
+anm_show_empty									   = ak12_draw, idle_empty
+anm_hide_empty                					   = ak12_holster, idle_empty
+anm_idle_empty                					   = ak12_idle, idle_empty
+anm_idle_aim_empty            					   = ak12_idle_aim, idle_empty
+anm_idle_sprint_empty         					   = ak12_sprint, idle_empty
+anm_idle_moving_empty         					   = ak12_moving, idle_empty
+anm_idle_moving_slow_empty    					   = ak12_moving_slow, idle_empty
+anm_idle_moving_crouch_empty					   = ak12_crouch, idle_empty
+anm_idle_moving_crouch_slow_empty					   = ak12_crouch, idle_empty, 0.7
+anm_shoot_aim_last             			   = ak12_shoot_aim, idle_empty
+anm_shoot_last               					   = ak12_shoot, idle_empty
+anm_bore_empty                					   = ak12_idle_aim, idle_empty
+
+anm_idle_sprint_start_empty         					   = ak12_sprint_start, idle_empty
+anm_idle_sprint_empty         					   = ak12_sprint, idle_empty
+anm_idle_sprint_end_empty         					   = ak12_sprint_end, idle_empty
+
+
+anm_show_jammed										   = ak12_draw, draw_misfire
+anm_hide_jammed                						   = ak12_holster, holster_misfire
+anm_idle_jammed                						   = ak12_idle, idle_misfire
+anm_idle_aim_jammed            						   = ak12_idle_aim, idle_misfire
+anm_idle_moving_jammed         						   = ak12_moving, idle_misfire
+anm_idle_moving_slow_jammed    						   = ak12_moving_slow, idle_misfire
+anm_idle_moving_crouch_jammed							   = ak12_crouch, idle_misfire
+anm_idle_moving_crouch_slow_jammed							   = ak12_crouch, idle_misfire, 0.7
+anm_shoot_aim_jammed              				   = ak12_shoot_aim, shoot_misfire
+anm_shoot_jammed               						   = ak12_shoot, shoot_misfire
+anm_bore_jammed                						   = ak12_idle_aim, idle_misfire
+anm_idle_aim_moving_jammed                 			   = ak12_moving_aim, idle_misfire
+anm_idle_aim_moving_slow_jammed                 			   = ak12_moving_aim, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_jammed                 			   = ak12_moving_aim, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_slow_jammed                 			   = ak12_moving_aim, idle_misfire, 0.6
+
+anm_idle_aim_scope_moving_jammed                 			   = ak12_moving_aim, idle_misfire
+anm_idle_aim_scope_moving_slow_jammed                 			   = ak12_moving_aim, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_jammed                 			   = ak12_moving_aim, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_slow_jammed                 			   = ak12_moving_aim, idle_misfire, 0.6
+anm_shoot_aim_scope_jammed              				   = ak12_shoot_aim, shoot_misfire
+anm_shoot_aim_scope_last_jammed             			   = ak12_shoot_aim, shoot_misfire
+anm_shoot_aim_scope_jammed_w_gl 						   = ak12_w_gl_shoot_aim, shoot_w_gl_misfire
+anm_shoot_aim_scope_last_jammed_w_gl					   = ak12_w_gl_shoot_aim, shoot_w_gl_misfire
+
+anm_idle_sprint_start_jammed         						   = ak12_sprint_start, idle_misfire
+anm_idle_sprint_jammed         						   = ak12_sprint, sprint_misfire
+anm_idle_sprint_end_jammed         						   	   = ak12_sprint_end, idle_misfire
+
+anm_shoot_aim_last_jammed             			   = ak12_shoot_aim, shoot_misfire
+anm_shoot_last_jammed               					   = ak12_shoot, shoot_misfire
+
+
+
+
+
+
+lean_hud_offset_pos        = 0,0,0
+lean_hud_offset_rot        = 0,0,0
+
+
+
+
+[wpn_saiga_t]:wpn_saiga
+
+inv_grid_x         = 27
+inv_grid_y         = 22
+
+
+inv_weight									= 3.31
+	
+description          = st_wpn_saiga_t_descr
+inv_name          		= st_wpn_saiga_t                  ; name in inventory
+inv_name_short       	= st_wpn_saiga_t
+
+
+cost              		= 17500            ; the price of the item
+ammo_elapsed            = 10           ; obsolete
+ammo_mag_size        	= 10           ; clip (magazine) size
+
+rpm											= 350
+hit_power        			= 1.2
+;-------------------------------------------------------------------------------
+;params of weapon recoil
+fire_dispersion_base       = 0.27      ;угол (в градусах) базовой дисперсии оружия (оружия зажатого в тисках)
+control_inertion_factor    = 1.1f
+
+;отдача
+cam_relax_speed         = 12	;скорость возврата в исходное положение
+cam_relax_speed_ai      = 360
+cam_dispersion          = 4.0	;увеличениЯ угла (в градусах) с каждым выстрелом
+cam_dispersion_inc		= 4.0	;увеличениe cam_dispersion с каждым выстрелом
+cam_dispersion_frac		= 0.90
+cam_max_angle			= 22.0	;максимальный угол отдачи
+cam_max_angle_horz		= 22.0	;(degree) maximum shot horizontal degree
+cam_step_angle_horz		= 5.0	;(degree) size of step camera moved in horizontal position while shooting
+
+zoom_cam_relax_speed		= 12     ; scope & ironsight
+zoom_cam_relax_speed_ai		= 120.75
+zoom_cam_dispersion			= 4.0
+zoom_cam_dispersion_inc		= 4.0
+zoom_cam_dispersion_frac	= 0.90
+zoom_cam_max_angle			= 18.0
+zoom_cam_max_angle_horz		= 18.0
+zoom_cam_step_angle_horz	= 4.0
+
+fire_dispersion_condition_factor    = 15         ;увеличение дисперсии в процентах при максимальном износе
+;-------------------------------------------------------------------------------
+
+
+upgrades                = up_gr_a_wincheaster1300, up_gr_b_wincheaster1300, up_gr_c_wincheaster1300, up_gr_d_wincheaster1300, up_gr_e_wincheaster1300, up_gr_f_wincheaster1300, up_gr_g_wincheaster1300
+installed_upgrades      =
+upgrade_scheme          = upgrade_scheme_u9d
+
+
+hud                        = wpn_saiga_t_hud            ; name of the section of the hud
+visual                  = dynamics\weapons\wpn_saiga\wpn_saiga_t.ogf
+
+
+scope_status               = 1
+
+[wpn_saiga_t_hud]:wpn_saiga_hud
+
+item_visual                = dynamics\weapons\wpn_saiga\wpn_saiga_t_hud.ogf
+
+       hands_orientation_16x9           = 2.949998, 1.250000, 0.000000
+        hands_position_16x9              = 0.024525, -0.022850, 0.055900
+		
+		
+        aim_hud_offset_pos_16x9          = -0.085500, 0.002650, -0.070650
+        aim_hud_offset_rot_16x9          = 0.029400, 0.051400, 0.000000
+
+anm_show										   = ak12_t_draw
+anm_hide                						   = ak12_t_holster
+anm_idle                						   = ak12_t_idle
+anm_idle_aim            						   = ak12_t_idle_aim
+anm_idle_sprint         						   = ak12_t_sprint
+anm_idle_moving         						   = ak12_t_moving
+anm_idle_moving_slow    						   = ak12_t_moving_slow
+anm_idle_moving_crouch							   = ak12_t_crouch
+anm_idle_moving_crouch_slow							   = ak12_t_crouch, 0.7
+anm_shoot_aim              				   = ak12_t_shoot_aim, shoot
+anm_shoot               						   = ak12_t_shoot, shoot
+anm_reload              						   = ak12_t_reload, reload
+anm_reload_empty             					   = ak12_t_reload_empty, reload_empty
+anm_reload_misfire								   = ak12_t_misfire, misfire
+anm_reload_misfire_empty								   = ak12_t_misfire, misfire_empty
+anm_bore                						   = ak12_t_idle_aim
+anm_idle_aim_moving                 			   = ak12_t_moving_aim
+anm_idle_aim_moving_slow                 			   = ak12_t_moving_aim, 0.7
+anm_idle_aim_moving_crouch                 			   = ak12_t_moving_aim, 0.7
+anm_idle_aim_moving_crouch_slow                 			   = ak12_t_moving_aim, 0.6
+
+anm_idle_aim_scope_moving                 			   = ak12_t_moving_aim
+anm_idle_aim_scope_moving_slow                 			   = ak12_t_moving_aim, 0.7
+anm_idle_aim_scope_moving_crouch                 			   = ak12_t_moving_aim, 0.7
+anm_idle_aim_scope_moving_crouch_slow                 			   = ak12_t_moving_aim, 0.6
+anm_shoot_aim_scope              				   = ak12_t_shoot_aim, shoot
+anm_shoot_aim_scope_last             			   = ak12_t_shoot_aim, idle_empty
+
+
+anm_idle_sprint_start         						   = ak12_t_sprint_start
+anm_idle_sprint         						   = ak12_t_sprint
+anm_idle_sprint_end         						   	   = ak12_t_sprint_end
+
+anm_idle_aim_moving_empty           			   = ak12_t_moving_aim, idle_empty
+anm_idle_aim_moving_slow_empty                 			   = ak12_t_moving_aim, idle_empty, 0.7
+anm_idle_aim_moving_crouch_empty                 			   = ak12_t_moving_aim, idle_empty, 0.7
+anm_idle_aim_moving_crouch_slow_empty                 			   = ak12_t_moving_aim, idle_empty, 0.6
+
+anm_idle_aim_scope_moving_empty           			   = ak12_t_moving_aim, idle_empty
+anm_idle_aim_scope_moving_slow_empty                 			   = ak12_t_moving_aim, idle_empty, 0.7
+anm_idle_aim_scope_moving_crouch_empty                 			   = ak12_t_moving_aim, idle_empty, 0.7
+anm_idle_aim_scope_moving_crouch_slow_empty                 			   = ak12_t_moving_aim, idle_empty, 0.6
+anm_show_empty									   = ak12_t_draw, idle_empty
+anm_hide_empty                					   = ak12_t_holster, idle_empty
+anm_idle_empty                					   = ak12_t_idle, idle_empty
+anm_idle_aim_empty            					   = ak12_t_idle_aim, idle_empty
+anm_idle_sprint_empty         					   = ak12_t_sprint, idle_empty
+anm_idle_moving_empty         					   = ak12_t_moving, idle_empty
+anm_idle_moving_slow_empty    					   = ak12_t_moving_slow, idle_empty
+anm_idle_moving_crouch_empty					   = ak12_t_crouch, idle_empty
+anm_idle_moving_crouch_slow_empty					   = ak12_t_crouch, idle_empty, 0.7
+anm_shoot_aim_last             			   = ak12_t_shoot_aim, idle_empty
+anm_shoot_last               					   = ak12_t_shoot, idle_empty
+anm_bore_empty                					   = ak12_t_idle_aim, idle_empty
+
+anm_idle_sprint_start_empty         					   = ak12_t_sprint_start, idle_empty
+anm_idle_sprint_empty         					   = ak12_t_sprint, idle_empty
+anm_idle_sprint_end_empty         					   = ak12_t_sprint_end, idle_empty
+
+
+anm_show_jammed										   = ak12_t_draw, draw_misfire
+anm_hide_jammed                						   = ak12_t_holster, holster_misfire
+anm_idle_jammed                						   = ak12_t_idle, idle_misfire
+anm_idle_aim_jammed            						   = ak12_t_idle_aim, idle_misfire
+anm_idle_moving_jammed         						   = ak12_t_moving, idle_misfire
+anm_idle_moving_slow_jammed    						   = ak12_t_moving_slow, idle_misfire
+anm_idle_moving_crouch_jammed							   = ak12_t_crouch, idle_misfire
+anm_idle_moving_crouch_slow_jammed							   = ak12_t_crouch, idle_misfire, 0.7
+anm_shoot_aim_jammed              				   = ak12_t_shoot_aim, shoot_misfire
+anm_shoot_jammed               						   = ak12_t_shoot, shoot_misfire
+anm_bore_jammed                						   = ak12_t_idle_aim, idle_misfire
+anm_idle_aim_moving_jammed                 			   = ak12_t_moving_aim, idle_misfire
+anm_idle_aim_moving_slow_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.7
+anm_idle_aim_moving_crouch_slow_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.6
+
+anm_idle_aim_scope_moving_jammed                 			   = ak12_t_moving_aim, idle_misfire
+anm_idle_aim_scope_moving_slow_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.7
+anm_idle_aim_scope_moving_crouch_slow_jammed                 			   = ak12_t_moving_aim, idle_misfire, 0.6
+anm_shoot_aim_scope_jammed              				   = ak12_t_shoot_aim, shoot_misfire
+anm_shoot_aim_scope_last_jammed             			   = ak12_t_shoot_aim, shoot_misfire
+
+
+anm_idle_sprint_start_jammed         						   = ak12_t_sprint_start, idle_misfire
+anm_idle_sprint_jammed         						   = ak12_t_sprint, sprint_misfire
+anm_idle_sprint_end_jammed         						   	   = ak12_t_sprint_end, idle_misfire
+
+anm_shoot_aim_last_jammed             			   = ak12_t_shoot_aim, shoot_misfire
+anm_shoot_last_jammed               					   = ak12_t_shoot, shoot_misfire
+
+
+
+
+
+;-----------------------------------------------------------------------------
+; Уникальные
+;-----------------------------------------------------------------------------
+[wpn_saiga_zulu]:wpn_saiga
+
+inv_weight									= 3.99	
+
+upgrades                = up_gr_a_wincheaster1300, up_gr_b_wincheaster1300, up_gr_c_wincheaster1300, up_gr_d_wincheaster1300, up_gr_e_wincheaster1300, up_gr_f_wincheaster1300, up_gr_g_wincheaster1300
+installed_upgrades      =
+upgrade_scheme          = upgrade_scheme_u9d
+
+description          = st_wpn_saiga_zulu_descr
+inv_name          		= st_wpn_saiga_zulu                    ; name in inventory
+inv_name_short       	= st_wpn_saiga_zulu
+
+
+cost              		= 15500            ; the price of the item
+ammo_elapsed            = 14           ; obsolete
+ammo_mag_size        	= 14           ; clip (magazine) size
+
+inv_grid_width     = 6
+inv_grid_height    = 2
+inv_grid_x         = 33
+inv_grid_y         = 31
+hit_power        			= 1.2
+;-------------------------------------------------------------------------------
+;params of weapon recoil
+fire_dispersion_base       = 0.3      ;угол (в градусах) базовой дисперсии оружия (оружия зажатого в тисках)
+control_inertion_factor    = 1.1f
+
+;отдача
+cam_relax_speed         = 12	;скорость возврата в исходное положение
+cam_relax_speed_ai      = 360
+cam_dispersion          = 4.0	;увеличениЯ угла (в градусах) с каждым выстрелом
+cam_dispersion_inc		= 4.0	;увеличениe cam_dispersion с каждым выстрелом
+cam_dispersion_frac		= 0.90
+cam_max_angle			= 22.0	;максимальный угол отдачи
+cam_max_angle_horz		= 22.0	;(degree) maximum shot horizontal degree
+cam_step_angle_horz		= 5.0	;(degree) size of step camera moved in horizontal position while shooting
+
+zoom_cam_relax_speed		= 12     ; scope & ironsight
+zoom_cam_relax_speed_ai		= 120.75
+zoom_cam_dispersion			= 4.0
+zoom_cam_dispersion_inc		= 4.0
+zoom_cam_dispersion_frac	= 0.90
+zoom_cam_max_angle			= 18.0
+zoom_cam_max_angle_horz		= 18.0
+zoom_cam_step_angle_horz	= 4.0
+
+fire_dispersion_condition_factor    = 15         ;увеличение дисперсии в процентах при максимальном износе
+;-------------------------------------------------------------------------------
+hud                        = wpn_saiga_zulu_hud            ; name of the section of the hud
+visual                  = dynamics\weapons\wpn_saiga\wpn_saiga_zulu.ogf
+
+scopes_sect = scope_saiga_acog_4x, scope_saiga_rnbw_2x, scope_saiga_pao_2x, scope_saiga_nightforce_4x, scope_saiga_nightforce_6x, scope_saiga_ss_en2, scope_saiga_rds1, scope_saiga_rds2, scope_saiga_rds3, scope_saiga_rds4, scope_saiga_rds5, scope_saiga_rds6, scope_saiga_susat_4x
+scope_status               = 2
+
+[wpn_saiga_zulu_hud]:wpn_saiga_hud
+item_visual                = dynamics\weapons\wpn_saiga\wpn_saiga_zulu_hud.ogf 
+
+        aim_hud_offset_pos_16x9          = -0.069800, 0.020800, -0.063090
+        aim_hud_offset_rot_16x9          = 0.005650, 0.000450, 0.000000
+  
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PK
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+[scope_saiga_pk_attach]
+
+scope_name 					= wpn_addon_scope_pk
+scope_x                     = 71	; offset in inventory icon
+scope_y                     = 0
+
+
+
+hide_bones = scope_attach
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_pk.ogf
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.007600, 0.023500, 0.005300
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.007600, 0.023500, 0.005300
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.066700, 0.003500, -0.104300
+        aim_hud_offset_rot_16x9          = 0.002950, 0.000800, 0.000000
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PSO4X
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+[scope_saiga_pso_4x_attach]
+
+scope_name 					= wpn_addon_scope_pso_4x
+scope_x                     = 71	; offset in inventory icon
+scope_y                     = 0
+
+
+
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_pso_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_pso_4x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.007600, 0.021400, 0.005300
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.007600, 0.021400, 0.005300
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.055968, 0.008188, -0.028705 ; OGSR: was -0.058000, 0.009000, -0.040000
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was -0.005650, 0.007900, 0.000000
+		
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PSO8X
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_pso_8x_attach]
+
+scope_name 					= wpn_addon_scope_pso_8x
+scope_x                     = 71	; offset in inventory icon
+scope_y                     = 0
+
+
+
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_pso_8x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_pso_8x.ogf ; OGSR
+
+attach_bone_hud = scope_attach_dovetail
+
+        hud_attach_offset                = 0.007600, 0.021400, 0.005300
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.007600, 0.021400, 0.005300
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+		
+world_attach_scale            = 1.0
+hud_attach_scale            = 1.0
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.055761, 0.008416, 0.005285 ; OGSR: was -0.050000, 0.009000, -0.020000
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was -0.005650, 0.007900, 0.000000
+		
+	;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    SUSAT
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_susat_4x_attach]
+
+scope_name 					= wpn_addon_scope_susat_4x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_susat_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_susat_4x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, 0.000300
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, 0.000300
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069081, 0.000051, -0.161159 ; OGSR: was -0.073800, 0.012250, -0.148850
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    ACOG4x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_acog_4x_attach]
+
+scope_name 					= wpn_addon_scope_acog_4x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_acog_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_acog_4x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.070051, 0.001696, -0.099826 ; OGSR: was -0.073800, 0.012250, -0.148850
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    RNBW2x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rnbw_2x_attach]
+
+scope_name 					= wpn_addon_scope_rnbw_2x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_rnbw_2x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_rnbw_2x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.016000
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.016000
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.070167, -0.006259, -0.113721 ; OGSR: was -0.073800, 0.001250, -0.148850
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    PAO2x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_pao_2x_attach]
+
+scope_name 					= wpn_addon_scope_pao_2x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_pao_2x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_pao_2x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.070090, -0.003868, -0.105363 ; OGSR: was -0.073800, 0.006250, -0.148850
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+		
+		;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    nightforce_4x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_nightforce_4x_attach]
+
+scope_name 					= wpn_addon_scope_nightforce_4x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_nightforce_4x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_nightforce_4x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.023200
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.023200
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069934, -0.005223, -0.095243 ; OGSR: was -0.070500, 0.006250, -0.115750
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;    nightforce_6x
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_nightforce_6x_attach]
+
+scope_name 					= wpn_addon_scope_nightforce_6x
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_as_nightforce_6x_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_as_nightforce_6x.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069347, -0.002009, -0.090182 ; OGSR: was -0.070500, 0.007250, -0.115750
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+
+
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   ss_en2
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_ss_en2_attach]
+
+scope_name 					= wpn_addon_scope_ss_en2
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_scope_ss_en2_3d.ogf ; OGSR
+attach_world_visual = dynamics\weapons\scope_attaches\att_scope_ss_en2.ogf ; OGSR
+
+attach_bone_hud = scope_rail
+
+       hud_attach_offset                = 0.000400, 0.004500, -0.003900
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.003900
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069977, -0.007237, -0.094379 ; OGSR: was -0.070500, 0.001250, -0.155750
+        aim_hud_offset_rot_16x9          = 0.000000, 0.000000, 0.000000 ; OGSR: was 0.033000, 0.029200, 0.000000
+
+		
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 1 (small collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds1_attach]
+
+scope_name 					= wpn_addon_scope_rds1
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_collimator_sight.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069800, 0.017350, -0.077750
+        aim_hud_offset_rot_16x9          = 0.032800, -0.000400, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 2 (holo collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds2_attach]
+
+scope_name 					= wpn_addon_scope_rds2
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_holo_sight.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.018500
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.018500
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069700, -0.004350, -0.074650
+        aim_hud_offset_rot_16x9          = 0.009800, -0.000200, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 3 (open collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds3_attach]
+
+scope_name 					= wpn_addon_scope_rds3
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.016500
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.016500
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+        aim_hud_offset_pos_16x9          = -0.069900, -0.011850, -0.075650
+        aim_hud_offset_rot_16x9          = -0.018300, 0.000500, 0.000000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 4 (OKP collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds4_attach]
+
+scope_name 					= wpn_addon_scope_rds4
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_okp.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.070300, -0.008350, -0.082450
+        aim_hud_offset_rot_16x9          = -0.031000, 0.001000, 0.007000
+		
+		
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 5 (sotnik collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds5_attach]
+
+scope_name 					= wpn_addon_scope_rds5
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_sotnik.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.069300, -0.005850, -0.099950
+        aim_hud_offset_rot_16x9          = 0.000200, -0.002500, 0.000000
+
+
+
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;   RDS 6 (margach collimsight)
+;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;		
+		
+[scope_saiga_rds6_attach]
+
+scope_name 					= wpn_addon_scope_rds6
+scope_x                     = 76	; offset in inventory icon
+scope_y                     = -3
+
+show_bones = scope_rail
+
+attach_hud_visual  = dynamics\weapons\scope_attaches\att_sight_open_collim_sight_margach.ogf
+
+attach_bone_hud = scope_rail
+
+        hud_attach_offset                = 0.000400, 0.004500, -0.027400
+        hud_attach_rotation              = 0.000000, 0.000000, 0.000000
+        world_attach_offset              = 0.000400, 0.004500, -0.027400
+        world_attach_rotation            = 0.000000, 0.000000, 0.000000
+ 
+
+world_attach_scale            = 0.9
+hud_attach_scale            = 0.9
+
+
+cur_scope_aim_offsets = true
+
+        aim_hud_offset_pos_16x9          = -0.069100, -0.002550, -0.070650
+        aim_hud_offset_rot_16x9          = 0.019100, -0.002600, 0.000000
+
+

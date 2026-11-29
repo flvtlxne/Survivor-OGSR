@@ -1,0 +1,73 @@
+; 3D weapon cases (engine: WeaponShells.h, LocalProp.h; port of NS_OGSR_Engine). An ammo section with shell3d_sect = <case section>
+; throws one case per shot as a client-only physical prop instead of the shell particles: never saved, cannot be picked up.
+; S2WP OGSR build: no case for 7.62x39 and 12x76 dart (the models' textures are missing), those keep the particles.
+; Models: opogsr's cases (meshes\dynamics\weapons\shell), one per calibre.
+;
+; Case section keys (class L_PROP):
+;   lifetime        s on the ground, 0 = until the cap evicts it (g_shells_3d_max, console)
+;   ph_shape        model / box / sphere
+;   ph_mass         kg (overrides the model)
+;   ang_vel         random spin, rad/s, on top of the eject spin
+;   material        game material of the body (its pairs give the contact sounds)
+;   ray_pick        false: bullets, the crosshair and the HUD collision ignore the case
+;   cap_group       shells: own cap, a burst evicts the oldest case, not a script's prop
+;   collide_snd_vol volume at rest, volume at speed, that speed (m/s): a 10 g case is silent with the default volume by mass
+;
+; Weapon keys (all optional; HUD section falls back to the world section key by key):
+;   shells_3d_vel = 1.8, 1.4, 0.2       eject velocity, m/s, weapon frame (x right, y up, z forward)
+;   shells_3d_vel_disp = 0.4, 0.4, 0.3  +- m/s
+;   shells_3d_dir = 0, 0, 0             case rotation, degrees; shells_3d_dir_disp = 10, 10, 10
+;   shells_3d_ang_vel                   spin in the weapon frame, rad/s (+ _disp), instead of the random tumble
+;   shells_3d_pvel_factor = 1           share of the owner's velocity
+;   shell3d_enable = false              no cases for this weapon
+;   shell3d_timeout = <ms>              bolt / pump action: the case leaves that long after the shot
+;   shell3d_drop_on_reload = true       break action: the spent cases fall when the reload starts (+ shell3d_reload_delay ms)
+;   shell3d_point = x, y, z             turrets: eject point in the fire bone frame (default: the barrel pivot)
+; The launch point is shell_point (world section; HUD: shell_bone + shell_point).
+
+[shell_base]
+class               = L_PROP
+lifetime            = 30
+ph_shape            = model
+ph_mass             = 0.01
+ang_vel             = 20
+material            = objects\small_metal_trash
+ray_pick            = false
+cap_group           = shells
+collide_snd_vol     = 0.25, 1.0, 3
+
+[shell_pistol]:shell_base
+[shell_rifle]:shell_base
+[shell_shotgun]:shell_base
+ph_mass             = 0.02
+
+[shell_9x18]:shell_pistol
+visual              = dynamics\weapons\shell\shell_918
+
+[shell_9x19]:shell_pistol
+visual              = dynamics\weapons\shell\shell_919
+
+[shell_11.43x23]:shell_pistol
+visual              = dynamics\weapons\shell\shell_45
+
+[shell_9x39]:shell_rifle
+visual              = dynamics\weapons\shell\shell_939
+
+[shell_5.45x39]:shell_rifle
+visual              = dynamics\weapons\shell\shell_545
+
+[shell_5.56x45]:shell_rifle
+visual              = dynamics\weapons\shell\shell_556
+
+[shell_7.62x54]:shell_rifle
+visual              = dynamics\weapons\shell\shell_762r
+
+[shell_12x70]:shell_shotgun
+visual              = dynamics\weapons\shell\shell_12gr
+
+[shell_12x76_zhekan]:shell_shotgun
+visual              = dynamics\weapons\shell\shell_12zh
+
+[shell_7.62x51]:shell_rifle
+visual              = dynamics\weapons\shell\shell_762n
+

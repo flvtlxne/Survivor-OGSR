@@ -3,7 +3,7 @@ if not _G["editor"] or not _G["editor"]() then --костыль чтоб этот скрипт работа
 --=======================================================================================================================================
 log1("--LUA version: [" .. (jit.version or _VERSION) .. "]")
 --=========================================================================================================
-math.random = xoshiro128.xoshiro128()
+math.random = xoshiro128.xoshiro128(os.time()) -- seeded by the clock: the unseeded LuaJIT math.random gave the same sequence every launch
 --======================================[FS Extension]==========================================
 -- Возвращение метода getFS():file_rename, который вырезан из движка
 function FS:file_rename(src, dest, bOwerwrite)

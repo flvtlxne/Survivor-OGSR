@@ -158,9 +158,9 @@ function set_best_weapon(hit_amount)
 					actor_statistic.favorite_weapon_sect = "wpn_"..k
 				end
 				if(k=="desert") then
-					actor_statistic.favorite_weapon_sect = "wpn_desert_eagle"
+					actor_statistic.favorite_weapon_sect = "wpn_colt1911"
 				elseif(k=="rg") then
-					actor_statistic.favorite_weapon_sect = "wpn_rg-6"
+					actor_statistic.favorite_weapon_sect = "wpn_rpg7"
 				end
 			end
 		end

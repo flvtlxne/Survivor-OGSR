@@ -254,7 +254,7 @@ end
 -- b212
 
 function actor_relocate_trapper_reward(first_speaker, second_speaker)
-	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_wincheaster1300_trapper")
+	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_saiga")
 end
 
 function zat_b106_trapper_reward(first_speaker, second_speaker)
@@ -269,29 +269,29 @@ end
 
 function jup_a10_proverka_wpn(first_speaker, second_speaker)
 	local table = {
-					"wpn_desert_eagle",
-					"wpn_desert_eagle_nimble",
-					"wpn_sig550",
+					"wpn_colt1911",
+					"wpn_colt1911",
 					"wpn_g36",
-					"wpn_g36_nimble",
-					"wpn_fn2000",
-					"wpn_fn2000_nimble",
-					"wpn_groza",
-					"wpn_groza_nimble",
+					"wpn_g36",
+					"wpn_g36",
+					"wpn_g36",
+					"wpn_g36",
+					"wpn_val",
+					"wpn_val",
 					"wpn_val",
 					"wpn_vintorez",
-					"wpn_vintorez_nimble",
-					"wpn_svd",
-					"wpn_svu",
-					"wpn_pkm",
-					"wpn_spas12",
-					"wpn_spas12_nimble",
-					"wpn_protecta",
-					"wpn_protecta_nimble",
-					"wpn_gauss",
+					"wpn_vintorez",
+					"wpn_m701",
+					"wpn_m701",
+					"wpn_ak_762",
+					"wpn_saiga",
+					"wpn_saiga",
+					"wpn_saiga",
+					"wpn_saiga",
+					"wpn_m701",
 					"wpn_rpg7",
-					"wpn_rg-6",
-					"wpn_pkm_zulus",
+					"wpn_rpg7",
+					"wpn_ak_762",
 
 					}
 
@@ -679,7 +679,7 @@ end
 
 function jup_b207_transfer_blackmail_reward_for_pda(first_speaker, second_speaker)
 	dialogs.relocate_item_section_from_actor(first_speaker, second_speaker, "jup_b207_merc_pda_with_contract")
-	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_abakan")
+	dialogs.relocate_item_section_to_actor(first_speaker, second_speaker, "wpn_ak_762")
 end
 
 ---B1----
@@ -1097,11 +1097,11 @@ function jup_b46_sell_duty_founder_pda(first_speaker, second_speaker)
 	local actor = dialogs.who_is_actor(first_speaker, second_speaker)
 	if has_alife_info("jup_b46_duty_founder_pda_to_freedom") then
 		dialogs.relocate_money_to_actor(first_speaker, second_speaker, 4000)
-		dialogs.relocate_item_section(actor,"wpn_sig550","in",1)
+		dialogs.relocate_item_section(actor,"wpn_g36","in",1)
 		dialogs.relocate_item_section(actor,"ammo_5.56x45_ss190","in",5)
 	elseif has_alife_info("jup_b46_duty_founder_pda_to_duty") then
 		dialogs.relocate_money_to_actor(first_speaker, second_speaker, 4000)
-		dialogs.relocate_item_section(actor,"wpn_groza","in",1)
+		dialogs.relocate_item_section(actor,"wpn_val","in",1)
 		dialogs.relocate_item_section(actor,"ammo_9x39_ap","in",2)
 		dialogs.relocate_item_section(actor,"ammo_vog-25","in",2)
 	end

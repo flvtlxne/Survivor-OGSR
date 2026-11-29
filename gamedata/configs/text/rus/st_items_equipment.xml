@@ -689,59 +689,59 @@
 
 
 	<string id="usp_part1_name">
-		<text>Ствол от УДП «Компакт»</text>
+		<text>Ствол от HK MP5</text>
 	</string>
 	<string id="usp_part1_descr">
-		<text>Ствол от пистолета УДП «Компакт».</text>
+		<text>Ствол от пистолета-пулемета HK MP5.</text>
 	</string>
 
 	<string id="usp_part2_name">
-		<text>Затвор от УДП «Компакт»</text>
+		<text>Затвор от HK MP5</text>
 	</string>
 	<string id="usp_part2_descr">
-		<text>Кожух-затвор от пистолета УДП «Компакт».</text>
+		<text>Затвор и ствольная коробка от пистолета-пулемета HK MP5.</text>
 	</string>
 
 	<string id="usp_part3_name">
-		<text>Рукоятка от УДП «Компакт»</text>
+		<text>Рукоятка от HK MP5</text>
 	</string>
 	<string id="usp_part3_descr">
-		<text>Рукоятка и спусковой механизм от пистолета УДП «Компакт».</text>
+		<text>Рукоятка и спусковой механизм от пистолета-пулемета HK MP5.</text>
 	</string>
 
 	<string id="usp_part4_name">
-		<text>Магазин от УДП «Компакт»</text>
+		<text>Магазин от HK MP5</text>
 	</string>
 	<string id="usp_part4_descr">
-		<text>Магазин-обойма на 7 патронов от пистолета УДП «Компакт».</text>
+		<text>Магазин на 30 патронов от пистолета-пулемета HK MP5.</text>
 	</string>
 
 	<string id="hpsa_part1_name">
-		<text>Ствол от ХПСС-1м</text>
+		<text>Ствол от Colt M1911A1</text>
 	</string>
 	<string id="hpsa_part1_descr">
-		<text>Ствол от пистолета ХПСС-1м.</text>
+		<text>Ствол от пистолета Colt M1911A1.</text>
 	</string>
 
 	<string id="hpsa_part2_name">
-		<text>Затвор от ХПСС-1м</text>
+		<text>Затвор от Colt M1911A1</text>
 	</string>
 	<string id="hpsa_part2_descr">
-		<text>Кожух-затвор от пистолета ХПСС-1м.</text>
+		<text>Кожух-затвор от пистолета Colt M1911A1.</text>
 	</string>
 
 	<string id="hpsa_part3_name">
-		<text>Рукоятка от ХПСС-1м</text>
+		<text>Рукоятка от Colt M1911A1</text>
 	</string>
 	<string id="hpsa_part3_descr">
-		<text>Рукоятка и спусковой механизм от пистолета ХПСС-1м.</text>
+		<text>Рукоятка и спусковой механизм от пистолета Colt M1911A1.</text>
 	</string>
 
 	<string id="hpsa_part4_name">
-		<text>Магазин от ХПСС-1м</text>
+		<text>Магазин от Colt M1911A1</text>
 	</string>
 	<string id="hpsa_part4_descr">
-		<text>Магазин-обойма от пистолета ХПСС-1м.</text>
+		<text>Магазин на 7 патронов от пистолета Colt M1911A1.</text>
 	</string>
 
 	<string id="toz_part1_name">
@@ -766,186 +766,186 @@
 	</string>
 
 	<string id="aksu_part1_name">
-		<text>Компенсатор для АКСУ</text>
+		<text>Компенсатор для АКС-74У</text>
 	</string>
 	<string id="aksu_part1_descr">
-		<text>Надульный компенсатор для автомата АКСУ.</text>
+		<text>Надульный компенсатор для автомата АКС-74У.</text>
 	</string>
 
 	<string id="aksu_part2_name">
-		<text>Ствольная коробка от АКСУ</text>
+		<text>Ствольная коробка от АКС-74У</text>
 	</string>
 	<string id="aksu_part2_descr">
-		<text>Ствольная коробка от автомата АКСУ.</text>
+		<text>Ствольная коробка от автомата АКС-74У.</text>
 	</string>
 
 	<string id="aksu_part3_name">
-		<text>Магазин от АКСУ</text>
+		<text>Магазин от АКС-74У</text>
 	</string>
 	<string id="aksu_part3_descr">
-		<text>Магазин на 30 патронов от автомата АКСУ.</text>
+		<text>Магазин на 30 патронов от автомата АКС-74У.</text>
 	</string>
 
 	<string id="aksu_part4_name">
-		<text>Приклад от АКСУ/АК-74</text>
+		<text>Приклад от АКС-74У/АКМ</text>
 	</string>
 	<string id="aksu_part4_descr">
-		<text>Складной приклад от автомата АКСУ. Также подходит для АК-74 и ПП "Бизон".</text>
+		<text>Складной приклад от автомата АКС-74У. Также подходит для АКМ и ПП-19 «Бизон».</text>
 	</string>
 
 	<string id="aksu_part5_name">
-		<text>Рукоятка от АКСУ</text>
+		<text>Рукоятка от АКС-74У</text>
 	</string>
 	<string id="aksu_part5_descr">
-		<text>Рукоятка и спусковой механизм от автомата АКСУ.</text>
+		<text>Рукоятка и спусковой механизм от автомата АКС-74У.</text>
 	</string>
 
 	<string id="ak_part1_name">
-		<text>Ствол от АК-74</text>
+		<text>Ствол от АКМ</text>
 	</string>
 	<string id="ak_part1_descr">
-		<text>Ствол и газовый поршень от автомата АК-74.</text>
+		<text>Ствол и газовый поршень от автомата АКМ.</text>
 	</string>
 
 	<string id="ak_part2_name">
-		<text>Ствольная коробка от АК-74</text>
+		<text>Ствольная коробка от АКМ</text>
 	</string>
 	<string id="ak_part2_descr">
-		<text>Ствольная коробка от автомата АК-74.</text>
+		<text>Ствольная коробка от автомата АКМ.</text>
 	</string>
 
 	<string id="ak_part3_name">
-		<text>Магазин от АК-74</text>
+		<text>Магазин от АКМ</text>
 	</string>
 	<string id="ak_part3_descr">
-		<text>Магазин на 30 патронов от автомата АК-74.</text>
+		<text>Магазин на 30 патронов 7,62x39 мм от автомата АКМ.</text>
 	</string>
 
 	<string id="ak_part4_name">
-		<text>Рукоятка от АК-74</text>
+		<text>Рукоятка от АКМ</text>
 	</string>
 	<string id="ak_part4_descr">
-		<text>Рукоятка и спусковой механизм от автомата АК-74.</text>
+		<text>Рукоятка и спусковой механизм от автомата АКМ.</text>
 	</string>
 
 	<string id="trs_part1_name">
-		<text>Ствол от ТРс-301</text>
+		<text>Ствол от HK G36</text>
 	</string>
 	<string id="trs_part1_descr">
-		<text>Цевьё и ствол от винтовки ТРс-301.</text>
+		<text>Цевье и ствол от штурмовой винтовки HK G36.</text>
 	</string>
 
 	<string id="trs_part2_name">
-		<text>Ствольная коробка от ТРс-301</text>
+		<text>Ствольная коробка от HK G36</text>
 	</string>
 	<string id="trs_part2_descr">
-		<text>Ствольная коробка от винтовки ТРс-301.</text>
+		<text>Ствольная коробка от штурмовой винтовки HK G36.</text>
 	</string>
 
 	<string id="trs_part3_name">
-		<text>Приклад от ТРс-301</text>
+		<text>Приклад от HK G36</text>
 	</string>
 	<string id="trs_part3_descr">
-		<text>Приклад от винтовки ТРс-301.</text>
+		<text>Складной приклад от штурмовой винтовки HK G36.</text>
 	</string>
 
 	<string id="trs_part4_name">
-		<text>Рукоятка от ТРс-301</text>
+		<text>Рукоятка от HK G36</text>
 	</string>
 	<string id="trs_part4_descr">
-		<text>Рукоятка и спусковой механизм от винтовки ТРс-301.</text>
+		<text>Рукоятка и спусковой механизм от штурмовой винтовки HK G36.</text>
 	</string>
 
 	<string id="trs_part5_name">
-		<text>Магазин от ТРс-301</text>
+		<text>Магазин от HK G36</text>
 	</string>
 	<string id="trs_part5_descr">
-		<text>Магазин на 30 патронов от винтовки ТРс-301.</text>
+		<text>Магазин на 30 патронов от штурмовой винтовки HK G36.</text>
 	</string>
 
 	<string id="vintorez_part1_name">
-		<text>Ствол от «Винтарь-ВС»</text>
+		<text>Ствол от ВСС «Винторез»</text>
 	</string>
 	<string id="vintorez_part1_descr">
-		<text>Ствол от спецвинтовки «Винтарь-ВС».</text>
+		<text>Ствол от снайперской винтовки ВСС «Винторез».</text>
 	</string>
 
 	<string id="vintorez_part2_name">
-		<text>Ствольная коробка от «Винтарь-ВС»</text>
+		<text>Ствольная коробка от ВСС «Винторез»</text>
 	</string>
 	<string id="vintorez_part2_descr">
-		<text>Ствольная коробка от спецвинтовки «Винтарь-ВС».</text>
+		<text>Ствольная коробка от снайперской винтовки ВСС «Винторез».</text>
 	</string>
 
 	<string id="vintorez_part3_name">
-		<text>Приклад от «Винтарь-ВС»</text>
+		<text>Приклад от ВСС «Винторез»</text>
 	</string>
 	<string id="vintorez_part3_descr">
-		<text>Деревянный приклад от спецвинтовки «Винтарь-ВС».</text>
+		<text>Деревянный приклад от снайперской винтовки ВСС «Винторез».</text>
 	</string>
 
 	<string id="vintorez_part4_name">
-		<text>Магазин от «Винтарь-ВС»</text>
+		<text>Магазин от ВСС «Винторез»</text>
 	</string>
 	<string id="vintorez_part4_descr">
-		<text>Магазин на 10 патронов от спецвинтовки «Винтарь-ВС».</text>
+		<text>Магазин на 10 патронов от снайперской винтовки ВСС «Винторез».</text>
 	</string>
 
 	<string id="bizon_part_1_name">
-		<text>Ствол от ПП "Бизон"</text>
+		<text>Ствол от ПП-19 «Бизон»</text>
 	</string>
 	<string id="bizon_part_1_descr">
-		<text>Короткий ствол от пистолета-пулемёта "Бизон".</text>
+		<text>Короткий ствол от пистолета-пулемета ПП-19 «Бизон».</text>
 	</string>
 
 	<string id="bizon_part_2_name">
-		<text>Магазин от ПП "Бизон"</text>
+		<text>Магазин от ПП-19 «Бизон»</text>
 	</string>
 	<string id="bizon_part_2_descr">
-		<text>Цилиндрический 64-зарядный магазин от пистолета-пулемёта "Бизон".</text>
+		<text>Шнековый магазин на 64 патрона от пистолета-пулемета ПП-19 «Бизон».</text>
 	</string>
 
 	<string id="bizon_part_3_name">
-		<text>Ствольная коробка от ПП "Бизон"</text>
+		<text>Ствольная коробка от ПП-19 «Бизон»</text>
 	</string>
 	<string id="bizon_part_3_descr">
-		<text>Ствольная коробка от пистолета-пулемёта "Бизон".</text>
+		<text>Ствольная коробка от пистолета-пулемета ПП-19 «Бизон».</text>
 	</string>
 
 	<string id="bizon_part_4_name">
-		<text>УСМ от ПП "Бизон"</text>
+		<text>УСМ от ПП-19 «Бизон»</text>
 	</string>
 	<string id="bizon_part_4_descr">
-		<text>Ударно-спусковой механизм от пистолета-пулемёта "Бизон".</text>
+		<text>Ударно-спусковой механизм от пистолета-пулемета ПП-19 «Бизон».</text>
 	</string>
 
 
 	<string id="sayga_part_1_name">
-		<text>Ствольная коробка от Сайги-12</text>
+		<text>Ствольная коробка от Сайги-12К</text>
 	</string>
 	<string id="sayga_part_1_descr">
-		<text>Ствольная коробка от гладкоствольного ружья Сайга-12.</text>
+		<text>Ствольная коробка от гладкоствольного ружья Сайга-12К.</text>
 	</string>
 
 	<string id="sayga_part_2_name">
-		<text>Приклад от Сайги-12</text>
+		<text>Приклад от Сайги-12К</text>
 	</string>
 	<string id="sayga_part_2_descr">
-		<text>Пластиковый приклад от гладкоствольного ружья Сайга-12.</text>
+		<text>Складной приклад от гладкоствольного ружья Сайга-12К.</text>
 	</string>
 
 	<string id="sayga_part_3_name">
-		<text>Ствол и цевьё от Сайги-12</text>
+		<text>Ствол и цевье от Сайги-12К</text>
 	</string>
 	<string id="sayga_part_3_descr">
-		<text>Ствол с газоходом и цевьё от гладкоствольного ружья Сайга-12.</text>
+		<text>Ствол с газоходом и цевье от гладкоствольного ружья Сайга-12К.</text>
 	</string>
 
 	<string id="sayga_part_4_name">
-		<text>Магазин от Сайги-12</text>
+		<text>Магазин от Сайги-12К</text>
 	</string>
 	<string id="sayga_part_4_descr">
-		<text>Пятизарядный магазин от гладкоствольного ружья Сайга-12.</text>
+		<text>Магазин на 10 патронов от гладкоствольного ружья Сайга-12К.</text>
 	</string>
 
 

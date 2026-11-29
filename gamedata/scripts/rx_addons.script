@@ -384,6 +384,17 @@ function convert_weapon(npc,id,flags,at)
 	end
 	local data = rx_utils.get_weapon_data(wpn)
 	if data.addon_flags ~= flags then
+		-- Survivor: a scope put on from the inventory takes its own scopes_sect entry (S2WP), as when the player attaches it
+		if bit_and(flags,1) == 1 and bit_and(data.addon_flags,1) == 0 and at then
+			for _,aid in ipairs(at) do
+				local so = alife():object(aid)
+				local idx = so and rx_utils.scope_entry_index(wpn:section_name(),so:section_name())
+				if idx then
+					data.cur_scope = idx
+					break
+				end
+			end
+		end
 		data.condition = data.addon_flags > flags and data.condition or math.min(1,data.condition+0.1)	-- при добавлении аддона починить оружие на 10%
 		data.addon_flags = flags
 		if online_mode then
