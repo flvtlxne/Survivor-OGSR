@@ -53,7 +53,6 @@ end
 
 function post_load_game_action()
 mod_functions.post_load_game_action2()
-mod_functions.check_nearest_car()
 end
 
 

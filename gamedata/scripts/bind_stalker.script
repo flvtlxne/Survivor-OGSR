@@ -83,9 +83,6 @@ function actor_binder:net_spawn(data)
 	-- Ограничение сохранений:
 	mod_functions.post_load_game_action1()
 	
-	-- Переспавниваем имеющиеся тачки:
-	mod_functions.reload_car1()
-	
 	start_real_timer(1, "mod_timer_functions.lights1")
 	start_real_timer(1, "mod_timer_functions.lights2")
 	--start_real_timer(1, "mod_timer_functions.lights3")

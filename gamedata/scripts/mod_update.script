@@ -139,9 +139,6 @@ if not xr_conditions.actor_in_zone(nil,nil,{"village_trap_house_room_zone"})
 			rnd_tasks_items_delete()
 			low_health_counter()
 		
-		-- переспавниваем транспорт:
-			mod_functions.reload_car1()
-			
 		-- и выдаём все задания по новой:
 			start_real_timer(15, "mod_timer_functions.critical_health_effect_action3")
 			
