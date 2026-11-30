@@ -183,10 +183,6 @@
 		<texture a="220">ui_inGame2_upgrade_on_weapon_lamp_red_disabled</texture>
 	</cell_item_unloaded>
 
-	<cell_item_addons x="1" y="1" width="10.5" height="14" stretch="1">
-		<texture>ui_inGame2_upgrade_on_weapon_lamp_yellow_highlighted</texture>
-	</cell_item_addons>
-
 	<!-- Survivor: a badge over the cell of an upgrade part (the kind of the items whose upgrades take it) or of a weapon part (cell_pictogram), right bottom -->
 	<cell_item_pictogram width="10.5" height="14" weapon="surv_pictogram_weapon" outfit="surv_pictogram_outfit" helmet="surv_pictogram_helmet"/>
 
