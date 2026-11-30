@@ -1,0 +1,43 @@
+; Headgear Animations v0.9.2 by lizzardman. Visuals and motions for Survivor's helmet slot.
+
+[surv_headgear_helmet_hud]
+hands_position = 0, 0, 0.03
+anm_equip = headgear_helmet_hands_equip, headgear_helmet_equip
+anm_unequip = headgear_helmet_hands_unequip, headgear_helmet_unequip
+cam_equip = itemuse_anm_effects\headgear_helmet_equip_cam.anm
+cam_unequip = itemuse_anm_effects\headgear_helmet_unequip_cam.anm
+snd_equip = actor\headgear_hud\helmet_equip
+; The add-on refers to Anomaly's gasmask_off, which Survivor has no loose resource for.
+snd_unequip = actor\headgear_hud\helmet_protector_unequip
+
+[surv_helm_hardhat_hud]:surv_headgear_helmet_hud
+item_visual = dynamics\weapons\wpn_headgear\hardhat_hud.ogf
+
+[surv_helm_hardhat_snag_hud]:surv_headgear_helmet_hud
+item_visual = dynamics\weapons\wpn_headgear\hardhat_snag_hud.ogf
+
+[surv_helm_battle_hud]:surv_headgear_helmet_hud
+item_visual = dynamics\weapons\wpn_headgear\battle_hud.ogf
+
+[surv_helm_tactic_hud]:surv_headgear_helmet_hud
+item_visual = dynamics\weapons\wpn_headgear\tactical_hud.ogf
+
+[surv_helm_respirator_hud]
+item_visual = dynamics\weapons\wpn_headgear\gasmask_hud.ogf
+anm_equip = headgear_ppm88_hands_equip, headgear_ppm88_equip
+anm_unequip = headgear_ppm88_hands_unequip, headgear_ppm88_unequip
+cam_equip = itemuse_anm_effects\headgear_gasmask_equip_cam.anm
+cam_unequip = itemuse_anm_effects\headgear_gasmask_unequip_cam.anm
+snd_equip = actor\headgear_hud\gasmask_equip
+snd_unequip = actor\headgear_hud\helmet_protector_unequip
+
+[surv_helm_respirator_joker_hud]:surv_helm_respirator_hud
+
+[surv_helm_protective_hud]
+item_visual = dynamics\weapons\wpn_headgear\protector_hud.ogf
+anm_equip = headgear_protector_hands_equip, headgear_protector_equip
+anm_unequip = headgear_protector_hands_unequip, headgear_protector_unequip
+cam_equip = itemuse_anm_effects\headgear_protector_equip_cam.anm
+cam_unequip = itemuse_anm_effects\headgear_protector_unequip_cam.anm
+snd_equip = actor\headgear_hud\helmet_protector_equip
+snd_unequip = actor\headgear_hud\helmet_protector_unequip

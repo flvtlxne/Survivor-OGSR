@@ -1,43 +1,177 @@
--- Port of the outfit equip motions from lizzardman's Outfit Animations v1.0.2.
+-- HUD equip motions from lizzardman's Outfit Animations and Headgear Animations.
 local outfit_slot = 7
+local helmet_slot = 12
 local camera_effector = 2190
-local motion = "anm_equip"
+local empty_slot = 0
+local hud_wait_timeout = 1000
+local holster_wait_timeout = 3000
+local equip = "anm_equip"
+local unequip = "anm_unequip"
 
-local outfit_before
-local queued_at
-local playing_until
+local before
+local closed_at
+local actions = {}
+local next_action_at
+local held_slot
+local held_item_id
+local holster_started_at
+local input_locked = false
 
-local function outfit_id(actor)
-    local outfit = actor:item_in_slot(outfit_slot)
-    return outfit and outfit:id() or false
+local function item_id(item)
+    return item and item:id() or false
 end
 
-local function release_input()
-    if playing_until then
+local function lock_input()
+    if not input_locked then
+        level.only_allow_movekeys(true)
+        input_locked = true
+    end
+end
+
+local function begin_sequence(actor, now, has_headgear)
+    next_action_at = now
+    if not has_headgear then
+        return
+    end
+
+    local slot = actor:active_slot()
+    local item = actor:active_item()
+    if slot ~= empty_slot and item then
+        -- Wait for the normal holster motion before playing either hand.
+        held_slot = slot
+        held_item_id = item:id()
+        holster_started_at = now
+        lock_input()
+        actor:activate_slot(empty_slot)
+    end
+end
+
+local function finish_sequence(actor)
+    if actor and held_slot then
+        local active_slot = actor:active_slot()
+        if (active_slot == empty_slot or active_slot == held_slot)
+            and item_id(actor:item_in_slot(held_slot)) == held_item_id
+        then
+            actor:activate_slot(held_slot)
+        end
+    end
+
+    actions = {}
+    next_action_at = nil
+    held_slot = nil
+    held_item_id = nil
+    holster_started_at = nil
+    if input_locked then
         level.only_allow_movekeys(false)
-        playing_until = nil
+        input_locked = false
     end
 end
 
 function reset()
-    outfit_before = nil
-    queued_at = nil
-    release_input()
+    before = nil
+    closed_at = nil
+    finish_sequence()
 end
 
 function inventory_opened(actor)
-    queued_at = nil
-    outfit_before = actor and outfit_id(actor)
-end
-
-function inventory_closed()
-    if outfit_before ~= nil then
-        queued_at = time_global()
+    closed_at = nil
+    actions = {}
+    before = nil
+    if actor then
+        local helmet = actor:item_in_slot(helmet_slot)
+        before = {
+            outfit = item_id(actor:item_in_slot(outfit_slot)),
+            helmet = item_id(helmet),
+            helmet_section = helmet and helmet:section(),
+        }
     end
 end
 
+function inventory_closed()
+    if before then
+        closed_at = time_global()
+    end
+end
+
+local function add_headgear_action(item_section, motion)
+    if not item_section then
+        return false
+    end
+
+    local section = "surv_" .. item_section .. "_hud"
+    if not system_ini():section_exist(section) then
+        return false
+    end
+
+    actions[#actions + 1] = {
+        section = section,
+        motion = motion,
+        effect_suffix = motion == unequip and "_unequip" or "_equip",
+        label = "Headgear Animations",
+    }
+    return true
+end
+
+local function queue_equipment_changes(actor)
+    local outfit = item_id(actor:item_in_slot(outfit_slot))
+    local helmet = actor:item_in_slot(helmet_slot)
+    local helmet_changed = item_id(helmet) ~= before.helmet
+    local outfit_changed = outfit ~= before.outfit
+    if not helmet_changed and not outfit_changed then
+        return false
+    end
+
+    local has_headgear = false
+    if helmet_changed then
+        has_headgear = add_headgear_action(before.helmet_section, unequip)
+    end
+
+    if outfit_changed then
+        actions[#actions + 1] = {
+            section = outfit and "surv_outfit_equip_hud" or "surv_outfit_unequip_hud",
+            motion = equip,
+            label = "Outfit Animations",
+        }
+    end
+
+    if helmet_changed and helmet then
+        has_headgear = add_headgear_action(helmet:section(), equip) or has_headgear
+    end
+    return true, has_headgear
+end
+
+local function hud_ready()
+    return level.game_indicators_shown()
+        and (input_locked or not level.only_movekeys_allowed())
+        and game.hud_motion_allowed()
+end
+
+local function play_action(actor, action)
+    local section, motion = action.section, action.motion
+    if game.get_motion_length(section, motion, 1) <= 0 then
+        log1(string.format("[%s] no motion for %s / %s", action.label, section, motion))
+        return 0
+    end
+
+    -- Play both hands and hide any held item for the duration of the motion.
+    local length = game.play_hud_motion(2, section, motion, false, 1, true)
+    if length <= 0 then
+        return 0
+    end
+
+    lock_input()
+
+    local settings = system_ini()
+    local suffix = action.effect_suffix or ""
+    level.add_cam_effector(settings:r_string(section, "cam" .. suffix), camera_effector, false, "")
+    local sound = xr_sound.get_safe_sound_object(settings:r_string(section, "snd" .. suffix))
+    sound:play(actor, 0, sound_object.s2d)
+    log1(string.format("[%s] %s / %s, %d ms", action.label, section, motion, length))
+    return length
+end
+
 function update(actor)
-    if not queued_at and not playing_until then
+    if not closed_at and not next_action_at then
         return
     end
 
@@ -47,43 +181,49 @@ function update(actor)
     end
 
     local now = time_global()
-    if playing_until then
-        if now >= playing_until then
-            release_input()
+    if next_action_at and now < next_action_at then
+        return
+    end
+
+    if closed_at and not next_action_at then
+        -- Let the inventory apply mutations and load the new HUD hands.
+        local elapsed = now - closed_at
+        if elapsed > hud_wait_timeout then
+            closed_at = nil
+            before = nil
+        elseif elapsed >= 50 and hud_ready() then
+            local changed, has_headgear = queue_equipment_changes(actor)
+            if changed then
+                closed_at = nil
+                before = nil
+                if #actions > 0 then
+                    begin_sequence(actor, now, has_headgear)
+                end
+            end
         end
+    end
+
+    if not next_action_at then
+        return
+    end
+    if holster_started_at then
+        if actor:active_slot() ~= empty_slot then
+            if now - holster_started_at > holster_wait_timeout then
+                finish_sequence(actor)
+            end
+            return
+        end
+        holster_started_at = nil
+        next_action_at = now
+    end
+
+    if now - next_action_at > hud_wait_timeout or (#actions == 0 and game.hud_motion_allowed()) then
+        finish_sequence(actor)
         return
     end
 
-    -- Give the inventory events time to apply the outfit and its HUD hands.
-    local elapsed = now - queued_at
-    if elapsed > 1000 then
-        reset()
-        return
-    end
-    local equipped = outfit_id(actor)
-    if elapsed < 50 or equipped == outfit_before or not level.game_indicators_shown()
-        or level.only_movekeys_allowed() or not game.hud_motion_allowed() then
-        return
-    end
-
-    local section = equipped and "surv_outfit_equip_hud" or "surv_outfit_unequip_hud"
-    queued_at = nil
-    outfit_before = nil
-
-    if game.get_motion_length(section, motion, 1) <= 0 then
-        log(string.format("[Outfit Animations] no motion for %s", section))
-        return
-    end
-
-    -- Hide the held item visually while the engine plays both hands.
-    local length = game.play_hud_motion(2, section, motion, false, 1, true)
-    if length > 0 then
-        playing_until = now + length
-        level.only_allow_movekeys(true)
-        local settings = system_ini()
-        level.add_cam_effector(settings:r_string(section, "cam"), camera_effector, false, "")
-        local sound = xr_sound.get_safe_sound_object(settings:r_string(section, "snd"))
-        sound:play(actor, 0, sound_object.s2d)
-        log(string.format("[Outfit Animations] %s, %d ms", section, length))
+    if #actions > 0 and hud_ready() then
+        local action = table.remove(actions, 1)
+        next_action_at = now + play_action(actor, action)
     end
 end
