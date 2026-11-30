@@ -12,15 +12,15 @@
 	</string>
 	<!-- fire mode in the weapon frame (static_fire_mode), st_fire_mode_<mode> -->
 	<string id="st_fire_mode_1">
-		<text>Одиночный</text>
+		<text>1</text>
 	</string>
 	<string id="st_fire_mode_2">
-		<text>Отсечка 2</text>
+		<text>2</text>
 	</string>
 	<string id="st_fire_mode_3">
-		<text>Отсечка 3</text>
+		<text>3</text>
 	</string>
 	<string id="st_fire_mode_A">
-		<text>Автомат</text>
+		<text>Авто</text>
 	</string>
 </string_table>
