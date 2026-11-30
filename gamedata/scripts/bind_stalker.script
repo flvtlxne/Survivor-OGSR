@@ -105,6 +105,7 @@ function actor_binder:net_spawn(data)
 end
 ----------------------------------------------------------------------------------------------------------------------
 function actor_binder:net_destroy()
+	surv_outfit_animations.reset()
 	xr_sound.stop_sounds_by_id(self.object:id())
 	local board_factions = sim_board.get_sim_board().players
 	if(board_factions) then
@@ -296,6 +297,7 @@ function actor_binder:update(delta) --/ Áèíäåð àêòîðà, ÐÀÄÈ ÁÎÃÀ ÍÅ ÂÅÙÀÉ ÍÈ×ÅÃÎ
 		return
 	end
 
+	surv_outfit_animations.update(self.object)
 	if self.already_jumped==false and jump_level.need_jump==true and (device().frame > self.spawn_frame+2000) then
 		jump_level.try_to_jump()
 		self.already_jumped = true

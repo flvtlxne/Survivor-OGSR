@@ -35,11 +35,13 @@ function actor_menu_mode(mode)
 end
 
 function inventory_wnd_opened()
+	surv_outfit_animations.inventory_opened(db.actor)
         give_info("inventory_wnd_opened")
 	printf("---:>Inventory opened")
 end
 
 function inventory_wnd_closed()
+	surv_outfit_animations.inventory_closed()
         disable_info("inventory_wnd_opened")
 	printf("---:>Inventory closed")
 end

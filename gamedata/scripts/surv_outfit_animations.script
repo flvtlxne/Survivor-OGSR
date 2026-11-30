@@ -1,0 +1,89 @@
+-- Port of the outfit equip motions from lizzardman's Outfit Animations v1.0.2.
+local outfit_slot = 7
+local camera_effector = 2190
+local motion = "anm_equip"
+
+local outfit_before
+local queued_at
+local playing_until
+
+local function outfit_id(actor)
+    local outfit = actor:item_in_slot(outfit_slot)
+    return outfit and outfit:id() or false
+end
+
+local function release_input()
+    if playing_until then
+        level.only_allow_movekeys(false)
+        playing_until = nil
+    end
+end
+
+function reset()
+    outfit_before = nil
+    queued_at = nil
+    release_input()
+end
+
+function inventory_opened(actor)
+    queued_at = nil
+    outfit_before = actor and outfit_id(actor)
+end
+
+function inventory_closed()
+    if outfit_before ~= nil then
+        queued_at = time_global()
+    end
+end
+
+function update(actor)
+    if not queued_at and not playing_until then
+        return
+    end
+
+    if not actor:alive() then
+        reset()
+        return
+    end
+
+    local now = time_global()
+    if playing_until then
+        if now >= playing_until then
+            release_input()
+        end
+        return
+    end
+
+    -- Give the inventory events time to apply the outfit and its HUD hands.
+    local elapsed = now - queued_at
+    if elapsed > 1000 then
+        reset()
+        return
+    end
+    local equipped = outfit_id(actor)
+    if elapsed < 50 or equipped == outfit_before or not level.game_indicators_shown()
+        or level.only_movekeys_allowed() or not game.hud_motion_allowed() then
+        return
+    end
+
+    local section = equipped and "surv_outfit_equip_hud" or "surv_outfit_unequip_hud"
+    queued_at = nil
+    outfit_before = nil
+
+    if game.get_motion_length(section, motion, 1) <= 0 then
+        log(string.format("[Outfit Animations] no motion for %s", section))
+        return
+    end
+
+    -- Hide the held item visually while the engine plays both hands.
+    local length = game.play_hud_motion(2, section, motion, false, 1, true)
+    if length > 0 then
+        playing_until = now + length
+        level.only_allow_movekeys(true)
+        local settings = system_ini()
+        level.add_cam_effector(settings:r_string(section, "cam"), camera_effector, false, "")
+        local sound = xr_sound.get_safe_sound_object(settings:r_string(section, "snd"))
+        sound:play(actor, 0, sound_object.s2d)
+        log(string.format("[Outfit Animations] %s, %d ms", section, length))
+    end
+end
