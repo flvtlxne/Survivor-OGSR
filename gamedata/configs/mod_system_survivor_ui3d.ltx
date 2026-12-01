@@ -1,12 +1,44 @@
 ; Survivor: per-item settings of the 3D icons ([ui3d_cell_icons] in external.ltx; engine ui/UICellItem.cpp, ui/UIModel.cpp).
 ; DLTX: ![sect] changes a section (see mod_system_survivor_s2wp.ltx).
 
-; === orientation. ui3d_icon_cell: the cell shape the model is oriented for (its longest axis along the longer side); the cell stays
-; novice jacket: a 2x2 cell (the 2D icon's), the folded coat lay on its side; oriented as the other outfits' 2x3,
-; then turned upright (ui3d_icon_turn from the editor, _appdata_\ui3d_icon_fixes.ltx)
+; Folded outfits face the viewer with the collar at the top.
+![outfit_base]
+ui3d_icon_turn = 0, 0, 180
+
 ![novice_outfit]
 ui3d_icon_cell = 2, 3
+
+![cs_heavy_outfit]
+ui3d_icon_turn = 0, 0, 0
+
+; Helmets and masks face the viewer with the visor upright.
+![helmet]
+ui3d_icon_turn = 0, 0, 90
+
+![helm_hardhat]
+ui3d_icon_turn = 0, -45, 180
+
+![helm_tactic]
+ui3d_icon_turn = -90, 0, 45
+
+![helm_battle]
+ui3d_icon_turn = 0, -45, 90
+
+; Ammo boxes show the printed label upright. Individual rounds and Gauss cells keep their side views.
+![ammo_base]
 ui3d_icon_turn = 0, 0, 180
+
+![ammo_gauss]
+ui3d_icon_turn = 0, 0, 0
+
+![ammo_og-7b]
+ui3d_icon_turn = 0, 0, 0
+
+![ammo_vog-25]
+ui3d_icon_turn = 0, 0, 0
+
+![ammo_m209]
+ui3d_icon_turn = 0, 0, 0
 
 ; === 2D icons for the items whose world model is a stand-in (another item's model). ui3d_icon = false: the cell keeps the 2D icon.
 ; Remove an item from here once it gets its own model.
