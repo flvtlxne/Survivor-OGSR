@@ -59,7 +59,7 @@
 		<text>Снайперская винтовка со скользящим затвором. На Большой земле считалась спортивным оружием, в Зоне же стала популярной среди охотников на мутантов и сталкеров, пытающихся найти путь в Припять.</text>
 	</string>
 	<string id="st_wpn_m702">
-		<text>Remington M700 Снайпера</text>
+		<text>Remington M700 снайпера</text>
 	</string>
 	<string id="st_wpn_m702_descr">
 		<text>Винтовка снайпера, специально измененная для улучшения маскировки стрелка, с интегрированным глушителем. Отличная вещь для контрснайперской борьбы, особенно в лесу.</text>
@@ -83,13 +83,13 @@
 		<text>Пистолет-пулемет, разработанный на основе АКС-74У. Шнековый магазин на 64 патрона 9x18 мм. Идеальное соотношение цены, веса, точности и плотности огня.</text>
 	</string>
 	<string id="wpn_addon_scope_acog">
-		<text>Прицел Trijicon ACOG</text>
+		<text>Прицел Trijicon ACOG 4x</text>
 	</string>
 	<string id="wpn_addon_scope_acog_descr">
 		<text>Оптический прицел с 4-кратным увеличением, популярен в армиях стран НАТО. Устанавливается на планку Пикатинни.</text>
 	</string>
 	<string id="wpn_addon_scope_g36">
-		<text>Прицельное устройство Hensoldt HKV</text>
+		<text>Прицел Hensoldt HKV</text>
 	</string>
 	<string id="wpn_addon_scope_g36_descr">
 		<text>Прицельный комплекс Hensoldt HKV 3,5x для штурмовой винтовки HK G36.</text>
@@ -101,7 +101,7 @@
 		<text>Коллиматор для автоматов и винтовок, оснащенных креплением «ласточкин хвост». Элементная база этого образца проще, чем у западных аналогов, но свою задачу устройство выполняет.</text>
 	</string>
 	<string id="wpn_addon_scope_pso_x4">
-		<text>Прицел ПСО-1</text>
+		<text>Прицел ПСО-1 4x</text>
 	</string>
 	<string id="wpn_addon_scope_pso_x4_descr">
 		<text>Прицел советской конструкции с 4-кратным увеличением, совместимый с креплением типа «ласточкин хвост».</text>
@@ -125,25 +125,25 @@
 		<text>Универсальный современный микроколлиматор. Устанавливается прямо на механические прицельные средства пистолетов, таких как Colt M1911A1.</text>
 	</string>
 	<string id="wpn_addon_scope_susat_4x">
-		<text>Прицел SUSAT 3X</text>
+		<text>Прицел SUSAT 4x</text>
 	</string>
 	<string id="wpn_addon_scope_susat_4x_descr">
 		<text>Классический оптический прицел, производимый в Великобритании. Первоначально был разработан для винтовки L85, но также может использоваться с другими моделями.</text>
 	</string>
 	<string id="wpn_addon_scope_nightforce">
-		<text>Прицел Nightforce Alpha</text>
+		<text>Прицел Nightforce 4x</text>
 	</string>
 	<string id="wpn_addon_scope_nightforce_descr">
 		<text>Довольно универсальный прицел средней кратности, предназначенный для стрельбы в сумерках или условиях плохого освещения.</text>
 	</string>
 	<string id="wpn_addon_scope_nightforce_6x">
-		<text>Прицел Nightforce 6X</text>
+		<text>Прицел Nightforce 6x</text>
 	</string>
 	<string id="wpn_addon_scope_nightforce_6x_descr">
 		<text>Специализированный высокократный прицел для точного огня в условиях плохого освещения.</text>
 	</string>
 	<string id="wpn_addon_scope_pao">
-		<text>Прицел PAO 2X</text>
+		<text>Прицел PAO 2x</text>
 	</string>
 	<string id="wpn_addon_scope_pao_descr">
 		<text>Универсальный прицел, подходящий как для стрельбы на близкой, так и средней дистанции.</text>
@@ -161,7 +161,7 @@
 		<text>Коллиматорный прицел, разработанный для огнестрельного оружия стран Восточного блока.</text>
 	</string>
 	<string id="wpn_addon_scope_rds4">
-		<text>Коллиматорный прицел КПО</text>
+		<text>Коллиматорный прицел ОКП</text>
 	</string>
 	<string id="wpn_addon_scope_rds4_descr">
 		<text>Устаревший коллиматорный прицел стран Восточного блока. Тем не менее, большое количество таких прицелов все еще распространено в Зоне.</text>
@@ -179,37 +179,37 @@
 		<text>Дорогая и редкая последняя модель импортного коллиматорного прицела. Обычно сталкерам такое оборудование и не снится, используется преимущественно наемниками.</text>
 	</string>
 	<string id="wpn_addon_scope_rnbw">
-		<text>Прицел RNBW 2X</text>
+		<text>Прицел RNBW 2x</text>
 	</string>
 	<string id="wpn_addon_scope_rnbw_descr">
 		<text>Специализированный прицел, предназначенный для штурмовых операций в городских условиях.</text>
 	</string>
 	<string id="wpn_addon_scope_ss_en1">
-		<text>Прицел Alpha Falcon 6X</text>
+		<text>Прицел Alpha Falcon 6x</text>
 	</string>
 	<string id="wpn_addon_scope_ss_en1_descr">
 		<text>Довольно распространенный в свое время, но устаревший сейчас оптический прицел большой кратности, предназначенный для крепления на планку Пикатинни.</text>
 	</string>
 	<string id="wpn_addon_scope_ss_en2">
-		<text>Прицел Storm Falcon 8X</text>
+		<text>Прицел Storm Falcon 8x</text>
 	</string>
 	<string id="wpn_addon_scope_ss_en2_descr">
 		<text>Этот прицел с большим увеличением, предназначенный для крепления на планку Пикатинни, эффективен для охоты как на мутантов, так и на людей.</text>
 	</string>
 	<string id="wpn_addon_silencer_45">
-		<text>Тактический пистолетный глушитель .45</text>
+		<text>Пистолетный глушитель .45 ACP</text>
 	</string>
 	<string id="wpn_addon_silencer_45_descr">
 		<text>Глушитель для пистолетов калибра НАТО .45 ACP, обеспечивающий превосходное шумоподавление при выстреле тяжелой дозвуковой пулей калибра 11,43x23 мм.</text>
 	</string>
 	<string id="wpn_addon_silencer_545">
-		<text>Штурмовой глушитель</text>
+		<text>Глушитель для автоматов АК</text>
 	</string>
 	<string id="wpn_addon_silencer_545_descr">
 		<text>Глушитель для штурмовых винтовок, используемых военными бывших стран Варшавского договора. Незаменимый инструмент для разведывательных войск.</text>
 	</string>
 	<string id="wpn_addon_silencer_556">
-		<text>Штурмовой глушитель NATO</text>
+		<text>Глушитель 5,56x45 НАТО</text>
 	</string>
 	<string id="wpn_addon_silencer_556_descr">
 		<text>Устройство для подавления звука, адаптированное для штурмовых винтовок НАТО. Незаменимо для диверсионных операций, особенно в Зоне.</text>
@@ -227,9 +227,63 @@
 		<text>Шумоглушитель, разработанный для оружия пистолетного калибра, обычно используемого на Западе. Он эффективно скрывает положение стрелка, в то же время значительно уменьшая как звук, так и дульную вспышку во время выстрела.</text>
 	</string>
 	<string id="wpn_addon_silencer_s_nato">
-		<text>Глушитель для снайперской винтовки NATO</text>
+		<text>Глушитель 7,62x51 НАТО</text>
 	</string>
 	<string id="wpn_addon_silencer_s_nato_descr">
 		<text>Разработанный для снайперских винтовок НАТО этот современный глушитель эффективно рассеивает звук выстрела и дульную вспышку, позволяя стрелку оставаться незамеченным в течение длительного времени.</text>
+	</string>
+	<string id="st_wpn_ak_939">
+		<text>АКМ-9Б</text>
+	</string>
+	<string id="st_wpn_ak_939_descr">
+		<text>Вариант автомата семейства АК под патрон 9x39 мм.</text>
+	</string>
+	<string id="st_wpn_combatant">
+		<text>АК-74 «Комбатант»</text>
+	</string>
+	<string id="st_wpn_combatant_descr">
+		<text>Вариант АК-74 с увеличенным магазином и камуфляжной окраской.</text>
+	</string>
+	<string id="wpn-ak74u_m1">
+		<text>АКС-74У с глушителем</text>
+	</string>
+	<string id="enc_weapons1_wpn-ak74u_m1">
+		<text>Вариант АКС-74У с установленным глушителем.</text>
+	</string>
+	<string id="st_wpn_ak74u_s">
+		<text>АКС-74У «Спецназ»</text>
+	</string>
+	<string id="st_wpn_ak74u_s_descr">
+		<text>Вариант АКС-74У с глушителем и креплением для прицела.</text>
+	</string>
+	<string id="st_wpn_ak74u_762">
+		<text>АКС-74У (7,62x39)</text>
+	</string>
+	<string id="st_wpn_ak74u_762_descr">
+		<text>Укороченный автомат семейства АК под патрон 7,62x39 мм.</text>
+	</string>
+	<string id="st_wpn_colt_m">
+		<text>M1911 Night Stalker</text>
+	</string>
+	<string id="st_wpn_colt_m_descr">
+		<text>Вариант пистолета M1911 под патрон 9x19 мм.</text>
+	</string>
+	<string id="st_wpn_saiga_zulu">
+		<text>Сайга-12К Зулуса</text>
+	</string>
+	<string id="st_wpn_saiga_zulu_descr">
+		<text>Модифицированная «Сайга-12К» с креплением для прицела.</text>
+	</string>
+	<string id="st_wpn_val_t">
+		<text>АС «Вал» (Габион)</text>
+	</string>
+	<string id="st_wpn_val_t_descr">
+		<text>Укороченный вариант специального автомата АС «Вал».</text>
+	</string>
+	<string id="st_wpn_merc">
+		<text>ВСС «Винторез» наёмника</text>
+	</string>
+	<string id="st_wpn_merc_descr">
+		<text>Модифицированный ВСС «Винторез» из арсенала наёмников.</text>
 	</string>
 </string_table>
