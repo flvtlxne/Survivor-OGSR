@@ -1,6 +1,6 @@
 ; 3D weapon cases (engine: WeaponShells.h, LocalProp.h; port of NS_OGSR_Engine). An ammo section with shell3d_sect = <case section>
 ; throws one case per shot as a client-only physical prop instead of the shell particles: never saved, cannot be picked up.
-; S2WP OGSR build: no case for 7.62x39 and 12x76 dart (the models' textures are missing), those keep the particles.
+; S2WP OGSR build: 12x76 dart keeps the particles (the model's texture is missing).
 ; Models: opogsr's cases (meshes\dynamics\weapons\shell), one per calibre.
 ;
 ; Case section keys (class L_PROP):
@@ -58,6 +58,9 @@ visual              = dynamics\weapons\shell\shell_545
 
 [shell_5.56x45]:shell_rifle
 visual              = dynamics\weapons\shell\shell_556
+
+[shell_7.62x39]:shell_rifle
+visual              = dynamics\weapons\shell\shell_739
 
 [shell_7.62x54]:shell_rifle
 visual              = dynamics\weapons\shell\shell_762r
