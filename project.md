@@ -1,12 +1,22 @@
-# Выживший. Побег из Зоны - OGSR {.text-center}
+::: project-name
+Выживший. Побег из Зоны
+:::
 
-<p align="center"><img src="https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Survivor.png" alt="Обложка Survivor OGSR" style="width: 100%; max-width: 760px;"></p>
+::: card-image
+![Карточка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Survivor.png)
+:::
+
+::: cover
+![Обложка](https://raw.githubusercontent.com/I-AmDead/Mods_list/main/Mods/Survivor.png)
+:::
+
+::: screenshots
+
+:::
 
 ::: buttons
 [GitHub](https://github.com/flvtlxne/Survivor-OGSR) [Discord OGSR](https://discord.com/servers/ogsr-508530704674455562)
 :::
-
----
 
 <span style="color: #f0a25b;">**Оригинальный мод**</span> · «Выживший. Побег из Зоны» 1.2.2  
 <span style="color: #f0a25b;">**Порт**</span> · flvtlxne  
