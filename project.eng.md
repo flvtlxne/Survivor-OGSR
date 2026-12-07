@@ -103,6 +103,6 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 - Feel_Fried (FDDA addon)
 - Anomaly GAMMA (Bandage and Tourniquet Reanimation addon)
 
-If you see your work in my mod and your name is not in the credits, please send the mod author a private message.
+If you see your work in this mod and your name is not in the credits, please send the mod author a private message.
 
 </details>
