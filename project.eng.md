@@ -53,6 +53,7 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 - Annoying walks with NPCs from one end of the level to the other are cut, the hero and the NPC are teleported straight to the base instead.
 - The hero's notebook opens with its own key (7 by default, can be rebound), pages can be turned with number and arrow keys.
 - Adapted the Ambient Music Pack 2.9, added new tracks to the main menu and to the radio in the hero's house, replaced the music in the intro and ending cutscenes.
+- And many other changes I forgot about or did not want to mention.
 
 **Main menu tracks:**
 
@@ -74,8 +75,6 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 **Ending cutscenes track:**
 
 - Kammarheit - Ruins and the Serene
-
-- And many other changes I forgot about or did not want to mention.
 
 </details>
 
