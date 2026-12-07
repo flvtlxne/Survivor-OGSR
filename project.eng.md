@@ -31,19 +31,51 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 > [!IMPORTANT]
 > The mod has Russian text and voice only. There is no English translation.
 
+> [!TIP]
+> Before the first launch, see the "Installation" section.
+
 <details>
 <summary>Main changes</summary>
 
-- Ported to OGSR Engine with PBR lighting and the REWORKED Atmospherics weather.
-- New arsenal based on S2WP: models, animations, sounds, 3D shells.
+- New Atmospherics weather pack and CCon grass.
+- New S2WP weapon pack: models, animations, sounds, 3D shell casings.
 - 3D item icons and new models for the mod's own items.
-- PDA in hands that dies in an emission and reboots after it.
-- A ZAZ-968M at the house: repair it, driver's hands on the wheel, manual gearbox.
-- Animations for putting on armor and helmets.
-- Stencil-style main menu, windows and HUD, compass, optional minimap.
-- The hero's thoughts appear at the bottom of the screen instead of cutscenes.
-- A single "Master" difficulty without bullet sponges, helmets stop bullets.
-- Save anywhere (base-only saving is an option), achievements with bonuses.
+- 3D PDA, with the emission behaviour of the PDA (screen glitches, the device shutting down and rebooting) adapted from Gunslinger Mod.
+- All car spawns are cut except the car at the hero's house. The UAZ van is replaced by a ZAZ-968M, an interactive model from Definitive Car Pack, with hands placed on the steering wheel.
+- Animations for putting on armor and helmets (adapted Headgear Animations and Outfit Animations mods).
+- A completely new main menu and in-game UI, a compass instead of the minimap (the minimap can be turned back on in the settings), and new loading screens.
+- Annoying cutscenes that waste the player's time are cut, the hero's thoughts are shown instead, SFZ Project style.
+- All difficulty levels are cut, the remaining difficulty is balanced for fair gameplay (no bullet-sponge mutants and stalkers, enemies and the hero die after a few hits, reworked armor and helmets).
+- The "Competition" mode is cut.
+- Free saving (the old "only in the hero's house" saving can be turned on in the settings).
+- Crafting stations (workshop, laboratory) now take consumables and crafting items from storage containers, so you no longer have to empty a box to craft medicine or repair/upgrade gear.
+- Fixed text errors in the mod, removed swearing hidden under blur.
+- Annoying walks with NPCs from one end of the level to the other are cut, the hero and the NPC are teleported straight to the base instead.
+- The hero's notebook opens with its own key (7 by default, can be rebound), pages can be turned with number and arrow keys.
+- Adapted the Ambient Music Pack 2.9, added new tracks to the main menu and to the radio in the hero's house, replaced the music in the intro and ending cutscenes.
+
+**Main menu tracks:**
+
+- Red Sparowes - We Stood Transfixed in Blank Devotion as Our Leader Spoke to Us, Looking Down On Our Mute Faces With a Great, Raging, and Unseeing Eye
+- Boris, sunn O))) - The Sinking Belle (Blue Sheep)
+- Hiemal - Eldest Landscapes
+
+**Radio tracks:**
+
+- Antent - hope to see you again
+- a vow - heartache
+- Øneheart, reidenshi - snowfall
+- Veritas - Prepare for Escape (feat. Dvltvn)
+
+**Intro cutscene track:**
+
+- Eduard Artemiev - Train
+
+**Ending cutscenes track:**
+
+- Kammarheit - Ruins and the Serene
+
+- And many other changes I forgot about or did not want to mention.
 
 </details>
 
@@ -54,13 +86,24 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 2. For a new installation, choose a separate folder.
 3. When the download is complete, click **Play**.
 
-Saves from 0.x versions are not supported, start a new game.
-
 </details>
 
 <details>
 <summary>Credits</summary>
 
-The OGSR Engine team and AshHex, the S2WP authors (weapons), SIMP (REWORKED Atmospherics weather), SFZ team (fonts, interface style, PDA model), Videoton (Definitive Car Pack), the authors of Gunslinger Mod, Anomaly and GAMMA mods, PRXPHET (launcher base) and the author of the original mod.
+- Zhekan, the author of the original mod
+- The OGSR Engine and Advanced XRay Engine teams (engine, weather, technical advice and constructive criticism)
+- The S2WP authors
+- SFZ team (fonts, interface style, PDA model, the hero's thoughts)
+- The Definitive Car Pack authors
+- The Gunslinger Mod authors
+- lizzardman (Headgear Animations and Outfit Animations addons)
+- Wojach (Ambient Music Pack 2.9 addon)
+- Huh_? (C Consciousness Grass & Trees addon)
+- bovenau (trolley jack model)
+- Feel_Fried (FDDA addon)
+- Anomaly GAMMA (Bandage and Tourniquet Reanimation addon)
+
+If you see your work in my mod and your name is not in the credits, please send the mod author a private message.
 
 </details>
