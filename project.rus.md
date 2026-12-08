@@ -1,5 +1,5 @@
 ::: project-name
-Выживший. Побег из Зоны
+Survivor OGSR
 :::
 
 ::: card-image

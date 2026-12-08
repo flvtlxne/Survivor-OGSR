@@ -1,5 +1,5 @@
 ::: project-name
-Вижилий. Втеча із Зони
+Survivor OGSR
 :::
 
 ::: card-image

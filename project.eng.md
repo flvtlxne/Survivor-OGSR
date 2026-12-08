@@ -1,5 +1,5 @@
 ::: project-name
-Survivor. Escape from the Zone
+Survivor OGSR
 :::
 
 ::: card-image
