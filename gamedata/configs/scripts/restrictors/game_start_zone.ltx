@@ -23,7 +23,7 @@ on_info = {+helicrash_pilot_talk} sr_idle@3 %=spawn_helicrash_mobs =give_task(lw
 on_actor_dist_ge_nvis = 45|%=hit_obj(actor:bip01_spine:5.0:0)%
 
 [sr_idle@3]
-on_actor_dist_ge_nvis = 25|sr_idle@4 %=disable_ui =kill_npc(helicrash_body1) =run_postprocess(fade_in_out) =run_cam_effector(dream) =play_sound_by_story(actor:actor_moan)%
+on_actor_dist_ge_nvis = 25|sr_idle@4 %=disable_ui =kill_npc(helicrash_body1) =run_postprocess(fade_in_out) =run_cam_effector(dream)%
 
 ; Survivor: вместо облёта локаций - чёрный экран с названием мода, под ним ГГ переносится в дом
 [sr_idle@4]
