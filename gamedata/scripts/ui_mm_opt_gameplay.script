@@ -9,6 +9,7 @@ local vid_opt_params = {
     { "separator",               "separator", 0, "ui_mm_opt_caption_gameplay_1" },
     { "important_save",              "check", 0 },
     { "base_save_only",              "check", 0 },
+    { "quick_save_count",            "list",  0 },
     { "achievement_progress",        "check", 0 },
 
     { "separator",               "separator", 0, "ui_mm_opt_caption_gameplay_2" },
@@ -65,6 +66,13 @@ function opt_gameplay:InitControls(x, y, xml, handler)
         
         if opt == "base_save_only" then
             handler.check_base_save_only = ctl
+        end
+
+        if opt == "quick_save_count" then
+            for i = 1, 5 do
+                ctl:AddItem(tostring(i), i)
+            end
+            handler.list_quick_save_count = ctl
         end
 
         if opt == "achievement_progress" then

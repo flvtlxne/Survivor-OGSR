@@ -96,6 +96,11 @@ function options_dialog:SetCurrentValues()
 		self.check_base_save_only:SetCheck(mod_options.get_bool("base_save_only", false))
 	end
 
+	if self.list_quick_save_count then
+		local n = get_console():get_integer("quick_save_count")
+		self.list_quick_save_count:SetCurrentID(math.max(1, math.min(5, n)))
+	end
+
 	if self.check_achievement_progress then
   		self.check_achievement_progress:SetCheck(mod_options.get_bool("achievement_progress", false))
   	end
@@ -163,6 +168,10 @@ function options_dialog:OnBtnAccept()
 
 	if self.check_base_save_only then
 		mod_options.set_bool("base_save_only", self.check_base_save_only:GetCheck())
+	end
+
+	if self.list_quick_save_count then
+		get_console():execute("quick_save_count " .. self.list_quick_save_count:CurrentID())
 	end
 
 	if self.check_achievement_progress then

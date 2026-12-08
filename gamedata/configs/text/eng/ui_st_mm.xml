@@ -774,6 +774,9 @@
 	<string id="ui_mm_important_save">
 		<text>Autosaving</text>
 	</string>
+	<string id="ui_mm_quick_save_count">
+		<text>Quicksave slots</text>
+	</string>
 	<string id="ui_mm_r1_detail_textures">
 		<text>Detailed textures</text>
 	</string>
