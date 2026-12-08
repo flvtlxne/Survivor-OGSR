@@ -39,7 +39,7 @@ A military engineer ends up in the Exclusion Zone by chance and now wants to get
 
 - New Atmospherics weather pack and CCon grass.
 - New S2WP weapon pack: models, animations, sounds, 3D shell casings.
-- 3D item icons and new models for the mod's own items.
+- 3D item icons and new models.
 - 3D PDA, with the emission behaviour of the PDA (screen glitches, the device shutting down and rebooting) adapted from Gunslinger Mod.
 - All car spawns are cut except the car at the hero's house. The UAZ van is replaced by a ZAZ-968M, an interactive model from Definitive Car Pack, with hands placed on the steering wheel.
 - Animations for putting on armor and helmets (adapted Headgear Animations and Outfit Animations mods).
