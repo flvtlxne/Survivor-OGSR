@@ -1,469 +1,469 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="after_sleep_event_tip">
-		<text>Случайное событие</text>
+		<text>Random event</text>
 	</string>
 	<string id="lwtask_find_radio_name1">
-		<text>Спасение: вскрыть ящик</text>
+		<text>Rescue: open the crate</text>
 	</string>
 	<string id="lwtask_find_radio_name2">
-		<text>Спасение: найти передатчик</text>
+		<text>Rescue: find the transmitter</text>
 	</string>
 	<string id="lwtask_find_radio_name3">
-		<text>Спасение: работа на незнакомца</text>
+		<text>Rescue: working for the Stranger</text>
 	</string>
 	<string id="lwtask_find_radio_name4">
-		<text>Спасение: вернуть свои вещи</text>
+		<text>Rescue: get your stuff back</text>
 	</string>
 	<string id="lwtask_find_radio_name5">
-		<text>Спасение: найти информацию о незнакомце</text>
+		<text>Rescue: find info on the Stranger</text>
 	</string>
 	<string id="lwtask_find_radio_name6">
-		<text>Спасение: разобраться с незнакомцем</text>
+		<text>Rescue: deal with the Stranger</text>
 	</string>
 	<string id="lwtask_find_radio_name7">
-		<text>Спасение: убить мутанта</text>
+		<text>Rescue: kill the mutant</text>
 	</string>
 	<string id="lwtask_find_radio_name8">
-		<text>Спасение: найти схрон незнакомца</text>
+		<text>Rescue: find the Stranger's stash</text>
 	</string>
 	<string id="lwtask_find_radio_name9">
-		<text>Спасение: устранить наёмников</text>
+		<text>Rescue: take out the mercenaries</text>
 	</string>
 	<string id="lwtask_find_radio_name10">
-		<text>Спасение: спрятать блок памяти</text>
+		<text>Rescue: hide the memory unit</text>
 	</string>
 	<string id="lwtask_find_radio_name11">
-		<text>Спасение: выйти на связь с наёмниками</text>
+		<text>Rescue: contact the mercenaries</text>
 	</string>
 	<string id="lwtask_find_radio_name12">
-		<text>Спасение: сделать выбор</text>
+		<text>Rescue: make a choice</text>
 	</string>
 	<string id="lwtask_find_radio_name13">
-		<text>Спасение: уничтожить наёмников</text>
+		<text>Rescue: wipe out the mercenaries</text>
 	</string>
 	<string id="lwtask_find_radio_name14">
-		<text>Спасение: уничтожить агентов СБУ</text>
+		<text>Rescue: wipe out the SBU agents</text>
 	</string>
 	<string id="lwtask_find_radio_name15">
-		<text>Спасение: поговорить с офицером СБУ</text>
+		<text>Rescue: talk to the SBU officer</text>
 	</string>
 	<string id="lwtask_find_radio_name16">
-		<text>Спасение: уничтожить вертолёт</text>
+		<text>Rescue: destroy the helicopter</text>
 	</string>
 	<string id="lwtask_find_radio_name17">
-		<text>Спасение: поговорить с лидером наёмников</text>
+		<text>Rescue: talk to the mercenary leader</text>
 	</string>
 	<string id="lwtask_find_radio_descr1">
-		<text>Необходимо воспользоваться аварийным радиопередатчиком, чтобы вызвать спасательную группу. Передатчик находится в металлическом ящике, ключ от которого у одного из членов экипажа.</text>
+		<text>I need to use the emergency radio transmitter to call in a rescue team. The transmitter is in a metal crate, and one of the crew members has the key.</text>
 	</string>
 	<string id="lwtask_find_radio_descr2">
-		<text>Передатчика в ящике не оказалось. Нужно выяснить, кто его мог забрать.</text>
+		<text>The transmitter wasn't in the crate. Need to find out who could have taken it.</text>
 	</string>
 	<string id="lwtask_find_radio_descr3">
-		<text>Странный незнакомец завладел нужным нам аварийным передатчиком. Чтобы получить его обратно, нам придётся выполнить некоторые его поручения.</text>
+		<text>A strange stranger got his hands on the emergency transmitter we need. To get it back, we'll have to run some errands for him.</text>
 	</string>
 	<string id="lwtask_find_radio_descr4">
-		<text>Мародёры отобрали наше снаряжение и спрятали в схроне. Нужно вернуть своё имущество.</text>
+		<text>Marauders took our gear and hid it in a stash. Need to get our stuff back.</text>
 	</string>
 	<string id="lwtask_find_radio_descr5">
-		<text>Странный незнакомец предал меня, сдав мародёрам. Теперь нужно разыскать подлеца и разобраться с ним по-мужски. Для этого нужно обыскать лидера мародёров Гоги.</text>
+		<text>The strange stranger double-crossed me and sold me out to the marauders. Now I need to track down the scumbag and settle things with him man to man. For that I need to search the marauder leader Gogi.</text>
 	</string>
 	<string id="lwtask_find_radio_descr6">
-		<text>Местоположение незнакомца нам известно. Теперь я должен разобраться с ним.</text>
+		<text>We know where the Stranger is. Now I have to deal with him.</text>
 	</string>
 	<string id="lwtask_find_radio_descr7">
-		<text>Разобраться с незнакомцем мне помешал контролёр. Нужно устранить мутанта.</text>
+		<text>A controller got in the way of my business with the Stranger. Need to take out the mutant.</text>
 	</string>
 	<string id="lwtask_find_radio_descr8">
-		<text>Во время схватки с контролёром незнакомец погиб, не успев рассчитаться со мной. Однако ко мне попали данные о его личном схроне. Возможно, в нём лежит что-то полезное.</text>
+		<text>The Stranger died in the fight with the controller before I could settle up with him. But I got my hands on info about his personal stash. Maybe there's something useful in it.</text>
 	</string>
 	<string id="lwtask_find_radio_descr9">
-		<text>После обыска схрона незнакомца и получения в свои руки модуля памяти я подвергся нападению наёмников. Нужно выяснить, кто их послал и что делать с модулем.</text>
+		<text>After searching the Stranger's stash and getting the memory module, I was attacked by mercenaries. Need to find out who sent them and what to do with the module.</text>
 	</string>
 	<string id="lwtask_find_radio_descr10">
-		<text>Получив в свои руки блок памяти со спутника-разведчика, я поставил себя под угрозу. Чтобы успешно шантажировать наёмников, необходимо сначала спрятать блок в убежище, а затем уже идти на переговоры с ними.</text>
+		<text>By getting my hands on the memory unit from the reconnaissance satellite, I've put myself in danger. To blackmail the mercenaries successfully, I first need to hide the unit at the shelter and only then go negotiate with them.</text>
 	</string>
 	<string id="lwtask_find_radio_descr11">
-		<text>Опираясь на данные из ПДА подосланного к нам наёмника, я должен выйти на его руководство и выяснить, можно ли использовать найденный блок памяти в своих целях. План рискованный, но других зацепок нет.</text>
+		<text>Using the data from the PDA of the mercenary they sent after us, I have to reach his bosses and find out if I can use the memory unit for my own ends. It's a risky plan, but there are no other leads.</text>
 	</string>
 	<string id="lwtask_find_radio_descr12">
-		<text>Попав в засаду к наёмникам вместе с агентами СБУ, я должен сделать выбор, кого из них поддержать. От этого будет зависеть моя судьба.</text>
+		<text>Ambushed by mercenaries together with the SBU agents, I have to choose which side to back. My fate depends on it.</text>
 	</string>
 	<string id="lwtask_find_radio_descr13">
-		<text>Попав в засаду к наёмникам вместе с агентами СБУ, я вынужден защищаться до последнего.</text>
+		<text>Ambushed by mercenaries together with the SBU agents, I have to fight to the end.</text>
 	</string>
 	<string id="lwtask_find_radio_descr14">
-		<text>Попав в засаду к наёмникам, я принял решение примкнуть к ним в обмен на обещание щедрой награды и шанса покинуть Зону. На моём пути - агенты СБУ, которых надо устранить.</text>
+		<text>Ambushed by mercenaries, I decided to join them in exchange for a promise of a generous reward and a chance to leave the Zone. The SBU agents stand in my way, and they need to be taken out.</text>
 	</string>
 	<string id="lwtask_find_radio_descr15">
-		<text>Уничтожив опасных наёмников, я должен отчитаться перед офицером СБУ.</text>
+		<text>Now that the dangerous mercenaries are dead, I have to report to the SBU officer.</text>
 	</string>
 	<string id="lwtask_find_radio_descr16">
-		<text>Защитив наёмников от агентов СБУ, я должен устранить последнее препятствие на пути к спасению - военный вертолёт Ми-24.</text>
+		<text>Having defended the mercenaries from the SBU agents, I need to remove the last obstacle on the way to rescue: the Mi-24 military helicopter.</text>
 	</string>
 	<string id="lwtask_find_radio_descr17">
-		<text>Уничтожив военный вертолёт, угрожающий наёмникам, я должен поговорить с их лидером.</text>
+		<text>With the military helicopter threatening the mercenaries destroyed, I need to talk to their leader.</text>
 	</string>
 	<string id="lwtask_stranger_work_name1">
-		<text>Работа на незнакомца: осмотреть указанное место</text>
+		<text>Working for the Stranger: search the place</text>
 	</string>
 	<string id="lwtask_stranger_work_name2">
-		<text>Работа на незнакомца: рассказать о найденном</text>
+		<text>Working for the Stranger: report what you found</text>
 	</string>
 	<string id="lwtask_stranger_work_name3">
-		<text>Работа на незнакомца: спасти "отмычку"</text>
+		<text>Working for the Stranger: save the "dummy"</text>
 	</string>
 	<string id="lwtask_stranger_work_name4">
-		<text>Работа на незнакомца: прийти в указанное место</text>
+		<text>Working for the Stranger: come to the place</text>
 	</string>
 	<string id="lwtask_stranger_work_name5">
-		<text>Работа на незнакомца: спрятаться в будке</text>
+		<text>Working for the Stranger: hide in the shack</text>
 	</string>
 	<string id="lwtask_stranger_work_name6">
-		<text>Работа на незнакомца: убить главаря Деда</text>
+		<text>Working for the Stranger: kill the boss Gramps</text>
 	</string>
 	<string id="lwtask_stranger_work_name7">
-		<text>Работа на незнакомца: поговорить с незнакомцем</text>
+		<text>Working for the Stranger: talk to the Stranger</text>
 	</string>
 	<string id="lwtask_stranger_work_name8">
-		<text>Работа на незнакомца: убить главаря Хирурга</text>
+		<text>Working for the Stranger: kill the boss Surgeon</text>
 	</string>
 	<string id="lwtask_stranger_work_name9">
-		<text>Работа на незнакомца: поговорить с незнакомцем</text>
+		<text>Working for the Stranger: talk to the Stranger</text>
 	</string>
 	<string id="lwtask_stranger_work_name10">
-		<text>Работа на незнакомца: взять "языка"</text>
+		<text>Working for the Stranger: grab a prisoner</text>
 	</string>
 	<string id="lwtask_stranger_work_name11">
-		<text>Работа на незнакомца: уничтожить Гоги и Башку</text>
+		<text>Working for the Stranger: take out Gogi and Noggin</text>
 	</string>
 	<string id="lwtask_stranger_work_name12">
-		<text>Работа на незнакомца: получить передатчик</text>
+		<text>Working for the Stranger: get the transmitter</text>
 	</string>
 	<string id="lwtask_stranger_work_descr1">
-		<text>Незнакомец попросил меня обыскать лагерь в лесу, чтобы разведать планы мародёров.</text>
+		<text>The Stranger asked me to search the forest camp to scout out what the marauders are planning.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr2">
-		<text>Обыскав лагерь, я нашел детектор артефактов и следы присутствия пленных. Теперь надо рассказать об этом незнакомцу.</text>
+		<text>Searching the camp, I found an artifact detector and signs that prisoners were held there. Now I need to tell the Stranger about it.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr3">
-		<text>Мародёры пленили неопытного сталкера-новичка и хотят заставить его добывать артефакты из аномалии. По просьбе незнакомца я должен его спасти и проводить в убежище.</text>
+		<text>The marauders captured a green rookie stalker and want to force him to pull artifacts out of an anomaly. The Stranger asked me to save him and take him to the shelter.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr4">
-		<text>После спасения отмычки незнакомец прислал мне сообщение, в котором просил явиться в указанное место для разговора.</text>
+		<text>After I saved the dummy, the Stranger sent me a message asking me to come to a certain place for a talk.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr5">
-		<text>Я должен спрятаться в будке сторожа и дождаться прихода авторитета и его подельника. Никто из мародёров не должен меня заметить.</text>
+		<text>I need to hide in the watchman's shack and wait for the boss and his partner to show up. None of the marauders can spot me.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr6">
-		<text>Уничтожить главаря мародёров, явившегося на стрелку.</text>
+		<text>Take out the marauder boss who showed up for the sit-down.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr7">
-		<text>После убийства одного из лидеров мародёров мне нужно поговорить с незнакомцем снова.</text>
+		<text>After killing one of the marauder leaders, I need to talk to the Stranger again.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr8">
-		<text>Я должен прийти в указанное место и подождать, пока появится главарь мародёров Хирург, а затем убить его.</text>
+		<text>I need to go to the place and wait for the marauder boss Surgeon to show up, then kill him.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr9">
-		<text>После ликвидации очередного лидера мародёров незнакомец снова хочет меня видеть.</text>
+		<text>After I took out another marauder leader, the Stranger wants to see me again.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr10">
-		<text>Я должен пленить одного из трёх мародёров, расположившихся в указанном месте, и выпытать у него информацию о местонахождении главарей Башки и Дерзкого.</text>
+		<text>I need to capture one of the three marauders camped at the place and squeeze him for info on where the bosses Noggin and Cocky are.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr11">
-		<text>Получив от пленного информацию о главарях Башке и Дерзком, я должен застать их врасплох и уничтожить.</text>
+		<text>Having gotten info on the bosses Noggin and Cocky from the prisoner, I have to catch them off guard and wipe them out.</text>
 	</string>
 	<string id="lwtask_stranger_work_descr12">
-		<text>После ликвидации лидеров Башки и Дерзкого мародёры, судя по всему, полностью деморализованы. В благодарность незнакомец пообещал вернуть мне аварийный передатчик, с помощью которого я смогу вызвать спасателей.</text>
+		<text>With Noggin and Cocky gone, the marauders look completely demoralized. As thanks, the Stranger promised to give me back the emergency transmitter so I can call in a rescue.</text>
 	</string>
 	<string id="addtask_murder_name1">
-		<text>Собственное расследование: захоронить останки</text>
+		<text>My Own Investigation: bury the remains</text>
 	</string>
 	<string id="addtask_murder_name2">
-		<text>Собственное расследование: обыскать дом</text>
+		<text>My Own Investigation: search the house</text>
 	</string>
 	<string id="addtask_murder_name3">
-		<text>Собственное расследование: найти секретное место</text>
+		<text>My Own Investigation: find the secret place</text>
 	</string>
 	<string id="addtask_murder_name4">
-		<text>Собственное расследование: уничтожить полтергейста</text>
+		<text>My Own Investigation: destroy the poltergeist</text>
 	</string>
 	<string id="addtask_murder_name5">
-		<text>Собственное расследование: тайник на кладбище</text>
+		<text>My Own Investigation: the stash at the cemetery</text>
 	</string>
 	<string id="addtask_murder_name6">
-		<text>Собственное расследование: источник странного звука</text>
+		<text>My Own Investigation: the source of the strange sound</text>
 	</string>
 	<string id="addtask_murder_name7">
-		<text>Собственное расследование: открыть дверь</text>
+		<text>My Own Investigation: open the door</text>
 	</string>
 	<string id="addtask_murder_descr1">
-		<text>Необходимо взять лопату в подвале и похоронить останки бывшего хозяина дома, в котором находится наше убежище.</text>
+		<text>Take the shovel from the basement and bury the remains of the former owner of the house where our shelter is.</text>
 	</string>
 	<string id="addtask_murder_descr2">
-		<text>Заинтересовавшись судьбой прошлого хозяина нашего убежища, я решил выяснить причину его гибели. Начать нужно с поиска ключа от погреба, который находится где-то во дворе дома или в самом здании.</text>
+		<text>Curious about the fate of our shelter's previous owner, I decided to find out what killed him. First I need to look for the cellar key, which is somewhere in the yard or in the house itself.</text>
 	</string>
 	<string id="addtask_murder_descr3">
-		<text>Ключ от погреба я не нашел, вместо этого мне попалась часть дневника бывшего хозяина дома, в которой была наводка на некое секретное место в деревне Грачи.</text>
+		<text>I didn't find the cellar key, but I came across part of the former owner's diary, which pointed to some secret place in Grachi Village.</text>
 	</string>
 	<string id="addtask_murder_descr4">
-		<text>Пройдя по следу бывшего хозяина дома, я оказался у жилища, дверь которого заблокировал полтергейст. Надо уничтожить мутанта, проникнуть внутрь и найти очередную зацепку.</text>
+		<text>Following the former owner's trail, I ended up at a house whose door is blocked by a poltergeist. Need to destroy the mutant, get inside and find the next lead.</text>
 	</string>
 	<string id="addtask_murder_descr5">
-		<text>Очередная зацепка в деле бывшего хозяина дома спрятана где-то на старом кладбище. Надо найти её.</text>
+		<text>The next lead in the former owner's case is hidden somewhere in the old cemetery. Need to find it.</text>
 	</string>
 	<string id="addtask_murder_descr6">
-		<text>Идя по следу бывшего хозяина дома, я должен осмотреть место, откуда доносятся странные звуки.</text>
+		<text>Following the former owner's trail, I need to check out the place the strange sounds are coming from.</text>
 	</string>
 	<string id="addtask_murder_descr7">
-		<text>В ходе поисков убийцы бывшего хозяина я нашел ключ. Теперь надо отыскать дверь, которую он открывает, и посмотреть, что за ней скрыто.</text>
+		<text>While looking for the former owner's killer, I found a key. Now I need to find the door it opens and see what's behind it.</text>
 	</string>
 	<string id="addtask_scaner_name1">
-		<text>Полезная штука: найти сканер артефактов</text>
+		<text>Handy Gadget: find the artifact scanner</text>
 	</string>
 	<string id="addtask_scaner_name2">
-		<text>Полезная штука: установить сканер на крыше убежища</text>
+		<text>Handy Gadget: install the scanner on the shelter roof</text>
 	</string>
 	<string id="addtask_scaner_name3">
-		<text>Полезная штука: просканировать диапазон</text>
+		<text>Handy Gadget: scan the range</text>
 	</string>
 	<string id="addtask_scaner_descr1">
-		<text>Отмычка Колян рассказал мне о сканере артефактов, которым завладели мародёры. Я хочу получить данный прибор в собственное распоряжение.</text>
+		<text>Kolyan the Dummy told me about an artifact scanner the marauders got their hands on. I want that device for myself.</text>
 	</string>
 	<string id="addtask_scaner_descr2">
-		<text>Судя по имеющейся информации, для работы сканера нужно установить его на возвышенности. Для этого подойдёт крыша нашего убежища, как самое безопасное место.</text>
+		<text>From what I know, the scanner needs to be set up somewhere high to work. The roof of our shelter will do, it's the safest place.</text>
 	</string>
 	<string id="addtask_scaner_descr3">
-		<text>Чтобы получить информацию о находящихся в округе артефактах, надо просканировать диапазон с помощью сканера.</text>
+		<text>To get info on the artifacts around here, I need to scan the range with the scanner.</text>
 	</string>
 	<string id="addtask_soldier_name1">
-		<text>Товарищ по несчастью: осмотр места</text>
+		<text>Brother in Misfortune: search the area</text>
 	</string>
 	<string id="addtask_soldier_name2">
-		<text>Товарищ по несчастью: убежище в деревне</text>
+		<text>Brother in Misfortune: the hideout in the village</text>
 	</string>
 	<string id="addtask_soldier_name3">
-		<text>Товарищ по несчастью: новое убежище</text>
+		<text>Brother in Misfortune: the new hideout</text>
 	</string>
 	<string id="addtask_soldier_name4">
-		<text>Товарищ по несчастью: уничтожить мутантов</text>
+		<text>Brother in Misfortune: wipe out the mutants</text>
 	</string>
 	<string id="addtask_soldier_name5">
-		<text>Товарищ по несчастью: обыскать убежище пилота</text>
+		<text>Brother in Misfortune: search the pilot's hideout</text>
 	</string>
 	<string id="addtask_soldier_name6">
-		<text>Товарищ по несчастью: встретиться с пилотом</text>
+		<text>Brother in Misfortune: meet the pilot</text>
 	</string>
 	<string id="addtask_soldier_descr1">
-		<text>Возле упавшего Ми-24 я нашел записку пилота, которому удалось спастись. Возможно, он ещё жив. Чтобы найти его, надо осмотреть место, о котором упоминается в его записке.</text>
+		<text>Near the crashed Mi-24 I found a note from a pilot who managed to survive. Maybe he's still alive. To find him, I need to search the place mentioned in his note.</text>
 	</string>
 	<string id="addtask_soldier_descr2">
-		<text>Продвигаясь по следу выжившего пилота Ми-24, я должен найти и осмотреть убежище, которое он планировал обустроить себе в заброшенной деревне Грачи.</text>
+		<text>Following the trail of the surviving Mi-24 pilot, I need to find and search the hideout he planned to set up in the abandoned Grachi Village.</text>
 	</string>
 	<string id="addtask_soldier_descr3">
-		<text>Осмотрев дом в Грачах, я убедился в том, что выживший пилот там не задержался. Ему пришлось выбирать новое убежище - дом у рембазы, куда мне и следует направиться.</text>
+		<text>After searching the house in Grachi, I'm sure the surviving pilot didn't stay there long. He had to pick a new hideout, the house by the repair depot, and that's where I should head.</text>
 	</string>
 	<string id="addtask_soldier_descr4">
-		<text>В доме у рембазы завелись опасные мутанты-бюреры. Необходимо их истребить.</text>
+		<text>Dangerous burers have settled in the house by the repair depot. They need to be wiped out.</text>
 	</string>
 	<string id="addtask_soldier_descr5">
-		<text>Я определил место, в котором обитал выживший после аварии Ми-24 пилот. Нужно найти в доме свидетельства его пребывания.</text>
+		<text>I've found where the pilot who survived the Mi-24 crash was living. Need to find evidence of his stay in the house.</text>
 	</string>
 	<string id="addtask_soldier_descr6">
-		<text>Обыскав убежище пилота в заброшенном доме, я убедился в том, что он присутствовал здесь недавно. Теперь нужно пойти к той поляне в лесу, о которой он писал в дневнике, и встретить его там.</text>
+		<text>After searching the pilot's hideout in the abandoned house, I'm sure he was here recently. Now I need to go to that clearing in the woods he wrote about in his diary and meet him there.</text>
 	</string>
 	<string id="addtask_likvidator_name1">
-		<text>Эхо Чернобыля: обыскать старый дом</text>
+		<text>Echo of Chernobyl: search the old house</text>
 	</string>
 	<string id="addtask_likvidator_name2">
-		<text>Эхо Чернобыля: тайник на рембазе</text>
+		<text>Echo of Chernobyl: the stash at the repair depot</text>
 	</string>
 	<string id="addtask_likvidator_name3">
-		<text>Эхо Чернобыля: концы в воду</text>
+		<text>Echo of Chernobyl: sunk without a trace</text>
 	</string>
 	<string id="addtask_likvidator_descr1">
-		<text>Обнаружив останки человека у озера, я узнал из его дневника о том, что в окрестностях деревни когда-то действовали ликвидаторы. Нужно обыскать дом, где когда-то работал один из них, чтобы выйти на след ценностей, которые ему удалось найти.</text>
+		<text>Finding a man's remains by the lake, I learned from his diary that liquidators once worked around the village. Need to search the house where one of them used to work to get on the trail of the valuables he found.</text>
 	</string>
 	<string id="addtask_likvidator_descr2">
-		<text>Вторая записка из дневника ликвидатора привела меня на старую рембазу, где бывший владелец перепрятал драгоценности. Необходимо найти его тайник.</text>
+		<text>The liquidator's second diary note led me to the old repair depot, where the former owner re-hid the valuables. Need to find his stash.</text>
 	</string>
 	<string id="addtask_likvidator_descr3">
-		<text>В тайнике на рембазе я нашел очередную записку ликвидатора, в которой он пишет о своём намерении утопить найденный клад в озере. Нужно обыскать местность у этого озера (или само озеро), чтобы найти клад.</text>
+		<text>In the stash at the repair depot I found another note from the liquidator, where he writes about his plan to sink the treasure in the lake. Need to search the area by that lake (or the lake itself) to find the treasure.</text>
 	</string>
 	<string id="addtask_dog_name1">
-		<text>Собачья жизнь: отыскать "Чёрную дыру"</text>
+		<text>A Dog's Life: find the "Black Hole"</text>
 	</string>
 	<string id="addtask_dog_name2">
-		<text>Собачья жизнь: найти инструмент</text>
+		<text>A Dog's Life: find a tool</text>
 	</string>
 	<string id="addtask_dog_name3">
-		<text>Собачья жизнь: сломать решетку</text>
+		<text>A Dog's Life: break the grate</text>
 	</string>
 	<string id="addtask_dog_name4">
-		<text>Собачья жизнь: выяснить, что произошло</text>
+		<text>A Dog's Life: find out what happened</text>
 	</string>
 	<string id="addtask_dog_descr1">
-		<text>Из дневника сталкера Прощелыги я узнал, что где-то в деревне Грачи расположена аномалия "Чёрная дыра". Нужно найти её и исследовать.</text>
+		<text>From the diary of the stalker Weasel I learned that there's a "Black Hole" anomaly somewhere in Grachi Village. Need to find it and look into it.</text>
 	</string>
 	<string id="addtask_dog_descr2">
-		<text>От "Чёрной дыры" меня отделяет решетка. Нужно найти на рембазе подходящий инструмент и преодолеть её, если я хочу разгадать секрет этой аномалии.</text>
+		<text>A grate stands between me and the "Black Hole". I need to find a suitable tool at the repair depot and get past it if I want to unravel this anomaly's secret.</text>
 	</string>
 	<string id="addtask_dog_descr3">
-		<text>С помощью добытого инструмента я преодолею преграду в виде металлической решетки и смогу обследовать аномалию "Чёрная дыра".</text>
+		<text>With the tool I got, I can get past the metal grate and look into the "Black Hole" anomaly.</text>
 	</string>
 	<string id="addtask_dog_descr4">
-		<text>Став свидетелем необыкновенного действия "Чёрной дыры" на мародёра, я должен разобраться в произошедшем. Для этого нужно осмотреть тело его напарника и найти какую-нибудь информацию.</text>
+		<text>After seeing the "Black Hole" do something extraordinary to a marauder, I need to figure out what happened. For that I need to search his partner's body and find some info.</text>
 	</string>
 	<string id="addtask_mushrom_name1">
-		<text>Пагубное воздействие: найти убежище учёного</text>
+		<text>Harmful Influence: find the scientist's hideout</text>
 	</string>
 	<string id="addtask_mushrom_name2">
-		<text>Пагубное воздействие: осмотреть место исследований</text>
+		<text>Harmful Influence: search the research site</text>
 	</string>
 	<string id="addtask_mushrom_name3">
-		<text>Пагубное воздействие: осмотреть место исследований</text>
+		<text>Harmful Influence: search the research site</text>
 	</string>
 	<string id="addtask_mushrom_name4">
-		<text>Пагубное воздействие: вскрыть сейф</text>
+		<text>Harmful Influence: open the safe</text>
 	</string>
 	<string id="addtask_mushrom_descr1">
-		<text>Возле уникального аномального "Гриба" я нашел останки и записку учёного-одиночки, который занимался исследованиями в этом месте. Не помешало бы выяснить причину его гибели, а также характер исследований.</text>
+		<text>Near the unique anomalous "Mushroom" I found the remains and a note of a lone scientist who was doing research here. Wouldn't hurt to find out what killed him and what he was researching.</text>
 	</string>
 	<string id="addtask_mushrom_descr2">
-		<text>В каморке, где ютился учёный-отшельник, нашлась информация о том, что он хотел провести исследования в конкретном месте. Я хочу осмотреть это место, чтобы выяснить подробности его гибели.</text>
+		<text>In the tiny room where the hermit scientist lived, there was info that he wanted to do research at a certain place. I want to check that place out to learn more about how he died.</text>
 	</string>
 	<string id="addtask_mushrom_descr3">
-		<text>В каморке, где ютился учёный-отшельник, нашлась информация о том, что он хотел провести исследования в конкретном месте. Я хочу осмотреть это место, чтобы выяснить подробности его гибели.</text>
+		<text>In the tiny room where the hermit scientist lived, there was info that he wanted to do research at a certain place. I want to check that place out to learn more about how he died.</text>
 	</string>
 	<string id="addtask_mushrom_descr4">
-		<text>На месте последнего исследования учёный оставил записку, в которой упоминалось о сейфе, находящемся в его убежище. Не помешало бы осмотреть его содержимое.</text>
+		<text>At the site of his last research, the scientist left a note mentioning a safe in his hideout. Wouldn't hurt to see what's inside.</text>
 	</string>
 	<string id="addtask_chimera_name1">
-		<text>Сезон охоты: убить химеру</text>
+		<text>Hunting Season: kill the chimera</text>
 	</string>
 	<string id="addtask_chimera_name2">
-		<text>Сезон охоты: осмотреть мутанта</text>
+		<text>Hunting Season: examine the mutant</text>
 	</string>
 	<string id="addtask_chimera_name3">
-		<text>Сезон охоты: найти логово</text>
+		<text>Hunting Season: find the lair</text>
 	</string>
 	<string id="addtask_chimera_name4">
-		<text>Сезон охоты: разобраться с конкурентом</text>
+		<text>Hunting Season: deal with the competition</text>
 	</string>
 	<string id="addtask_chimera_descr1">
-		<text>У меня есть информация о том, что химера загрызла мародёра, владевшего ценным артефактом. Для начала нужно уничтожить этого мутанта.</text>
+		<text>I have info that a chimera mauled a marauder who had a valuable artifact. First I need to kill the mutant.</text>
 	</string>
 	<string id="addtask_chimera_descr2">
-		<text>После уничтожения мутанта я должен осмотреть его тушу.</text>
+		<text>After killing the mutant, I need to examine its carcass.</text>
 	</string>
 	<string id="addtask_chimera_descr3">
-		<text>Осмотрев убитую химеру, я нашел на ней полузажившие раны. Кровь из них приведёт меня в логово зверя.</text>
+		<text>Examining the dead chimera, I found half-healed wounds on it. The blood from them will lead me to the beast's lair.</text>
 	</string>
 	<string id="addtask_chimera_descr4">
-		<text>Какой-то наёмник успел перехватить принадлежащий мне артефакт. Надо поговорить с ним и решить этот вопрос тем или иным путём.</text>
+		<text>Some mercenary managed to snatch the artifact that's mine. Need to talk to him and settle this one way or another.</text>
 	</string>
 	<string id="addtask_zavhoz_name1">
-		<text>Добро народное: найти убийцу Завхоза</text>
+		<text>The People's Treasure: find the Quartermaster's killer</text>
 	</string>
 	<string id="addtask_zavhoz_name2">
-		<text>Добро народное: обчистить мародёрский общак</text>
+		<text>The People's Treasure: clean out the marauders' common fund</text>
 	</string>
 	<string id="addtask_zavhoz_descr1">
-		<text>На теле убитого в затылок мародёра-завхоза была обнаружена записка, в которой имелись сведения о мародёрском "общаке". Чтобы заполучить доступ к нему, надо сперва найти убийцу завхоза.</text>
+		<text>On the body of the marauder quartermaster, shot in the back of the head, I found a note with info about the marauders' "common fund". To get access to it, I first need to find the quartermaster's killer.</text>
 	</string>
 	<string id="addtask_zavhoz_descr2">
-		<text>Приятель мародёра-завхоза сообщил нам координаты их "общака" и в общих чертах объяснил, как преодолеть аномалию, внутри которой он спрятан (необходимо осматривать близлежащие кусты).</text>
+		<text>The marauder quartermaster's buddy gave us the coordinates of their "common fund" and roughly explained how to get past the anomaly it's hidden in (you need to search the nearby bushes).</text>
 	</string>
 	<string id="addtask_arthunter_name1">
-		<text>Лакомый кусок: найти искателя</text>
+		<text>Juicy Prize: find the seeker</text>
 	</string>
 	<string id="addtask_arthunter_name2">
-		<text>Лакомый кусок: найти искателя-конкурента</text>
+		<text>Juicy Prize: find the rival seeker</text>
 	</string>
 	<string id="addtask_arthunter_name3">
-		<text>Лакомый кусок: активировать электроаномалию</text>
+		<text>Juicy Prize: activate the electro anomaly</text>
 	</string>
 	<string id="addtask_arthunter_name4">
-		<text>Лакомый кусок: забрать уникальный артефакт</text>
+		<text>Juicy Prize: take the unique artifact</text>
 	</string>
 	<string id="addtask_arthunter_descr1">
-		<text>В покинутом лагере я обнаружил дневник сталкера-искателя, который охотился за уникальным артефактом. Не помешало бы разыскать этого сталкера и выяснить, удалось ли ему достигнуть желаемого.</text>
+		<text>In an abandoned camp I found the diary of a seeker stalker who was hunting for a unique artifact. Wouldn't hurt to track down this stalker and find out if he got what he was after.</text>
 	</string>
 	<string id="addtask_arthunter_descr2">
-		<text>Перед смертью искатель упоминал своего конкурента. Возможно, он виноват в его гибели? Нужно найти его, чтобы выяснить судьбу уникального артефакта.</text>
+		<text>Before he died, the seeker mentioned his rival. Maybe he's to blame for his death? Need to find him to learn what happened to the unique artifact.</text>
 	</string>
 	<string id="addtask_arthunter_descr3">
-		<text>В дневнике искателя-конкурента нашлась информация о том, что ценный артефакт может образоваться только после активации мощной электрической аномалии в трансформаторной будке. Чтобы активировать её, нужно включить рубильник в электрощитке.</text>
+		<text>The rival seeker's diary says the valuable artifact can only form after a powerful electric anomaly in the transformer box is activated. To activate it, I need to flip the switch in the power panel.</text>
 	</string>
 	<string id="addtask_arthunter_descr4">
-		<text>Теперь можно забрать уникальный артефакт, который образовался на месте гибели искателя под опорой ЛЭП.</text>
+		<text>Now I can take the unique artifact that formed where the seeker died, under the power line tower.</text>
 	</string>
 	<string id="addtask_btr_name1">
-		<text>Вокруг пальца: найти Медвежатника в лагере</text>
+		<text>Pulling a Fast One: find Safecracker at the camp</text>
 	</string>
 	<string id="addtask_btr_name2">
-		<text>Вокруг пальца: найти Медвежатника в овраге</text>
+		<text>Pulling a Fast One: find Safecracker in the ravine</text>
 	</string>
 	<string id="addtask_btr_name3">
-		<text>Вокруг пальца: найти Медвежатника у БТРа</text>
+		<text>Pulling a Fast One: find Safecracker by the APC</text>
 	</string>
 	<string id="addtask_btr_name4">
-		<text>Вокруг пальца: не дать Медвежатнику уйти</text>
+		<text>Pulling a Fast One: don't let Safecracker get away</text>
 	</string>
 	<string id="addtask_btr_descr1">
-		<text>Мародёры нашли сейф военных, но мне удалось им завладеть. Сейф заперт, и не помешало бы его открыть: возможно, там хранится ценное снаряжение. Для этого следует найти мародёра по кличке Медвежатник.</text>
+		<text>The marauders found a military safe, but I managed to grab it. The safe is locked, and it wouldn't hurt to open it: maybe there's valuable gear inside. For that I need to find a marauder called Safecracker.</text>
 	</string>
 	<string id="addtask_btr_descr2">
-		<text>В лесном лагере Медвежатника не оказалось, но зато нашелся запас антирадов. Это может означать, что мародёры планировали промышлять в каком-то радиоактивном месте. Ближайшее такое - Чёрный овраг.</text>
+		<text>Safecracker wasn't at the forest camp, but I found a supply of anti-rads. That could mean the marauders were planning to work some radioactive spot. The closest one is the Black Ravine.</text>
 	</string>
 	<string id="addtask_btr_descr3">
-		<text>Оказывается, хитрый мародёр меня опередил: пока я его искал, он отправился к БТРу, чтобы взломать ящик военных. Теперь я должен помешать ему умыкнуть хабар.</text>
+		<text>Turns out the sly marauder beat me to it: while I was looking for him, he went to the APC to crack the military box. Now I need to stop him from making off with the loot.</text>
 	</string>
 	<string id="addtask_btr_descr4">
-		<text>Завладев хабаром военных, Медвежатник удирает. Я должен остановить его любой ценой.</text>
+		<text>Safecracker has the military loot and is making a run for it. I have to stop him at any cost.</text>
 	</string>
 	<string id="rnd_task_maroders_name">
-		<text>Уничтожить мародёров</text>
+		<text>Wipe out the marauders</text>
 	</string>
 	<string id="rnd_task_maroders_desc">
-		<text>В этой области была замечена группа мародёров. Необходимо уничтожить их как конкурентов в наших поисках. В их схроне наверняка найдется что-то ценное.</text>
+		<text>A group of marauders was spotted in this area. They need to be wiped out as competition in our search. Their stash is sure to have something valuable.</text>
 	</string>
 	<string id="rnd_task_mutants_name">
-		<text>Уничтожить мутантов</text>
+		<text>Wipe out the mutants</text>
 	</string>
 	<string id="rnd_task_mutants_desc">
-		<text>В этой области была замечена стая мутантов. Необходимо уничтожить их как существ, представляющих опасность.</text>
+		<text>A pack of mutants was spotted in this area. They need to be wiped out, they're a danger.</text>
 	</string>
 	<string id="rnd_task_artefact_name1">
-		<text>Найти артефакт</text>
+		<text>Find the artifact</text>
 	</string>
 	<string id="rnd_task_artefact_desc1">
-		<text>В наши руки случайно попали сведения о местонахождении ценного артефакта. Нужно успеть найти его раньше конкурентов.</text>
+		<text>We got our hands on info about where a valuable artifact is. Need to find it before the competition does.</text>
 	</string>
 	<string id="rnd_task_artefact_name2">
-		<text>Принести артефакт в убежище</text>
+		<text>Bring the artifact to the shelter</text>
 	</string>
 	<string id="rnd_task_artefact_desc2">
-		<text>Мы должны принести найденный артефакт в наше убежище и положить в специальный металлический контейнер, откуда его заберёт незнакомец, а взамен оставит награду.</text>
+		<text>We need to bring the artifact to our shelter and put it in the special metal container. The Stranger will pick it up from there and leave a reward in return.</text>
 	</string>
 	<string id="rnd_task_robbery_name1">
-		<text>Выкрасть ценный груз</text>
+		<text>Steal the valuable cargo</text>
 	</string>
 	<string id="rnd_task_robbery_desc1">
-		<text>Поступили сведения о ценном грузе, который спрятан в схроне мародёров. Это контейнер, возможно, с артефактом или оборудованием. Мы должны выкрасть его.</text>
+		<text>We got word of valuable cargo hidden in a marauder stash. It's a container, maybe with an artifact or equipment. We need to steal it.</text>
 	</string>
 	<string id="rnd_task_robbery_name2">
-		<text>Доставить ценный груз в убежище</text>
+		<text>Deliver the valuable cargo to the shelter</text>
 	</string>
 	<string id="rnd_task_robbery_desc2">
-		<text>Мы должны принести ценный груз в наше убежище и положить в специальный металлический контейнер, откуда его заберёт незнакомец, а взамен оставит награду.</text>
+		<text>We need to bring the valuable cargo to our shelter and put it in the special metal container. The Stranger will pick it up from there and leave a reward in return.</text>
 	</string>
 	<string id="rnd_task_marodr_atack_name">
-		<text>Защита убежища от мародёров</text>
+		<text>Defend the shelter from marauders</text>
 	</string>
 	<string id="rnd_task_marodr_atack_desc">
-		<text>В отместку за наши нападения мародёры решили атаковать наше убежище. Необходимо уничтожить наглецов.</text>
+		<text>To get back at us for our attacks, the marauders decided to hit our shelter. The punks need to be wiped out.</text>
 	</string>
 	<string id="hide_from_surge_message">
 		<text>Attention! Emission starts in:</text>
