@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="credits_1">
+		<text>Автор модифікації «Вижилий. Втеча із Зони»:</text>
+	</string>
+	<string id="credits_2">
+		<text>Jek@n_Limon</text>
+	</string>
+	<string id="credits_3">
+		<text>Автор висловлює подяку:</text>
+	</string>
+	<string id="credits_4">
+		<text>AMK-team\nPUNK-398\nGaz1k\nBAC-9FLCL\nArtos\nTopSecret (lead tester)\nVampirnik77\nGe_Jorje (SGM mod)\nVlador\nРафаель\nMurrrchik\nDiesel</text>
+	</string>
+	<string id="credits_5">
+		<text>А також компанії GSC за культову гру.</text>
+	</string>
+	<string id="credits_6">
+		<text>До зустрічі в Зоні.</text>
+	</string>
+</string_table>

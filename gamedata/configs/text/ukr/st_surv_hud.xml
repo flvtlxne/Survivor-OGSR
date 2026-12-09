@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_surv_hud_dog">
+		<text>Собака</text>
+	</string>
+	<string id="st_surv_hud_gren_key">
+		<text>$$ACTION_WPN_GRENADE$$</text>
+	</string>
+	<string id="st_surv_hud_dist">
+		<text>%d м</text>
+	</string>
+	<string id="st_fire_mode_1">
+		<text>1</text>
+	</string>
+	<string id="st_fire_mode_2">
+		<text>2</text>
+	</string>
+	<string id="st_fire_mode_3">
+		<text>3</text>
+	</string>
+	<string id="st_fire_mode_A">
+		<text>Авто</text>
+	</string>
+</string_table>

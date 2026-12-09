@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="Clear">
 		<text>Ясна</text>
@@ -40,10 +40,10 @@
 		<text>ветеран</text>
 	</string>
 	<string id="icon">
-		<text>ЗНАЧКИ</text>
+		<text>ПОЗНАЧКИ</text>
 	</string>
 	<string id="map">
-		<text>КАРТА</text>
+		<text>МАПА</text>
 	</string>
 	<string id="mm_mp_actret_time">
 		<text>Повернення активацією</text>
@@ -169,7 +169,7 @@
 		<text>Відтворити</text>
 	</string>
 	<string id="mm_mp_mapratation">
-		<text>Список карт</text>
+		<text>Список мап</text>
 	</string>
 	<string id="mm_mp_maxplayers">
 		<text>Макс. гравців</text>
@@ -277,7 +277,7 @@
 		<text>Без вогню по своїх</text>
 	</string>
 	<string id="mm_mp_withoutpassword">
-		<text>Без пароля</text>
+		<text>Без паролю</text>
 	</string>
 	<string id="mm_mp_withoutpunkbuster">
 		<text>Без Punk Buster</text>
@@ -412,7 +412,7 @@
 		<text>Команда проти команди</text>
 	</string>
 	<string id="ui_mm_60_hz">
-		<text>Частота 60Гц</text>
+		<text>Частота 60 Гц</text>
 	</string>
 	<string id="ui_mm_action">
 		<text>Дія</text>
@@ -496,7 +496,7 @@
 		<text>Гра</text>
 	</string>
 	<string id="ui_mm_gamma">
-		<text>Гамма</text>
+		<text>Гама</text>
 	</string>
 	<string id="ui_mm_geometry_lod">
 		<text>Деталізація об'єктів</text>
@@ -505,7 +505,7 @@
 		<text>Інвертувати мишу</text>
 	</string>
 	<string id="ui_mm_key">
-		<text>Кнопка</text>
+		<text>Клавіша</text>
 	</string>
 	<string id="ui_mm_keyboard_setup">
 		<text>Налаштування клавіатури</text>
@@ -664,10 +664,10 @@
 		<text>Сталкер</text>
 	</string>
 	<string id="ui_mm_sun_quality">
-		<text>Якість тіней</text>
+		<text>М'які тіні від сонця</text>
 	</string>
 	<string id="ui_mm_sun_shafts">
-		<text>Сонячні промені</text>
+		<text>Тип сонячних променів</text>
 	</string>
 	<string id="ui_mm_supersample">
 		<text>Згладжування</text>
@@ -694,7 +694,7 @@
 		<text>Об'ємне світло</text>
 	</string>
 	<string id="ui_mm_vsync">
-		<text>Верт. синхронізація</text>
+		<text>Вертикальна синхронізація</text>
 	</string>
 	<string id="ui_mp_gamespy_changing_unique_nick">
 		<text>Зміна унікального імені...</text>
@@ -721,7 +721,7 @@
 		<text>в око</text>
 	</string>
 	<string id="ui_st_headshots_in_row">
-		<text>в голову</text>
+		<text>у голову</text>
 	</string>
 	<string id="ui_st_invalid_saved_game">
 		<text>Версія збереженого файлу не збігається з версією гри</text>
@@ -773,6 +773,36 @@
 	</string>
 	<string id="ui_mm_quick_save_count">
 		<text>Кількість швидких збережень</text>
+	</string>
+	<string id="ui_mm_base_save_only">
+		<text>Збереження лише на базі</text>
+	</string>
+	<string id="ui_mm_achievement_progress">
+		<text>Прогрес досягнень</text>
+	</string>
+	<string id="ui_mm_press_any_key">
+		<text>НАТИСНІТЬ БУДЬ-ЯКУ КЛАВІШУ</text>
+	</string>
+	<string id="ui_mm_continue">
+		<text>Продовжити</text>
+	</string>
+	<string id="ui_mm_load_short">
+		<text>Завантажити</text>
+	</string>
+	<string id="ui_mm_save_short">
+		<text>Зберегти</text>
+	</string>
+	<string id="ui_mm_last_save_full">
+		<text>Останнє збереження</text>
+	</string>
+	<string id="ui_mm_options_short">
+		<text>Налаштування</text>
+	</string>
+	<string id="ui_mm_main_menu">
+		<text>Головне меню</text>
+	</string>
+	<string id="ui_mm_exit">
+		<text>Вихід</text>
 	</string>
 	<string id="ui_mm_r1_detail_textures">
 		<text>Детальні текстури</text>
@@ -844,7 +874,7 @@
 		<text>Режим SSAO</text>
 	</string>
 	<string id="ui_mm_ssao">
-		<text>за замовчуванням</text>
+		<text>Якість AO</text>
 	</string>
 	<string id="ui_mm_hdao">
 		<text>HDAO</text>
@@ -939,8 +969,6 @@
 	<string id="ui_st_money_descr">
 		<text>RU</text>
 	</string>
-
-	<!-- ADVANCED VIDEO SETTINGS LOCALE -->
 	<string id="ui_mm_fps_lock">
 		<text>Ліміт FPS</text>
 	</string>
@@ -962,7 +990,6 @@
 	<string id="ui_mm_always_active">
 		<text>Вимк. паузу при Alt+Tab</text>
 	</string>
-
 	<string id="ui_mm_fov">
 		<text>Кут огляду (fov)</text>
 	</string>
@@ -1144,24 +1171,23 @@
 		<text>Інтенс. DOF у прицілі</text>
 	</string>
 	<string id="ui_mm_mblur">
-        <text>Розмиття в русі</text>
-    </string>
-    <string id="ui_mm_mblur_param">
-        <text>Інтенс. розмиття в русі</text>
-    </string>
+		<text>Розмиття в русі</text>
+	</string>
+	<string id="ui_mm_mblur_param">
+		<text>Інтенс. розмиття в русі</text>
+	</string>
 	<string id="ui_mm_mask">
-        <text>Шейдерний ефект шолома</text>
-    </string>
+		<text>Шейдерний ефект шолома</text>
+	</string>
 	<string id="ui_mm_visor_refl">
-        <text>Відблиски по краях шолома</text>
-    </string>
+		<text>Відблиски по краях шолома</text>
+	</string>
 	<string id="ui_mm_rain_drops">
-        <text>Краплі на склі</text>
-    </string>
+		<text>Краплі на склі</text>
+	</string>
 	<string id="ui_mm_volumetric_smoke">
-        <text>Об'ємний дим</text>
-    </string>
-
+		<text>Об'ємний дим</text>
+	</string>
 	<string id="ui_mm_font_scale_x">
 		<text>Ширина шрифтів</text>
 	</string>
@@ -1171,29 +1197,42 @@
 	<string id="ui_mm_exclusive_input">
 		<text>Exclusive Input (блокує гарячі клавіші Windows)</text>
 	</string>
+	<string id="ui_mm_exclusive_input_hint">
+		<text>Блокує гарячі клавіші Windows</text>
+	</string>
 	<string id="ui_st_weapon_bobbing">
 		<text>Розгойдування зброї</text>
 	</string>
 	<string id="ui_mm_switch_slot">
 		<text>Перемикання слота коліщатком миші</text>
 	</string>
-
 	<string id="kb_hide_hud">
 		<text>Приховати HUD</text>
 	</string>
 	<string id="kb_show_hud">
 		<text>Показати HUD</text>
 	</string>
-	<string id="kb_turn_engine"> 
-		<text>Запустити/заглушити двигун</text> 
-	</string> 
-	<string id="kb_cam_1"> 
-		<text>Вигляд від однієї особи</text> 
-	</string> 
-	<string id="kb_cam_2"> 
-		<text>Вигляд від 3-ї особи</text> 
+	<string id="kb_turn_engine">
+		<text>Запустити/заглушити двигун</text>
 	</string>
-
+	<string id="kb_cam_1">
+		<text>Вигляд від однієї особи</text>
+	</string>
+	<string id="kb_cam_2">
+		<text>Вигляд від 3-ї особи</text>
+	</string>
+	<string id="ui_mm_st_check_btn_on">
+		<text>Увімкнено</text>
+	</string>
+	<string id="ui_mm_st_check_btn_off">
+		<text>Вимкнено</text>
+	</string>
+	<string id="ui_mm_opt_warn_red">
+		<text>Опція з дуже високим навантаженням на комп'ютер!</text>
+	</string>
+	<string id="ui_mm_opt_warn_yellow">
+		<text>Опція з підвищеним навантаженням на комп'ютер</text>
+	</string>
 	<string id="ui_mm_opt_caption_video_1">
 		<text>Параметри екрана</text>
 	</string>
@@ -1239,7 +1278,6 @@
 	<string id="ui_mm_opt_caption_gameplay_3">
 		<text>Параметри HUD</text>
 	</string>
-
 	<string id="video_settings_desc_61">
 		<text>Має сенс збільшувати кут огляду для широких моніторів та залежно від індивідуальних вподобань.</text>
 	</string>
@@ -1323,18 +1361,6 @@
 %c[yellow] \nCNN:\nF — застаріла CNN-модель (deprecated).
 %c[green] \nTransformer:\nJ — менше шлейфів, більше мерехтіння (NVIDIA рекомендує K).\nK — трансформер 1-го покоління, за замовчуванням для DLAA / Quality / Balanced.\nL — трансформер 2-го покоління, чіткіше і повільніше, за замовчуванням для Ultra Performance (RTX 40+).\nM — трансформер 2-го покоління, якість як у L, але швидше, за замовчуванням для Performance (RTX 40+).
 Default слідує за NVIDIA / OTA драйвера.</text>
-	</string>
-	<string id="ui_mm_st_check_btn_on">
-		<text>Увімкнено</text>
-	</string>
-	<string id="ui_mm_st_check_btn_off">
-		<text>Вимкнено</text>
-	</string>
-	<string id="ui_mm_opt_warn_red">
-		<text>Опція з дуже високим навантаженням на комп'ютер!</text>
-	</string>
-	<string id="ui_mm_opt_warn_yellow">
-		<text>Опція з підвищеним навантаженням на комп'ютер</text>
 	</string>
 	<string id="ui_mm_minimap">
 		<text>Мінікарта</text>

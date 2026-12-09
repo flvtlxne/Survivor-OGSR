@@ -1,0 +1,1743 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="helicras_radio_name">
+		<text>Рация</text>
+	</string>
+	<string id="helicras_radio_descr">
+		<text>Коротковолновая армейская рация, радиус действия - несколько десятков километров. Вполне хватит, чтобы связаться с ближайшим блокпостом и запросить помощь в случае беды.</text>
+	</string>
+	<string id="kanistra_empty_name">
+		<text>Пустая канистра</text>
+	</string>
+	<string id="kanistra_empty_descr">
+		<text>Небольшая канистра для бензина или дизельного топлива.</text>
+	</string>
+	<string id="vedro_empty_name">
+		<text>Пустое ведро</text>
+	</string>
+	<string id="vedro_empty_descr">
+		<text>Пустое эмалированное ведро.</text>
+	</string>
+	<string id="vedro_full_name">
+		<text>Ведро с водой</text>
+	</string>
+	<string id="vedro_full_descr">
+		<text>Ведро с водой.</text>
+	</string>
+	<string id="kanistra_full_name">
+		<text>Канистра с топливом</text>
+	</string>
+	<string id="kanistra_full_descr">
+		<text>Канистра с топливом.</text>
+	</string>
+	<string id="helicrash_box_key_name">
+		<text>Ключ от ящика с припасами</text>
+	</string>
+	<string id="helicrash_box_key_descr">
+		<text>Ключ от ящика с припасами на случай ЧП, который находится у военного вертолёта.</text>
+	</string>
+	<string id="kpp_bunker_door_key_name">
+		<text>Ключ от бункера</text>
+	</string>
+	<string id="kpp_bunker_door_key_descr">
+		<text>Ключ от бункера на военном блокпосту.</text>
+	</string>
+	<string id="lonl_house_pogreb_door_key_name">
+		<text>Ключ от погреба</text>
+	</string>
+	<string id="lonl_house_pogreb_door_key_descr">
+		<text>Ключ от подвала во дворе заброшенного дома.</text>
+	</string>
+	<string id="village_seif1_key_name">
+		<text>Ключ от сейфа</text>
+	</string>
+	<string id="village_seif1_key_descr">
+		<text>Ключ от сейфа в деревне Грачи.</text>
+	</string>
+	<string id="workshop_budka1_door_key_name">
+		<text>Ключ от мастерской</text>
+	</string>
+	<string id="workshop_budka1_door_key_descr">
+		<text>Ключ от мастерской рембазы.</text>
+	</string>
+	<string id="weapon_remkit_name">
+		<text>Набор для ремонта оружия</text>
+	</string>
+	<string id="weapon_remkit_descr">
+		<text>Представляет собой запчасти, смазку и прочий материал для распространённых видов оружия.</text>
+	</string>
+	<string id="showel_name">
+		<text>Лопата</text>
+	</string>
+	<string id="showel_descr">
+		<text>Старая ржавая штыковая лопата.</text>
+	</string>
+	<string id="armor_remkit_name">
+		<text>Набор для ремонта брони</text>
+	</string>
+	<string id="armor_remkit_descr">
+		<text>Представляет собой запчасти, смазку и прочий материал для распространённых видов комбинезонов и бронежилетов.</text>
+	</string>
+	<string id="actors_note_name">
+		<text>Блокнот</text>
+	</string>
+	<string id="actors_note_descr">
+		<text>Наш личный блокнот, в котором мы регулярно будем оставлять записи о важных событиях, а также полезную для выживания в Зоне информацию.</text>
+	</string>
+	<string id="bolts_name">
+		<text>Болт</text>
+	</string>
+	<string id="bolts_descr">
+		<text>Ржавый болт на 24. Используется сталкерами для определения границ аномалий.</text>
+	</string>
+	<string id="firewood_name">
+		<text>Дрова</text>
+	</string>
+	<string id="firewood_descr">
+		<text>Небольшая связка дров.</text>
+	</string>
+	<string id="rnd_task_item_name">
+		<text>Ценный груз</text>
+	</string>
+	<string id="rnd_task_item_descr">
+		<text>Металлопластиковый ударопрочный несгораемый контейнер с герметичной крышкой. Содержит нечто ценное.</text>
+	</string>
+	<string id="marouder_lider_3pda_name">
+		<text>ПДА Гоги</text>
+	</string>
+	<string id="marouder_lider_3pda_descr">
+		<text>Память забита разной ерундой, вроде списков должников и порнухи. В конце имеется запись о сделке с незнакомцем.</text>
+	</string>
+	<string id="lw_stranger_pda_name">
+		<text>ПДА незнакомца</text>
+	</string>
+	<string id="lw_stranger_pda_descr">
+		<text>Все записи, кроме последней, зашифрованы. В последнем сообщении от Гоги присутствуют координаты тайника. Возможно, этот предмет нам ещё пригодится.</text>
+	</string>
+	<string id="btr_maroder_pda_name">
+		<text>ПДА мародёра-разведчика</text>
+	</string>
+	<string id="btr_maroder_pda_descr">
+		<text>Бывший владелец был опытным мародёром, который занимался поиском оружия и боеприпасов, оставшихся от военных в Зоне.</text>
+	</string>
+	<string id="village_roof_maroder_pda_name">
+		<text>ПДА мародёра-падальщика</text>
+	</string>
+	<string id="village_roof_maroder_pda_descr">
+		<text>Бывший владелец был мародёром-одиночкой, который обворовывал трупы погибших товарищей.</text>
+	</string>
+	<string id="shron_merc_lider_pda_name">
+		<text>ПДА Коршуна</text>
+	</string>
+	<string id="shron_merc_lider_pda_descr">
+		<text>ПДА наёмника по кличке Коршун. Содержит переписку на каком-то восточном языке. Среди прочего имеется одна запись на английском.</text>
+	</string>
+	<string id="village_ambush_door_key_name">
+		<text>Ключ охранника</text>
+	</string>
+	<string id="village_ambush_door_key_descr">
+		<text>Ключ мародёра-охранника.</text>
+	</string>
+	<string id="satellite_memory_block_name">
+		<text>Блок памяти</text>
+	</string>
+	<string id="satellite_memory_block_descr">
+		<text>Блок памяти с военного спутника.</text>
+	</string>
+	<string id="af_treasure_name">
+		<text>"Прелесть"</text>
+	</string>
+	<string id="af_treasure_descr">
+		<text>Артефакт, обладающий букетом полезных свойств и... неужели ни одного негативного эффекта? Кто знает...</text>
+	</string>
+	<string id="mushrom_name">
+		<text>Аномальный гриб</text>
+	</string>
+	<string id="mushrom_descr">
+		<text>Древесный гриб, обработанный каким-то химическим веществом.</text>
+	</string>
+	<string id="af_mushrom_name">
+		<text>"Трутень"</text>
+	</string>
+	<string id="af_mushrom_descr">
+		<text>Мутировавший древесный гриб, превратившийся в артефакт. Фонит, но вместе с тем имеет ряд полезных свойств.</text>
+	</string>
+	<string id="narkoman_pribor_instruction_name">
+		<text>Инструкция учёного</text>
+	</string>
+	<string id="narkoman_pribor_instruction_descr">
+		<text>Инструкция по эксплуатации преобразователя М-272. Судя по всему, прибор предназначался для облучения мутировавших растений и грибов, помещённых в специальный герметический контейнер.</text>
+	</string>
+	<string id="personal_dog_note1_name">
+		<text>Дневник Прощелыги</text>
+	</string>
+	<string id="personal_dog_note1_descr">
+		<text>Страница из дневника опытного сталкера, являвшегося хозяином псевдособаки, которую мы нашли.</text>
+	</string>
+	<string id="maroder_zavhoz_note_name">
+		<text>Записка мародёра-завхоза</text>
+	</string>
+	<string id="maroder_zavhoz_note_descr">
+		<text>Записка мародёра, отвечавшего за главный "общак".</text>
+	</string>
+	<string id="item_napilnik_name">
+		<text>Напильник</text>
+	</string>
+	<string id="item_napilnik_descr">
+		<text>Старый напильник. Неплохо сохранился, так как находился в помещении.</text>
+	</string>
+	<string id="narkoman_note_name">
+		<text>Дневник учёного</text>
+	</string>
+	<string id="narkoman_note_descr">
+		<text>Страница из дневника учёного-одиночки, проводившего исследования в окрестностях деревни Грачи.</text>
+	</string>
+	<string id="arthunter_note1_name">
+		<text>Дневник разведчика</text>
+	</string>
+	<string id="arthunter_note1_descr">
+		<text>Страница из дневника сталкера-разведчика, промышлявшего в окрестностях деревни Грачи.</text>
+	</string>
+	<string id="weapon_parts_name">
+		<text>Расходники для ремонта</text>
+	</string>
+	<string id="weapon_parts_descr">
+		<text>Всё, что удалось изъять из сломанного оружия.</text>
+	</string>
+	<string id="car_remkit_name">
+		<text>Ремнабор для автомобилей</text>
+	</string>
+	<string id="car_remkit_descr">
+		<text>Набор инструментов и материалов, необходимых для осмотра и ревизии автомобильного двигателя, коробки передач, электропроводки и трансмиссии.</text>
+	</string>
+	<string id="car_item_bearing_name">
+		<text>Металлические изделия</text>
+	</string>
+	<string id="car_item_bearing_descr">
+		<text>Гайки, втулки, подшипники и прочая дребедень. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_avtol_name">
+		<text>Машинное масло</text>
+	</string>
+	<string id="car_item_avtol_descr">
+		<text>Старое, но вполне пригодное масло. Заливается в картер. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_litol_name">
+		<text>Литол</text>
+	</string>
+	<string id="car_item_litol_descr">
+		<text>Смазочное вещество из нефтепродуктов. Защищает от ржавчины. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_wrenches_name">
+		<text>Набор инструментов</text>
+	</string>
+	<string id="car_item_wrenches_descr">
+		<text>Торцевые и рожковые ключи, отвёртки, метчики, плашки. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_wiring_name">
+		<text>Автомобильная электроника</text>
+	</string>
+	<string id="car_item_wiring_descr">
+		<text>Провода, лампочки, датчики и тому подобное. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_domkrat_name">
+		<text>Домкрат</text>
+	</string>
+	<string id="car_item_domkrat_descr">
+		<text>Инструмент, незаменимый при капитальном ремонте автомобилей. Выдержит даже грузовик. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_wd40_name">
+		<text>WD-40</text>
+	</string>
+	<string id="car_item_wd40_descr">
+		<text>Реагент, предназначенный для обработки металлических элементов, пострадавших от ржавчины. Незаменим при ремонте старых автомобилей. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_akumulator_name">
+		<text>Аккумулятор</text>
+	</string>
+	<string id="car_item_akumulator_descr">
+		<text>Автомобильный аккумулятор. \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="car_item_tyre_name">
+		<text>Покрышка</text>
+	</string>
+	<string id="car_item_tyre_descr">
+		<text>Автомобильная покрышка. Резина ещё не совсем "лысая". \n%c[100,195,100,50]Может быть использовано для ремонта автотранспорта. %c[default]</text>
+	</string>
+	<string id="af_teleport_name">
+		<text>"Трамплин"</text>
+	</string>
+	<string id="af_teleport_descr">
+		<text>Уникальный артефакт, обладающий свойством переносить своего владельца в безопасное место. Перезаряжается после каждого выброса. \n%c[100,195,100,50]Чтобы телепортироваться в убежище, используйте артефакт в инвентаре. %c[default]</text>
+	</string>
+	<string id="maroder_courier_item_name">
+		<text>Груз курьера</text>
+	</string>
+	<string id="maroder_courier_item_descr">
+		<text>Запертый и опечатанный чемоданчик. Принадлежал курьеру-мародёру и должен вмещать в себя нечто ценное. \n%c[100,195,100,50]Чтобы вскрыть его и завладеть содержимым, нужно воспользоваться мастерской. %c[default]</text>
+	</string>
+	<string id="komp_monitor_descr">
+		<text>Часть старого персонального компьютера. Состояние удовлетворительное.</text>
+	</string>
+	<string id="komp_block_descr">
+		<text>Часть старого персонального компьютера. Состояние удовлетворительное.</text>
+	</string>
+	<string id="komp_klava_descr">
+		<text>Часть старого персонального компьютера. Состояние удовлетворительное.</text>
+	</string>
+	<string id="wind_generator_wing_name">
+		<text>Лопасти</text>
+	</string>
+	<string id="wind_generator_wing_descr">
+		<text>Дюралевые лопасти от ветрогенератора.</text>
+	</string>
+	<string id="wind_generator_reductor_name">
+		<text>Редуктор</text>
+	</string>
+	<string id="wind_generator_reductor_descr">
+		<text>Редуктор от ветрогенератора.</text>
+	</string>
+	<string id="likvidator_treasure_name">
+		<text>Клад ликвидатора</text>
+	</string>
+	<string id="likvidator_treasure_descr">
+		<text>Ржавая коробка, в которой когда-то были спрятаны золотые изделия. Теперь это просто мусор.</text>
+	</string>
+	<string id="chem_item_injector_name">
+		<text>Шприц</text>
+	</string>
+	<string id="chem_item_injector_descr">
+		<text>Одноразовый шприц. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_harness_name">
+		<text>Жгут</text>
+	</string>
+	<string id="chem_item_harness_descr">
+		<text>Медицинский резиновый жгут. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_liquor_name">
+		<text>Раствор для инъекций</text>
+	</string>
+	<string id="chem_item_liquor_descr">
+		<text>Водный раствор NaCl. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_antiseptic_name">
+		<text>Антисептик</text>
+	</string>
+	<string id="chem_item_antiseptic_descr">
+		<text>Вещество, обладающее бактерицидным эффектом. Предназначено для обработки ран. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_rags_name">
+		<text>Ветошь</text>
+	</string>
+	<string id="chem_item_rags_descr">
+		<text>Хлопчатобумажные тряпки. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_yod_name">
+		<text>Йод</text>
+	</string>
+	<string id="chem_item_yod_descr">
+		<text>Таблетки с йодом для приёма внутрь. Рекомендуются при заболеваниях щитовидной железы. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_meldoniy_name">
+		<text>Мельдоний</text>
+	</string>
+	<string id="chem_item_meldoniy_descr">
+		<text>Относительно новый медицинский препарат, относящийся к категории допинг-веществ. Ускоряет восстановление сил при физических нагрузках. Запрещён для приёма спортсменам, участвующим в соревнованиях. Кое-кто из них, впрочем, был пойман на горячем... Или это всё же проделки вонючих буржуев? \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_cofeine_name">
+		<text>Кофеин</text>
+	</string>
+	<string id="chem_item_cofeine_descr">
+		<text>Таблетки, которые прописывают людям, страдающим пониженным артериальным давлением. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_sugar_name">
+		<text>Сахар</text>
+	</string>
+	<string id="chem_item_sugar_descr">
+		<text>Пищевой продукт. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_yeast_name">
+		<text>Дрожжи</text>
+	</string>
+	<string id="chem_item_yeast_descr">
+		<text>Пищевой продукт. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_gematogen_name">
+		<text>Гематоген</text>
+	</string>
+	<string id="chem_item_gematogen_descr">
+		<text>Батончик, в состав которого входят вещества, повышающие иммунитет и ускоряющие кроветворные процессы в организме. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="chem_item_coal_name">
+		<text>Активированный уголь</text>
+	</string>
+	<string id="chem_item_coal_descr">
+		<text>Дешевые таблетки, используемые при отравлениях. \n%c[100,195,100,50]Может быть использовано для изготовления медпрепаратов. %c[default]</text>
+	</string>
+	<string id="medkit_amateur1_name">
+		<text>Самодельная аптечка</text>
+	</string>
+	<string id="medkit_amateur1_descr">
+		<text>Аптечка, изготовленная в полевых условиях из имеющихся медикаментов. Менее эффективна, нежели фабричная.</text>
+	</string>
+	<string id="medkit_amateur2_name">
+		<text>Улучшенная аптечка</text>
+	</string>
+	<string id="medkit_amateur2_descr">
+		<text>Аптечка, изготовленная в полевых условиях из имеющихся медикаментов. Менее эффективна, нежели фабричная. Выводит часть радиации.</text>
+	</string>
+	<string id="drug_serum_name">
+		<text>Сыворотка</text>
+	</string>
+	<string id="drug_serum_descr">
+		<text>Раствор для внутримышечного введения, предназначен для усиления защитных реакций организма. Также способствует улучшенной сворачиваемости крови.</text>
+	</string>
+	<string id="drug_steampack_name">
+		<text>Стимулятор</text>
+	</string>
+	<string id="drug_steampack_descr">
+		<text>Раствор для внутривенного введения, является слабым наркотическим веществом, приближённым к допинг-препаратам. Повышает выносливость и мышечную силу.</text>
+	</string>
+	<string id="drug_antitoxin_name">
+		<text>Противоядие</text>
+	</string>
+	<string id="drug_antitoxin_descr">
+		<text>Раствор из препаратов, ускоряющих выведение токсичных веществ из организма.</text>
+	</string>
+	<string id="braga_name">
+		<text>Брага</text>
+	</string>
+	<string id="braga_descr">
+		<text>Штука, не предназначенная для приёма внутрь, зато сгодится в качестве сырья для самогонного аппарата.</text>
+	</string>
+	<string id="item_bomb_name">
+		<text>Самодельная бомба</text>
+	</string>
+	<string id="item_bomb_descr">
+		<text>Примитивная бомба, изготовленная из бытового газового баллона и электрического искрового детонатора. Подрыв производится с помощью одноразового детонатора.</text>
+	</string>
+	<string id="detonator_name">
+		<text>Детонатор</text>
+	</string>
+	<string id="detonator_descr">
+		<text>Одноразовый детонатор, используемый для подрыва самодельной бомбы. Радиус действия - 50 м.</text>
+	</string>
+	<string id="aksu_wrecked_name">
+		<text>Повреждённый автомат</text>
+	</string>
+	<string id="aksu_wrecked_descr">
+		<text>Оружие пострадало при жёсткой посадке вертолёта. Теперь оно сгодится разве что в качестве источника запчастей.</text>
+	</string>
+	<string id="pm_wrecked_name">
+		<text>Повреждённый пистолет</text>
+	</string>
+	<string id="pm_wrecked_descr">
+		<text>Оружие пострадало при жёсткой посадке вертолёта. Теперь оно сгодится разве что в качестве источника запчастей.</text>
+	</string>
+	<string id="gas_balon_name">
+		<text>Газовый баллон</text>
+	</string>
+	<string id="gas_balon_descr">
+		<text>Портативный баллон со сжиженным газом ёмкостью 5 л.</text>
+	</string>
+	<string id="gas_balon_big_name">
+		<text>Большой газовый баллон</text>
+	</string>
+	<string id="gas_balon_big_descr">
+		<text>Баллон со сжиженным газом.</text>
+	</string>
+	<string id="lonl_house_deadman_diary_name">
+		<text>Часть дневника</text>
+	</string>
+	<string id="lonl_house_deadman_diary_descr">
+		<text>Этот пожелтевший листок - часть чьего-то дневника.</text>
+	</string>
+	<string id="lost_soldier_diary_name">
+		<text>Записка пилота</text>
+	</string>
+	<string id="lost_soldier_diary_descr">
+		<text>Листок из блокнота пилота Ми-24, потерявшегося в Зоне.</text>
+	</string>
+	<string id="likvidator_diary_name">
+		<text>Записка ликвидатора</text>
+	</string>
+	<string id="likvidator_diary_descr">
+		<text>Листок из блокнота пожарного, участвовавшего в ликвидации последствий аварии 1986 г.</text>
+	</string>
+	<string id="scaner_maroder1_pda_name">
+		<text>ПДА Борзого</text>
+	</string>
+	<string id="scaner_maroder1_pda_descr">
+		<text>ПДА мародёра с примитивной инструкцией по использованию сканера артефактов.</text>
+	</string>
+	<string id="artefact_scaner_name">
+		<text>Сканер артефактов</text>
+	</string>
+	<string id="artefact_scaner_descr">
+		<text>Научный прибор, служащий для обнаружения артефактов всех видов на обширной территории. Даёт информацию общего типа.</text>
+	</string>
+	<string id="anomaly_maroder1_pda_name">
+		<text>ПДА мародёра</text>
+	</string>
+	<string id="anomaly_maroder1_pda_descr">
+		<text>ПДА мародёра из туннеля.</text>
+	</string>
+	<string id="narkoman_door_key_name">
+		<text>Ключ учёного</text>
+	</string>
+	<string id="narkoman_door_key_descr">
+		<text>Ключ от временного убежища учёного-одиночки.</text>
+	</string>
+	<string id="upgr_item_exo_outf1_name">
+		<text>Подвижные пластины</text>
+	</string>
+	<string id="upgr_item_exo_outf1_descr">
+		<text>Рухомі пластини вберігають суглоби від куль та осколків.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf2_name">
+		<text>Сегментний захист</text>
+	</string>
+	<string id="upgr_item_exo_outf2_descr">
+		<text>Тонкі листки броні, що накладаються один на одний, мов луска, збільшують загальну стійкість броні до зношування. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf3_name">
+		<text>Комбез "Эвакуатор"</text>
+	</string>
+	<string id="upgr_item_exo_outf3_descr">
+		<text>Вітчизняна розробка, з'явилася після Чорнобильської катастрофи. Використовується в екзоскелетах для захисту електроніки. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf4_name">
+		<text>Сервомоторы</text>
+	</string>
+	<string id="upgr_item_exo_outf4_descr">
+		<text>Посилений пересувний привід допомагає збільшити кількість переношуваного вантажу. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf5_name">
+		<text>Система "Шагоход"</text>
+	</string>
+	<string id="upgr_item_exo_outf5_descr">
+		<text>У системі полегшеного ходу використовуються потужні пружини та шарніри, що дозволяє носієві витрачати набагато менше сил для пересування. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf6_name">
+		<text>Гидравлические усилители</text>
+	</string>
+	<string id="upgr_item_exo_outf6_descr">
+		<text>Гідравлічні посилювачі, що дозволяють переходити на біг, - головна відмінність четвертого покоління екзоскелетів від попереднього. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_exo_outf7_name">
+		<text>ПНВ II поколения</text>
+	</string>
+	<string id="upgr_item_exo_outf7_descr">
+		<text>Встановлення більш досконалого приладу нічного бачення для дій в абсолютній темряві. \n%c[100,195,100,50]Можна використати для вдосконалення броні та шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_respirat_helm1_name">
+		<text>Плексиглас</text>
+	</string>
+	<string id="upgr_item_respirat_helm1_descr">
+		<text>Плексигласова маска може частково захистити від радіації. \n%c[100,195,100,50]Можна використати для вдосконалення шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_hardhat_helm1_name">
+		<text>Дыхательная маска</text>
+	</string>
+	<string id="upgr_item_hardhat_helm1_descr">
+		<text>Ізолювальний респіратор дозволяє носієві уникнути вдихання небезпечних для організму речовин. \n%c[100,195,100,50]Можна використати для вдосконалення шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_hardhat_helm3_name">
+		<text>ПНВ I поколения</text>
+	</string>
+	<string id="upgr_item_hardhat_helm3_descr">
+		<text>Прилад нічного бачення, що дозволяє впевнено діяти вночі або в недостатньо освітлених приміщеннях. \n%c[100,195,100,50]Можна використати для вдосконалення шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_hardhat_helm4_name">
+		<text>Респиратор "Пар"</text>
+	</string>
+	<string id="upgr_item_hardhat_helm4_descr">
+		<text>Маска застосовується в умовах високого забруднення повітря або екстремальних для людського організму температур. \n%c[100,195,100,50]Можна використати для вдосконалення шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_hardhat_helm5_name">
+		<text>Інфрачервоний сканер</text>
+	</string>
+	<string id="upgr_item_hardhat_helm5_descr">
+		<text>Інфрачервоний сканер дозволяє надійно фіксувати людей, що знаходяться поблизу, навіть у темряві. \n%c[100,195,100,50]Можна використати для вдосконалення шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_protect_helm1_name">
+		<text>Система упреждения</text>
+	</string>
+	<string id="upgr_item_protect_helm1_descr">
+		<text>Система автоматического переключения на замкнутый цикл дыхания в случае наличия в воздухе опасных концентраций радиоактивных или ядовитых веществ. \n%c[100,195,100,50]Может быть использовано для улучшения шлемов. %c[default]</text>
+	</string>
+	<string id="usp_part1_name">
+		<text>Ствол от HK MP5</text>
+	</string>
+	<string id="usp_part1_descr">
+		<text>Ствол от пистолета-пулемета HK MP5.</text>
+	</string>
+	<string id="usp_part2_name">
+		<text>Затвор от HK MP5</text>
+	</string>
+	<string id="usp_part2_descr">
+		<text>Затвор и ствольная коробка от пистолета-пулемета HK MP5.</text>
+	</string>
+	<string id="usp_part3_name">
+		<text>Рукоятка от HK MP5</text>
+	</string>
+	<string id="usp_part3_descr">
+		<text>Рукоятка и спусковой механизм от пистолета-пулемета HK MP5.</text>
+	</string>
+	<string id="usp_part4_name">
+		<text>Магазин от HK MP5</text>
+	</string>
+	<string id="usp_part4_descr">
+		<text>Магазин на 30 патронов от пистолета-пулемета HK MP5.</text>
+	</string>
+	<string id="hpsa_part1_name">
+		<text>Ствол от Colt M1911A1</text>
+	</string>
+	<string id="hpsa_part1_descr">
+		<text>Ствол от пистолета Colt M1911A1.</text>
+	</string>
+	<string id="hpsa_part2_name">
+		<text>Затвор от Colt M1911A1</text>
+	</string>
+	<string id="hpsa_part2_descr">
+		<text>Кожух-затвор от пистолета Colt M1911A1.</text>
+	</string>
+	<string id="hpsa_part3_name">
+		<text>Рукоятка от Colt M1911A1</text>
+	</string>
+	<string id="hpsa_part3_descr">
+		<text>Рукоятка и спусковой механизм от пистолета Colt M1911A1.</text>
+	</string>
+	<string id="hpsa_part4_name">
+		<text>Магазин от Colt M1911A1</text>
+	</string>
+	<string id="hpsa_part4_descr">
+		<text>Магазин на 7 патронов от пистолета Colt M1911A1.</text>
+	</string>
+	<string id="toz_part1_name">
+		<text>Ствол от ТОЗ-34</text>
+	</string>
+	<string id="toz_part1_descr">
+		<text>Ствол от охотничьего ружья ТОЗ-34.</text>
+	</string>
+	<string id="toz_part2_name">
+		<text>Ложе от ТОЗ-34</text>
+	</string>
+	<string id="toz_part2_descr">
+		<text>Ложе и спусковой механизм от охотничьего ружья ТОЗ-34.</text>
+	</string>
+	<string id="toz_part3_name">
+		<text>Приклад от ТОЗ-34</text>
+	</string>
+	<string id="toz_part3_descr">
+		<text>Приклад от охотничьего ружья ТОЗ-34.</text>
+	</string>
+	<string id="aksu_part1_name">
+		<text>Компенсатор для АКС-74У</text>
+	</string>
+	<string id="aksu_part1_descr">
+		<text>Надульный компенсатор для автомата АКС-74У.</text>
+	</string>
+	<string id="aksu_part2_name">
+		<text>Ствольная коробка от АКС-74У</text>
+	</string>
+	<string id="aksu_part2_descr">
+		<text>Ствольная коробка от автомата АКС-74У.</text>
+	</string>
+	<string id="aksu_part3_name">
+		<text>Магазин от АКС-74У</text>
+	</string>
+	<string id="aksu_part3_descr">
+		<text>Магазин на 30 патронов от автомата АКС-74У.</text>
+	</string>
+	<string id="aksu_part4_name">
+		<text>Приклад от АКС-74У/АКМ</text>
+	</string>
+	<string id="aksu_part4_descr">
+		<text>Складной приклад от автомата АКС-74У. Также подходит для АКМ и ПП-19 «Бизон».</text>
+	</string>
+	<string id="aksu_part5_name">
+		<text>Рукоятка от АКС-74У</text>
+	</string>
+	<string id="aksu_part5_descr">
+		<text>Рукоятка и спусковой механизм от автомата АКС-74У.</text>
+	</string>
+	<string id="ak_part1_name">
+		<text>Ствол от АКМ</text>
+	</string>
+	<string id="ak_part1_descr">
+		<text>Ствол и газовый поршень от автомата АКМ.</text>
+	</string>
+	<string id="ak_part2_name">
+		<text>Ствольная коробка от АКМ</text>
+	</string>
+	<string id="ak_part2_descr">
+		<text>Ствольная коробка от автомата АКМ.</text>
+	</string>
+	<string id="ak_part3_name">
+		<text>Магазин от АКМ</text>
+	</string>
+	<string id="ak_part3_descr">
+		<text>Магазин на 30 патронов 7,62x39 мм от автомата АКМ.</text>
+	</string>
+	<string id="ak_part4_name">
+		<text>Рукоятка от АКМ</text>
+	</string>
+	<string id="ak_part4_descr">
+		<text>Рукоятка и спусковой механизм от автомата АКМ.</text>
+	</string>
+	<string id="trs_part1_name">
+		<text>Ствол от HK G36</text>
+	</string>
+	<string id="trs_part1_descr">
+		<text>Цевье и ствол от штурмовой винтовки HK G36.</text>
+	</string>
+	<string id="trs_part2_name">
+		<text>Ствольная коробка от HK G36</text>
+	</string>
+	<string id="trs_part2_descr">
+		<text>Ствольная коробка от штурмовой винтовки HK G36.</text>
+	</string>
+	<string id="trs_part3_name">
+		<text>Приклад от HK G36</text>
+	</string>
+	<string id="trs_part3_descr">
+		<text>Складной приклад от штурмовой винтовки HK G36.</text>
+	</string>
+	<string id="trs_part4_name">
+		<text>Рукоятка от HK G36</text>
+	</string>
+	<string id="trs_part4_descr">
+		<text>Рукоятка и спусковой механизм от штурмовой винтовки HK G36.</text>
+	</string>
+	<string id="trs_part5_name">
+		<text>Магазин от HK G36</text>
+	</string>
+	<string id="trs_part5_descr">
+		<text>Магазин на 30 патронов от штурмовой винтовки HK G36.</text>
+	</string>
+	<string id="vintorez_part1_name">
+		<text>Ствол от ВСС «Винторез»</text>
+	</string>
+	<string id="vintorez_part1_descr">
+		<text>Ствол от снайперской винтовки ВСС «Винторез».</text>
+	</string>
+	<string id="vintorez_part2_name">
+		<text>Ствольная коробка от ВСС «Винторез»</text>
+	</string>
+	<string id="vintorez_part2_descr">
+		<text>Ствольная коробка от снайперской винтовки ВСС «Винторез».</text>
+	</string>
+	<string id="vintorez_part3_name">
+		<text>Приклад от ВСС «Винторез»</text>
+	</string>
+	<string id="vintorez_part3_descr">
+		<text>Деревянный приклад от снайперской винтовки ВСС «Винторез».</text>
+	</string>
+	<string id="vintorez_part4_name">
+		<text>Магазин от ВСС «Винторез»</text>
+	</string>
+	<string id="vintorez_part4_descr">
+		<text>Магазин на 10 патронов от снайперской винтовки ВСС «Винторез».</text>
+	</string>
+	<string id="bizon_part_1_name">
+		<text>Ствол от ПП-19 «Бизон»</text>
+	</string>
+	<string id="bizon_part_1_descr">
+		<text>Короткий ствол от пистолета-пулемета ПП-19 «Бизон».</text>
+	</string>
+	<string id="bizon_part_2_name">
+		<text>Магазин от ПП-19 «Бизон»</text>
+	</string>
+	<string id="bizon_part_2_descr">
+		<text>Шнековый магазин на 64 патрона от пистолета-пулемета ПП-19 «Бизон».</text>
+	</string>
+	<string id="bizon_part_3_name">
+		<text>Ствольная коробка от ПП-19 «Бизон»</text>
+	</string>
+	<string id="bizon_part_3_descr">
+		<text>Ствольная коробка от пистолета-пулемета ПП-19 «Бизон».</text>
+	</string>
+	<string id="bizon_part_4_name">
+		<text>УСМ от ПП-19 «Бизон»</text>
+	</string>
+	<string id="bizon_part_4_descr">
+		<text>Ударно-спусковой механизм от пистолета-пулемета ПП-19 «Бизон».</text>
+	</string>
+	<string id="sayga_part_1_name">
+		<text>Ствольная коробка от Сайги-12К</text>
+	</string>
+	<string id="sayga_part_1_descr">
+		<text>Ствольная коробка от гладкоствольного ружья Сайга-12К.</text>
+	</string>
+	<string id="sayga_part_2_name">
+		<text>Приклад от Сайги-12К</text>
+	</string>
+	<string id="sayga_part_2_descr">
+		<text>Складной приклад от гладкоствольного ружья Сайга-12К.</text>
+	</string>
+	<string id="sayga_part_3_name">
+		<text>Ствол и цевье от Сайги-12К</text>
+	</string>
+	<string id="sayga_part_3_descr">
+		<text>Ствол с газоходом и цевье от гладкоствольного ружья Сайга-12К.</text>
+	</string>
+	<string id="sayga_part_4_name">
+		<text>Магазин от Сайги-12К</text>
+	</string>
+	<string id="sayga_part_4_descr">
+		<text>Магазин на 10 патронов от гладкоствольного ружья Сайга-12К.</text>
+	</string>
+	<string id="upgr_item_ak74_1_name">
+		<text>Противоход</text>
+	</string>
+	<string id="upgr_item_ak74_1_descr">
+		<text>Додатковий елемент - протихід - встановлюється до ствольної коробки для компенсації віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_2_name">
+		<text>Автоматический газовый регулятор</text>
+	</string>
+	<string id="upgr_item_ak74_2_descr">
+		<text>Встановлення спеціального механізму для зменшення забруднюваності зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_3_name">
+		<text>Безударная система</text>
+	</string>
+	<string id="upgr_item_ak74_3_descr">
+		<text>Заміна низки деталей зброї, що дозволяє підвищити точність бою, але тягне за собою ускладнення конструкції. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_4_name">
+		<text>Замедлитель отката</text>
+	</string>
+	<string id="upgr_item_ak74_4_descr">
+		<text>Особлива деталь, встановлена до затвору, дозволяє компенсувати його рух і тим самим знизити віддачу. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_5_name">
+		<text>Амортизатор</text>
+	</string>
+	<string id="upgr_item_ak74_5_descr">
+		<text>Встановлення ущільнювачів на рухомих частинах механізму допоможе під час стрільби максимально синхронізувати траєкторію польоту кулі з лінією прицілювання. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_6_name">
+		<text>Балансирующий элемент</text>
+	</string>
+	<string id="upgr_item_ak74_6_descr">
+		<text>Полімерна деталь, що жорстко фіксує траєкторію ходу стрижнів, дозволяє не збити приціл під час ведення автоматичного вогню. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_7_name">
+		<text>Титановые стержни</text>
+	</string>
+	<string id="upgr_item_ak74_7_descr">
+		<text>Напрямні титанові стрижні дозволяють забезпечити ведення значно інтенсивнішого вогню, ніж сталеві. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_8_name">
+		<text>Уплотнитель муфты</text>
+	</string>
+	<string id="upgr_item_ak74_8_descr">
+		<text>Ущільнення муфти допомагає збільшити тиск у стволі й у такий спосіб підвищити початкову швидкість кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_9_name">
+		<text>Цельный затвор</text>
+	</string>
+	<string id="upgr_item_ak74_9_descr">
+		<text>Модифікація не з дешевих, але це безсумнівно майбутній стандарт зброї нового покоління. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_10_name">
+		<text>Синтетические уплотнители</text>
+	</string>
+	<string id="upgr_item_ak74_10_descr">
+		<text>Зменшення діаметра газової камери за допомогою синтетичних ущільнювачів помітно збільшує початкову швидкість кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_11_name">
+		<text>Газовый поршень</text>
+	</string>
+	<string id="upgr_item_ak74_11_descr">
+		<text>Другий газовий поршень створює протимасу до затворного механізму й тим компенсує імпульс руху останнього - це позитивно впливає на точність стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_12_name">
+		<text>Система обтюрации</text>
+	</string>
+	<string id="upgr_item_ak74_12_descr">
+		<text>У цій системі частина газів утримується затворним механізмом з метою прискорити рух останнього. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_13_name">
+		<text>Ударопрочная ложа</text>
+	</string>
+	<string id="upgr_item_ak74_13_descr">
+		<text>Заміна базової ложі на полімерну дозволяє знизити масу зброї без втрати її надійності. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_14_name">
+		<text>Эргономичные элементы</text>
+	</string>
+	<string id="upgr_item_ak74_14_descr">
+		<text>Зручніша форма рукоятей підвищує зручність у повожденні зі зброєю під час ведення вогню в русі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_15_name">
+		<text>Рукоять со стабилизатором</text>
+	</string>
+	<string id="upgr_item_ak74_15_descr">
+		<text>До порожньої рукояті встановлюється легка рухома деталь - стабілізатор, котрий під час ведення вогню створює протиефект імпульсу віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_16_name">
+		<text>Кріплення для оптики</text>
+	</string>
+	<string id="upgr_item_ak74_16_descr">
+		<text>Встановлення кріплення для оптичного прицілу. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_ak74_17_name">
+		<text>Набор адаптации под калибр 5,56 мм</text>
+	</string>
+	<string id="upgr_item_ak74_17_descr">
+		<text>Складна комплексна модифікація механіки та автоматики зброї, що дозволяє змінити калібр зброї - щоправда, із деякою втратої надійності останньої. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_1_name">
+		<text>Прискорений автоспуск</text>
+	</string>
+	<string id="upgr_item_aksu_1_descr">
+		<text>Попри назву, в цьому випадку заміни в основному зазнає затворна система - це дозволяє забезпечити більш високий темп стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_2_name">
+		<text>Газоотвод со смещающимся блоком</text>
+	</string>
+	<string id="upgr_item_aksu_2_descr">
+		<text>Газовідвідник зі зміщуваним блоком бере на себе частину імпульсу віддачі, що підвищує точність стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_3_name">
+		<text>Набегающий затвор</text>
+	</string>
+	<string id="upgr_item_aksu_3_descr">
+		<text>Затвор зброї ковзає уздовж ствола, перешкоджаючи підскакуванню дулової частини під час пострілу. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_4_name">
+		<text>Система "умной" компенсации</text>
+	</string>
+	<string id="upgr_item_aksu_4_descr">
+		<text>Перемичка фіксує номінальне положення ствола; при зсуві останнього від лінії прицілювання відкриваються компенсаційні отвори і порохові гази штовхають ствол у потрібному напрямку. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_5_name">
+		<text>Компенсатор ударника затвору</text>
+	</string>
+	<string id="upgr_item_aksu_5_descr">
+		<text>Встановлення цієї деталі дозволяє частково компенсувати віддачу, в результаті підвищивши купчастість стрільби під час ведення автоматичного вогню. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_6_name">
+		<text>Замедлитель курка</text>
+	</string>
+	<string id="upgr_item_aksu_6_descr">
+		<text>Ця модифікація дозволяє підвищити темп стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_7_name">
+		<text>Композитные детали УСМ</text>
+	</string>
+	<string id="upgr_item_aksu_7_descr">
+		<text>Індивідуальна для кожної моделі добірка деталей з композитних матеріалів коштує чимало, але в результаті термін служби зброї помітно зростає. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_8_name">
+		<text>Возвратная пружина</text>
+	</string>
+	<string id="upgr_item_aksu_8_descr">
+		<text>Встановлення додаткової пружини зі зворотним ходом спіралі дозволяє знизити віддачу без шкоди для настильності траєкторії кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_9_name">
+		<text>Распределительная перемычка</text>
+	</string>
+	<string id="upgr_item_aksu_9_descr">
+		<text>Перемичка, що відкривається газами та закривається возворотним механізмом, допомагає помітно збільшити темп стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_aksu_10_name">
+		<text>Магазин повышенной ёмкости</text>
+	</string>
+	<string id="upgr_item_aksu_10_descr">
+		<text>Смена стандартного оружейного магазина на более ёмкий. \n%c[100,195,100,50]Может быть использовано для улучшения оружия. %c[default]</text>
+	</string>
+	<string id="upgr_item_bm16_1_name">
+		<text>Синтетичний ущільнювач ствола</text>
+	</string>
+	<string id="upgr_item_bm16_1_descr">
+		<text>Ущільнювач ствола із синтетичного матеріалу дозволяє помітно збільшити купчастість стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_bm16_2_name">
+		<text>Амортизаційна рукоять </text>
+	</string>
+	<string id="upgr_item_bm16_2_descr">
+		<text>Амортизаційна рукоять допомагає менше відчувати імпульс віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_bm16_3_name">
+		<text>Низькоімпульсний ударний механізм</text>
+	</string>
+	<string id="upgr_item_bm16_3_descr">
+		<text>Низькоімпульсний ударний механізм у ділі виявляє себе дуже помірною віддачею - на відміну від попередніх технологічних рішень. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_1_name">
+		<text>Ствол із надміцного сплаву</text>
+	</string>
+	<string id="upgr_item_toz_1_descr">
+		<text>Надміцні матеріали перешкоджають швидкому руйнуванню нарізів. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_2_name">
+		<text>Подовжений ствол</text>
+	</string>
+	<string id="upgr_item_toz_2_descr">
+		<text>Завдяки заміні стандартного ствола на більш довгий збільшується настильність траєкторії польоту кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_3_name">
+		<text>Система балансировки</text>
+	</string>
+	<string id="upgr_item_toz_3_descr">
+		<text>Система балансування ствольної частини містить у собі кілька рухомих плунжерів; у результаті зброя стає не такою хиткою під час ведення вогню. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_4_name">
+		<text>Инструменты для нарезки ствола</text>
+	</string>
+	<string id="upgr_item_toz_4_descr">
+		<text>Нарізний ствол зброї виключає можливість стрільби дробом, але цей недолік компенсується набагато вищою точністю бою. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_5_name">
+		<text>Полегшений приклад</text>
+	</string>
+	<string id="upgr_item_toz_5_descr">
+		<text>Облегчённая версия базового приклада. \n%c[100,195,100,50]Может быть использовано для улучшения оружия. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_6_name">
+		<text>Ергономічний приклад</text>
+	</string>
+	<string id="upgr_item_toz_6_descr">
+		<text>Більш зручний приклад спрощує поводження зі зброєю. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_7_name">
+		<text>Ртутний компенсатор віддачі</text>
+	</string>
+	<string id="upgr_item_toz_7_descr">
+		<text>Розміщений у прикладі зброї ртутний компенсатор у момент пострілу приймає на себе частину імпульсу віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_8_name">
+		<text>Полимерные детали</text>
+	</string>
+	<string id="upgr_item_toz_8_descr">
+		<text>Ідея заміни деяких металевих деталей зброї на пластикові уже давно довела свою стійність. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_9_name">
+		<text>Захисне напилювання для деталей</text>
+	</string>
+	<string id="upgr_item_toz_9_descr">
+		<text>Захисне напилювання виключає можливість осічки через збій у роботі механізмів. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_toz_10_name">
+		<text>Система запирання ствола</text>
+	</string>
+	<string id="upgr_item_toz_10_descr">
+		<text>Особлива деталь під час пострілу відкриває проріз ствола та знову замикає його, рухаючись уздовж цівки. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_1_name">
+		<text>Подвижная запорная часть</text>
+	</string>
+	<string id="upgr_item_pm_1_descr">
+		<text>Нова затворна частина забезпечує підвищену скорострільність без перевантаження інших деталей механізму зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_2_name">
+		<text>Затвор с коротким ходом</text>
+	</string>
+	<string id="upgr_item_pm_2_descr">
+		<text>Короткий хід затвора дозволяє підвищити скорострільність без зниження характеристик настильности траєкторії кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_3_name">
+		<text>Набор для хромирования</text>
+	</string>
+	<string id="upgr_item_pm_3_descr">
+		<text>Хромування допомагає підвищити живучість ствола зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_4_name">
+		<text>"Мягкий" спусковой механизм</text>
+	</string>
+	<string id="upgr_item_pm_4_descr">
+		<text>Одна з найпростіших та на'поширеніших модифікацій дозволяє зменшити інерцію спускового гачка. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_5_name">
+		<text>Ударно-спусковий механізм із частковим зведенням</text>
+	</string>
+	<string id="upgr_item_pm_5_descr">
+		<text>Попереднє часткове зведення курка допомагає збільшити точність стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pm_6_name">
+		<text>Набор адаптации под калибр 9х19 мм</text>
+	</string>
+	<string id="upgr_item_pm_6_descr">
+		<text>Складна комплексна модифікація механіки та автоматики зброї, що дозволяє змінити калібр зброї - щоправда, із деякою втратої надійності останньої. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_1_name">
+		<text>Удлинённый затвор</text>
+	</string>
+	<string id="upgr_item_usp_1_descr">
+		<text>Подовження ходу затвора з одночасним посиленням поворотного механізму дозволяє підвищити настильність траєкторії кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_2_name">
+		<text>Механизм автоматической стрельбы</text>
+	</string>
+	<string id="upgr_item_usp_2_descr">
+		<text>Перебудова механізмів пістолета для можливості ведення автоматичного вогню. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_3_name">
+		<text>Ствол с уменьшенными нарезами</text>
+	</string>
+	<string id="upgr_item_usp_3_descr">
+		<text>Не такі глибокі нарізи дозволяють підвищити темп стрільби, що є важливим за близького вогневого контакту із супротивником. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_4_name">
+		<text>Инструмент для синусоидальной нарезки</text>
+	</string>
+	<string id="upgr_item_usp_4_descr">
+		<text>Синусоидальная нарезка ствола позволяет уменьшить нагрев последнего и повысить скорострельность без потери настильности траектории полёта пули. \n%c[100,195,100,50]Может быть использовано для улучшения оружия. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_5_name">
+		<text>Титанова ствольна коробка</text>
+	</string>
+	<string id="upgr_item_usp_5_descr">
+		<text>Більш досконала - але й дорога - ствольна коробка дозволяє зброї прослужити набагато довше. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_6_name">
+		<text>Рукоять із прямою тильною частиною</text>
+	</string>
+	<string id="upgr_item_usp_6_descr">
+		<text>Досягнення більш ергономічної форми рукояті шляхом зміни її тильної частини. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_7_name">
+		<text>Рукоять изменённой формы</text>
+	</string>
+	<string id="upgr_item_usp_7_descr">
+		<text>Форма рукояті, оптимізована шляхом індивідуального підбору затильника. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_8_name">
+		<text>УСМ двойного действия</text>
+	</string>
+	<string id="upgr_item_usp_8_descr">
+		<text>Курок механически взводится при первом выстреле; при всех последующих взведение происходит автоматически. \n%c[100,195,100,50]Может быть использовано для улучшения оружия. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_9_name">
+		<text>Модульный УСМ</text>
+	</string>
+	<string id="upgr_item_usp_9_descr">
+		<text>Модульний ударно-спусковий механізм забезпечує простоту обслуговування та ремонту зброї, а також більшу зручність у поводженні з нею. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_usp_10_name">
+		<text>Деталь-взводитель</text>
+	</string>
+	<string id="upgr_item_usp_10_descr">
+		<text>Спорядження окремою деталлю-звідником дозволяє помітно зменшити зусилля, необхідне для спуску курка, що позитивно впливає на точність бою. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_hpsa_1_name">
+		<text>Система запирання перекосом ствола</text>
+	</string>
+	<string id="upgr_item_hpsa_1_descr">
+		<text>Нова система запирання завдяки повнішому передаванню енергії порохових газів поліпшує настильність траєкторії кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_hpsa_2_name">
+		<text>Ствол с полигональными нарезами</text>
+	</string>
+	<string id="upgr_item_hpsa_2_descr">
+		<text>Полігональна нарізка ствола щонайкраще підходить для снайперських гвинтівок, дозволяючи підвищити настильність. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_hpsa_3_name">
+		<text>Набор адаптации под калибр 9х18 мм</text>
+	</string>
+	<string id="upgr_item_hpsa_3_descr">
+		<text>Складна комплексна модифікація механіки та автоматики зброї, що дозволяє змінити калібр зброї - щоправда, із деякою втратої надійності останньої. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_lr300_1_name">
+		<text>Газовый шток</text>
+	</string>
+	<string id="upgr_item_lr300_1_descr">
+		<text>Зі встановленням газового штока порохові гази перестають трапляти безпосередньо до ствольної коробки, що помітно знижує забруднюваність зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_lr300_2_name">
+		<text>Останавливающий привод</text>
+	</string>
+	<string id="upgr_item_lr300_2_descr">
+		<text>Стискувана синтетична деталь, встановлена безпосередньо перед кінцем шагу затвора, дозволяє підвищити точність стрільби.. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_lr300_3_name">
+		<text>Амортизатор возвратного механизма</text>
+	</string>
+	<string id="upgr_item_lr300_3_descr">
+		<text>Встановлення ущільнювачів на рухомих частинах механізму допоможе під час стрільби максимально синхронізувати траєкторію польоту кулі з лінією прицілювання. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_lr300_4_name">
+		<text>Дубльовані напрямні та бойові пружини</text>
+	</string>
+	<string id="upgr_item_lr300_4_descr">
+		<text>Заміна базового возворотного механізму на більш потужний - із двох напрямних стрижнів та поворотних пружин - дозволяє підвищити темп стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_1_name">
+		<text>Шестерня-синхронизатор</text>
+	</string>
+	<string id="upgr_item_vintorez_1_descr">
+		<text>Синхронізація здійснюється за допомогою додатково встановлюваної шестірні, що дозволяє підвищити настильність траєкторії кулі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_2_name">
+		<text>Пневмоприклад</text>
+	</string>
+	<string id="upgr_item_vintorez_2_descr">
+		<text>Пневмоприклад слугує для часткової компенсації віддачі в автоматичному режимі ведення вогню. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_3_name">
+		<text>Рухома противага</text>
+	</string>
+	<string id="upgr_item_vintorez_3_descr">
+		<text>Встановлення рухомого елемента до приклада створює протиефект імпульсу віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_4_name">
+		<text>Газовый буфер</text>
+	</string>
+	<string id="upgr_item_vintorez_4_descr">
+		<text>Під час стрільби частина порохових газів відводиться зі ствола до порожнини за затвором, забезпечуючи плавне гальмування останнього при відкочуванні. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_5_name">
+		<text>Набор усиленных линз для прицелов</text>
+	</string>
+	<string id="upgr_item_vintorez_5_descr">
+		<text>Для установки в оптические прицелы для ведения боя на дальних дистанциях. \n%c[100,195,100,50]Может быть использовано для улучшения оружия. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_6_name">
+		<text>Набор контрастных линз для прицелов</text>
+	</string>
+	<string id="upgr_item_vintorez_6_descr">
+		<text>Модифікація коліматорного прицілу, котра полягає у підвищенні контрастності останнього в жовтій частині спектру. Допомагає вести бій у сутінках або недостатньо освітлених приміщеннях. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_7_name">
+		<text>ПНВ для оптического прицела</text>
+	</string>
+	<string id="upgr_item_vintorez_7_descr">
+		<text>Встановлення приладу нічного бачення допоможе врятувати своє життя - або відняти чуже. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_vintorez_8_name">
+		<text>Тепловизор для оптического прицела</text>
+	</string>
+	<string id="upgr_item_vintorez_8_descr">
+		<text>Тепловізор дозволяє виявити та локалізувати джерела тепла, за характеристиками подібні до людського тіла. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pb_1_name">
+		<text>Затвор с длинным ходом</text>
+	</string>
+	<string id="upgr_item_pb_1_descr">
+		<text>Використання довгого ходу затвора дозволяє надати кулі вищу початкову швидкість. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pb_2_name">
+		<text>Перфорированный ствол</text>
+	</string>
+	<string id="upgr_item_pb_2_descr">
+		<text>Модифікація ствола дозволяє знизити віддачу: під час виходу зі ствола частина газів витікає через спеціальні отвори. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pb_3_name">
+		<text>Резиновые сепараторы</text>
+	</string>
+	<string id="upgr_item_pb_3_descr">
+		<text>Сепаратори приймають на себе частину віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_pb_4_name">
+		<text>УСМ с частичным взведением</text>
+	</string>
+	<string id="upgr_item_pb_4_descr">
+		<text>Попереднє часткове зведення курка допомагає збільшити точність стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_bizon_1_name">
+		<text>Ускоритель подачи патронов</text>
+	</string>
+	<string id="upgr_item_bizon_1_descr">
+		<text>Встановлення механізму із рухомими елементами, що дозволяє забезпечити швидшу подачу патронів до патронника. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_bizon_2_name">
+		<text>Роликовая система запирания</text>
+	</string>
+	<string id="upgr_item_bizon_2_descr">
+		<text>Система роликового запирання дозволяє підвищити купчастість стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_sayga_1_name">
+		<text>Активный противовес</text>
+	</string>
+	<string id="upgr_item_sayga_1_descr">
+		<text>Активна противага під час стрільби зміщується до дулової частини ствола й через це частково гасить імпульс віддачі. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_sayga_2_name">
+		<text>Насверливание ствола</text>
+	</string>
+	<string id="upgr_item_sayga_2_descr">
+		<text>Циліндричне насвердлювання ствола допомагає підвищити скорострільність зброї без втрати точності стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_sayga_3_name">
+		<text>Газовый двигатель</text>
+	</string>
+	<string id="upgr_item_sayga_3_descr">
+		<text>Газовий двигун, встановлений у самозарядних дробовиках, дозволяє вести автоматичний вогонь із цієї зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_sayga_4_name">
+		<text>Приводный стержень</text>
+	</string>
+	<string id="upgr_item_sayga_4_descr">
+		<text>Приводний стрижень автоматики допомагає покращити купчастість стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_mosin_1_name">
+		<text>Затвор с роликовой системой</text>
+	</string>
+	<string id="upgr_item_mosin_1_descr">
+		<text>Часто використовувана у стрілецькій зброї західних країн система роликового запирання допомагає знизити віддачу і збільшити купчастість стрільби. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_mosin_2_name">
+		<text>Система длинной тяги УСМ</text>
+	</string>
+	<string id="upgr_item_mosin_2_descr">
+		<text>Встановлення довгої тяги ударно-спускового механізму допомагає вести автоматичний вогонь зі снайперської зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_mosin_3_name">
+		<text>Перфорированный кожух</text>
+	</string>
+	<string id="upgr_item_mosin_3_descr">
+		<text>Кожух ствола охороняє зброю від передчасного зношування. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_mosin_4_name">
+		<text>Дульный тормоз-компенсатор</text>
+	</string>
+	<string id="upgr_item_mosin_4_descr">
+		<text>Більш продумана порівняно із базовою деталь забезпечує зброї більш високі бойові якості. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_mosin_5_name">
+		<text>Гидравлический демпфер</text>
+	</string>
+	<string id="upgr_item_mosin_5_descr">
+		<text>Розміщена у прикладі деталь для гасіння потужної віддачі великокалиберної зброї. \n%c[100,195,100,50]Можна використати для вдосконалення зброї. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf1_name">
+		<text>Подкладка под броню</text>
+	</string>
+	<string id="upgr_item_specops_outf1_descr">
+		<text>Подкладки из синтетических материалов, которые можно использовать для компенсации ударных нагрузок при повреждении бронежилета.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf2_name">
+		<text>Полимерные материалы</text>
+	</string>
+	<string id="upgr_item_specops_outf2_descr">
+		<text>Набор таких материалов, как поликарбонат, силикон, пластик и углепластик.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf3_name">
+		<text>Ёмкость с медикаментами</text>
+	</string>
+	<string id="upgr_item_specops_outf3_descr">
+		<text>Сумка и дозатор с противостолбнячными и противовоспалительными средствами. Принадлежала полевому врачу.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf4_name">
+		<text>Алюминиевая арматура</text>
+	</string>
+	<string id="upgr_item_specops_outf4_descr">
+		<text>Партия алюминиевых трубок, шарниров и креплений.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf5_name">
+		<text>Армирующий материал</text>
+	</string>
+	<string id="upgr_item_specops_outf5_descr">
+		<text>Несколько пластин из прочного материала, пригодных для усовершенствования бронекостюма.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf6_name">
+		<text>Каучуковый материал</text>
+	</string>
+	<string id="upgr_item_specops_outf6_descr">
+		<text>Листы и полосы из промышленного каучука.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf7_name">
+		<text>Полимер "Константан"</text>
+	</string>
+	<string id="upgr_item_specops_outf7_descr">
+		<text>Недавняя разработка одного из оборонных НИИ РФ. Партия явно приобретена на чёрном рынке.\n%c[100,195,100,50]Может быть использовано для улучшения брони и шлемов. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf8_name">
+		<text>Набор туриста</text>
+	</string>
+	<string id="upgr_item_specops_outf8_descr">
+		<text>Ремешки, карабины, клапаны и прочая дребедень, пригодная разве что для нашивки на рюкзаки или комбезы.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf9_name">
+		<text>Титановые элементы</text>
+	</string>
+	<string id="upgr_item_specops_outf9_descr">
+		<text>Редкий и дорогой материал. Использовать можно для усовершенствования брони.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf10_name">
+		<text>Керамический материал</text>
+	</string>
+	<string id="upgr_item_specops_outf10_descr">
+		<text>Пластины из закалённой термостойкой керамики. Использовать можно для усовершенствования брони.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf11_name">
+		<text>СБК-РХЗ м2</text>
+	</string>
+	<string id="upgr_item_specops_outf11_descr">
+		<text>Защитная оболочка от антирадиационного комбеза СБК-РХЗ м2. Использовать можно для усовершенствования брони.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_specops_outf12_name">
+		<text>Двойной поясной контейнер</text>
+	</string>
+	<string id="upgr_item_specops_outf12_descr">
+		<text>Контейнер из пластика с просвинцованной оболочкой. Для хранения радиоактивных материалов.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf1_name">
+		<text>Сталеві пластини</text>
+	</string>
+	<string id="upgr_item_novice_outf1_descr">
+		<text>Пластины из закалённой стали. Могут защитить от пистолетной пули или дроби, выпущенной с дальней дистанции. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf2_name">
+		<text>Прорезиненная ткань</text>
+	</string>
+	<string id="upgr_item_novice_outf2_descr">
+		<text>Материал полезен своей непромокаемостью. Сгодится для подшивки под броню костюма.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf3_name">
+		<text>Розподільний жилет</text>
+	</string>
+	<string id="upgr_item_novice_outf3_descr">
+		<text>Система из ремешков, карманов и клапанов. Всё это можно пришить на свой многострадальный комбез. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf4_name">
+		<text>Вставки из кожи</text>
+	</string>
+	<string id="upgr_item_novice_outf4_descr">
+		<text>Полоски и пластины из натуральной кожи для укрепления костюмов.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf5_name">
+		<text>Брезент</text>
+	</string>
+	<string id="upgr_item_novice_outf5_descr">
+		<text>Распространённый и полезный для укрепления костюмов материал. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf6_name">
+		<text>Огнеупорный состав</text>
+	</string>
+	<string id="upgr_item_novice_outf6_descr">
+		<text>Безвредное химическое вещество на основе асбеста. Повышает порог возгорания тканей и синтетических материалов. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_novice_outf7_name">
+		<text>Кольчуга</text>
+	</string>
+	<string id="upgr_item_novice_outf7_descr">
+		<text>Ручная работа - сетчатая кольчуга из нержавеющей стали! Такое произведение искусства встретишь нечасто. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_stalk_outf1_name">
+		<text>Магниевые пластины</text>
+	</string>
+	<string id="upgr_item_stalk_outf1_descr">
+		<text>Пластины из редкого материала - магния. Использовать можно для усовершенствования брони. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_stalk_outf2_name">
+		<text>Импрегнированная ткань</text>
+	</string>
+	<string id="upgr_item_stalk_outf2_descr">
+		<text>Это ткань, обработанная специальным химическим составом, предотвращающим проникновение вредных химикатов и газов.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_stalk_outf3_name">
+		<text>Полиэтилен</text>
+	</string>
+	<string id="upgr_item_stalk_outf3_descr">
+		<text>Простой и дешёвый материал, который тем не менее может защитить от ударов током или отравляющего газа.\n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_stalk_outf4_name">
+		<text>Кислородный баллон</text>
+	</string>
+	<string id="upgr_item_stalk_outf4_descr">
+		<text>Без кисневого балона не обійтися в умовах забрудненої атмосфери, хай то радіоактивні частки або ж хімікати. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf1_name">
+		<text>Углепластик</text>
+	</string>
+	<string id="upgr_item_milit_outf1_descr">
+		<text>Заміна металу вуглепластиками дозволяє знизити масу бронежилета без втрати попередньої механічної міцності.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf2_name">
+		<text>Листы брони</text>
+	</string>
+	<string id="upgr_item_milit_outf2_descr">
+		<text>Тонкі листки броні, що накладаються один на одний, мов луска, збільшують загальну стійкість броні до зношування. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf3_name">
+		<text>Алюмінієво-титанові пластини</text>
+	</string>
+	<string id="upgr_item_milit_outf3_descr">
+		<text>Збільшена порівняно зі стандартною кількість титанових пластин значно підвищує механічну міцність бронежилета.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf4_name">
+		<text>Сапфировый материал</text>
+	</string>
+	<string id="upgr_item_milit_outf4_descr">
+		<text>Одна из самых последних отечественных разработок в сфере индивидуальной защиты - выращивание искусственных сапфиров. \n%c[100,195,100,50]Может быть использовано для улучшения брони. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf5_name">
+		<text>Силиконовые уплотнители</text>
+	</string>
+	<string id="upgr_item_milit_outf5_descr">
+		<text>Силіконові ущільнювачі ефективніші за гумові - вони краще гасять удари, оберігаючи тіло носія.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf6_name">
+		<text>Стекловолокно</text>
+	</string>
+	<string id="upgr_item_milit_outf6_descr">
+		<text>Скловолокно широко використовується у спорядженні служб Міністерства з надзвичайних ситуацій.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf7_name">
+		<text>Комбез "Эколог"</text>
+	</string>
+	<string id="upgr_item_milit_outf7_descr">
+		<text>Захисний костюм зі вставками з вісмуту, створений на основі полімерів нового покоління.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf8_name">
+		<text>Свинцовая сетка</text>
+	</string>
+	<string id="upgr_item_milit_outf8_descr">
+		<text>Свинцева сітка формує безщілинний захист від радіаційного випромінювання та шкідливих речовин і при цьому не обмежує рухливість носія.\n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf9_name">
+		<text>Усовершенствованные фильтры</text>
+	</string>
+	<string id="upgr_item_milit_outf9_descr">
+		<text>Система виведення отруйних речовин із порожнин респіратора. \n%c[100,195,100,50]Можна використати для вдосконалення броні та шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf10_name">
+		<text>Спинной каркас</text>
+	</string>
+	<string id="upgr_item_milit_outf10_descr">
+		<text>Спинний каркас рятує плечі від втоми, розподіляючи по всьому тілу вагу вантажу, що переноситься із собою. Це дозволяє набирати в рюкзак більше зброї, припасів та спорядження. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf11_name">
+		<text>Адреналиновый инъектор</text>
+	</string>
+	<string id="upgr_item_milit_outf11_descr">
+		<text>Ін'єктор покоління А, розроблений одним із київських НДІ, періодично вводить до кровообігу міні-дози адреналіну. З одного боку, це шкідливо для організму, та з іншого може врятувати життя, оскільки значно підвищує швидкість реакції в екстремальній ситуації. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf12_name">
+		<text>Гемоглобиновый инъектор</text>
+	</string>
+	<string id="upgr_item_milit_outf12_descr">
+		<text>Ін'єктор покоління Б за значного зниження кров'яного тиску періодично починає вводити до кровообігу міні-дози речовин, що прискорюють згортання крові у відкритих ранах. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_milit_outf13_name">
+		<text>Восстанавливающий инъектор</text>
+	</string>
+	<string id="upgr_item_milit_outf13_descr">
+		<text>Ин'єктор покоління В вводить до кровооігу «бойовий коктейль» складного хімічного складу, котрий прискорює регенерацію тканин і блокує відчуття болю. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf1_name">
+		<text>Уплотнительный материал</text>
+	</string>
+	<string id="upgr_item_scient_outf1_descr">
+		<text>Хоча простим додаванням пластин стійкість бронежилета до куль доладно не збільшити, запас механічної витривалості усе ж зростає. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf2_name">
+		<text>Синтетична підкладка</text>
+	</string>
+	<string id="upgr_item_scient_outf2_descr">
+		<text>Герметична підкладка із синтетичних матеріалів на випадок ушкодження зовнішнього шару. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf3_name">
+		<text>Система вентиляции</text>
+	</string>
+	<string id="upgr_item_scient_outf3_descr">
+		<text>Система вентиляції комбінезона із запобіжним фільтром, що убезпечує перебування носія в умовах різноманітних забруднень. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf4_name">
+		<text>Дополнительный контейнер</text>
+	</string>
+	<string id="upgr_item_scient_outf4_descr">
+		<text>Встановлення додаткового контейнера для артефактів. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf5_name">
+		<text>Пылеотталкиватель</text>
+	</string>
+	<string id="upgr_item_scient_outf5_descr">
+		<text>Система електризує поверхню захисного костюму для відштовхування від останньої радіоактивних та хімічних часток. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf6_name">
+		<text>Псі-стимулятор «Оракул»</text>
+	</string>
+	<string id="upgr_item_scient_outf6_descr">
+		<text>Хвильовий пристрій, призначений для роботи в аномальних зонах із високими рівнями псі-впливу. \n%c[100,195,100,50]Можна використати для вдосконалення броні та шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf7_name">
+		<text>Система жизнеобеспечения</text>
+	</string>
+	<string id="upgr_item_scient_outf7_descr">
+		<text>Комплексна система спостереження за параметрами життєдіяльності організму носія, котра за потреби впорскує до кровообігу вітаміни, адреналін чи анаболіки. \n%c[100,195,100,50]Можна використати для вдосконалення броні. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf8_name">
+		<text>Экранирующее покрытие</text>
+	</string>
+	<string id="upgr_item_scient_outf8_descr">
+		<text>Нанесение экранирующего покрытия. \n%c[100,195,100,50]Может быть использовано для улучшения брони и шлемов. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf9_name">
+		<text>Обруч "Пси-купол"</text>
+	</string>
+	<string id="upgr_item_scient_outf9_descr">
+		<text>Високотехнологічний псі-захист, винайдений ученим на прізвище Сахаров. \n%c[100,195,100,50]Можна використати для вдосконалення броні та шоломів. %c[default]</text>
+	</string>
+	<string id="upgr_item_scient_outf10_name">
+		<text>Система "Ионный ветер"</text>
+	</string>
+	<string id="upgr_item_scient_outf10_descr">
+		<text>Утворення іонів з молекул атмосферного повітря дозволяє створити так званий іонний вітер. \n%c[100,195,100,50]Можна використати для вдосконалення броні та шоломів. %c[default]</text>
+	</string>
+	<string id="mg_repair_kit_name">
+		<text>Набор для чистки</text>
+	</string>
+	<string id="mg_repair_kit_descr">
+		<text>Полевой набор для быстрой очистки оружия от порохового нагара.\n %c[100,50,250,50]При использовании ремонтирует оружие в обоих слотах.%c[default]</text>
+	</string>
+	<string id="st_antirad">
+		<text>Протирадіаційний препарат</text>
+	</string>
+	<string id="st_antirad_descr">
+		<text>Препарат радіозахисної дії «Мексамін», дуже поширений на території Зони. При застосуванні викликає звуження периферичних кровоносних судин та кисневе голодування, котре у цьому випадку є засобом профілактики й лікування променевої хвороби. Добре переноситься переважною більшістю людей; в окремих випадках можливі легка нудота, запаморочення, болі, рідше - блювота.</text>
+	</string>
+	<string id="st_bandage">
+		<text>Бинт</text>
+	</string>
+	<string id="st_bandage_descr">
+		<text>Асептичний бинт для зупинки кровотечі та запобігання потрапляння до ран різноманітних інфекцій. За звичайної кровотечі дозволяє перев'язати рану, за артеріальної - перетягнути артерію.</text>
+	</string>
+	<string id="st_binocular_descr">
+		<text>Армійський бінокль із регульованою (до 7,5 діоптрії) кратністю. Дозволяє детально розглядати місцевість та будівлі з великої відстані.</text>
+	</string>
+	<string id="st_binocular_name">
+		<text>Бінокль</text>
+	</string>
+	<string id="st_bread">
+		<text>Хліб</text>
+	</string>
+	<string id="st_bread_descr">
+		<text>Невідомо, хто примудрився пекти батони на території Зони, або яким чином їх проносять через периметр. Однак цей хліб не заражений, не радіоактивний, доволі свіжий і цілком їстівний. В усякому разі, ніхто зі сталкерів поки не скаржився.</text>
+	</string>
+	<string id="st_conserva">
+		<text>Консерви «Сніданок туриста»</text>
+	</string>
+	<string id="st_conserva_descr">
+		<text>Імовірно, консерви із розкраденого сталкерами армійського продовольчого складу; точно встановити це не є можливим через відсутність будь-якої етикетки. Головне, що термін придатності начебто ще не минув.</text>
+	</string>
+	<string id="st_detector1">
+		<text>Детектор «Відгук»</text>
+	</string>
+	<string id="st_detector1_descr">
+		<text>Застаріла модель детектора аномальної активності. Реагує звуковим сигналом на трапляння аномальних часточок до спеціальної камери за наближення до аномалій. Окрім того, може реєструвати присутність артефактів і вимірювати відстань до найближчого з них - остання визначається періодичністю подаваного звукового сигналу. Режим пошуку артефактів включається підняттям кришки-антени на лицевій панелі приладу. Через примітивність конструкції здатен виявляти лише найбільш поширені артефакти.</text>
+	</string>
+	<string id="st_detector2">
+		<text>Детектор «Ведмідь»</text>
+	</string>
+	<string id="st_detector3">
+		<text>Детектор «Велес»</text>
+	</string>
+	<string id="st_detector3_descr">
+		<text>Детектор-сканер нового покоління, використовуваний вченими. Завдяки трьом удосконаленим реєстраційним камерам розташування артефакту щодо детектора відображається на спеціальному екрані. Здатен фіксувати випромінювання та присутність аномалій. Режим пошуку артефактів включається підняттям табло на лицевій стороні приладу; у цьому режимі здатен виявляти усі відомі науці артефакти.</text>
+	</string>
+	<string id="st_detector4">
+		<text>Прототип детектора «Сварог»</text>
+	</string>
+	<string id="st_detector4_descr">
+		<text>Прототип сканера аномальних зон розширеної функціональності. Додано програму розпізнавання статичних зон аномальної активності, котрі наявні у базі даних; при цьому збережено можливість виявлення артефактів. Розташування аномальних зон та артефактів відносно детектора відображаються на спеціальному екрані. Програму пошуку артефактів, котра включається за підняття табло на лицевій стороні приладу, вдосконалено; теоретично це дозволяє знайти поки що не відомі науці аномальні утворення.</text>
+	</string>
+	<string id="st_device_torch_descr">
+		<text>Ліхтар із кріпленням на голову. Стане у пригоді сталкеру, якого ніч застала в дорозі; з іншого боку, може привернути чиюсь небажану увагу.</text>
+	</string>
+	<string id="st_device_torch_name">
+		<text>Ліхтарик</text>
+	</string>
+	<string id="st_drug_anabiotic">
+		<text>Анабіотик</text>
+	</string>
+	<string id="st_drug_antidot">
+		<text>Антидот</text>
+	</string>
+	<string id="st_drug_antidot_descr">
+		<text>Препарат «Антитоксикант ІП2» становить собою комплекс антидотів: метоклопраміда, пірідоксина, тіаміну, рибоксії та інших. Вводить до кровообігу речовини, здатні розкладати білкові отрути, а також абсорбенти синтетичних отрут. Особливої популярності не має, оскільки у більшості сталкери покладаються на протигаз та комбінезон. Має пролонговану дію.</text>
+	</string>
+	<string id="st_drug_booster">
+		<text>«Геркулес»</text>
+	</string>
+	<string id="st_drug_coagulant">
+		<text>«Барвінок»</text>
+	</string>
+	<string id="st_drug_coagulant_descr">
+		<text>«Вікасол» - синтетичний аналог вітаміну К. Основна дія полягає у підвищенні згортуваності крові. Має попит серед сталкерів, оскільки дозволяє організму швидше рубцювати рвані рані. Має пролонговану дію.</text>
+	</string>
+	<string id="st_drug_psy_blockade">
+		<text>Псі-блокада</text>
+	</string>
+	<string id="st_drug_psy_blockade_descr">
+		<text>Наркотичний препарат, що блокує лавиноподібні нервові імпульси. Цікавий побічний ефект: після прийому препарату спостерігається короткотермінове блокування будь-яких емоцій. У Зоні використовується для протидії аномальним полям підвищеної псі-активності; за межами Зони застосування не знайшов. Має пролонговану дію.</text>
+	</string>
+	<string id="st_drug_radioprotector">
+		<text>Радіопротектор</text>
+	</string>
+	<string id="st_energy_drink">
+		<text>Енергетичний напій «Сталкер»</text>
+	</string>
+	<string id="st_energy_drink_descr">
+		<text>Часто використовується сталкерами у багатоденних походах, коли немає можливості зупинитися і відпочити. Містить легко засвоювані вуглеводи, а також препарати, що викликають викид адреналіну до кровообігу.</text>
+	</string>
+	<string id="st_guitar_descr">
+		<text>Поговори хоть ты со мной, гитара семиструнная!..</text>
+	</string>
+	<string id="st_guitar_name">
+		<text>Гітара</text>
+	</string>
+	<string id="st_kolbasa">
+		<text>Ковбаса «Дієтична»</text>
+	</string>
+	<string id="st_kolbasa_descr">
+		<text>Часто через брак чогось кращого ця ковбаса - суміш курятини та соєвого замінника - стає сніданком, обідом та вечерею сталкера. Через велику кількість консервантів доволі довго не псується.</text>
+	</string>
+	<string id="st_medkit">
+		<text>Аптечка</text>
+	</string>
+	<string id="st_medkit_army">
+		<text>Армійська аптечка</text>
+	</string>
+	<string id="st_medkit_army_descr">
+		<text>Спеціалізований медичний набір для надання першої допомоги за поранення на полі бою. До набору входять засоби для прискорення згортання крові на основі «Менадіону», знеболювальні, антибіотики та стимулятори імунітету; окрім того, тут є найпростіший хірургічний набір для витягання з тіла осколків і куль. Стандартний елемент армійського спорядження; іноді зустрічається в екіпіруванні «долгівців».</text>
+	</string>
+	<string id="st_medkit_descr">
+		<text>Універсальний медичний набір разового застосування. Дозволяє упоратися із травмами різного типу та ступеня складності: пораненнями, забиттями м'яких тканин, термічними та хімічними опіками, різного роду отруєннями. Має незмінну популярність в сталкерів.</text>
+	</string>
+	<string id="st_medkit_science">
+		<text>Наукова аптечка</text>
+	</string>
+	<string id="st_medkit_science_descr">
+		<text>Медичний набір, розроблений спеціально для наукових співробітників, які працюють в умовах Зони. Містить засоби як для загоєння травм, так і для запобігання розвитку променевої хвороби. На відміну від інших наборів, у цьому можна знайти «Вікасол», «Батилол» та С-нафтізин.</text>
+	</string>
+	<string id="st_pda_descr">
+		<text>Немає збережених даних.</text>
+	</string>
+	<string id="st_pda_name">
+		<text>КПК</text>
+	</string>
+	<string id="st_vodka">
+		<text>Горілка «Козаки»</text>
+	</string>
+	<string id="st_vodka_descr">
+		<text>Горілка виробництва компанії «GSC». Добре п'ється, помітно знижує вплив радіації на організм, хоча зловживати нею не слід. %c[100,50,250,50]Частково знімає стрес.%c[default]</text>
+	</string>
+	<string id="st_detector2_descr">
+		<text>Детектор аномальної активності минулого покоління. Споряджений локатором аномальних утворень та світлодіодним таблом для відображення напрямку на артефакт, причому здатний не лише виявляти артефакти, але й визначати відстані до них. Режим пошуку артефактів включається підняттям кришки-антени на лицевій стороні приладу. На жаль, список визначуваних артефактів вшито до приладу намертво - на апаратному рівні, а він уже трохи застарів.</text>
+	</string>
+	<string id="st_drug_anabiotic_descr">
+		<text>Експериментальний препарат, розроблений для науково-дослідних груп, що діють у Зоні. Входить до формули препарату тетрадотоксина, відомого як «порошок зомбі», і викликає повний параліч центральної нервової системи; ймовірно, це може забезпечити виживання поза укриттям під час викиду. Препарат не проходив випробувань у польових умовах та клінічних тестів, що ставить під сумнів його ефективність та безпечність для організму.</text>
+	</string>
+	<string id="st_bolt">
+		<text>Болт</text>
+	</string>
+	<string id="st_drug_booster_descr">
+		<text>Основний компонент - стероїд штучного походження, за хімічним складом подібний до тестостерону. Застосовується сталкерами у довгих переходах для підвищення порогу стомлюваності м'язів. Допомагає значно збільшити носиму вагу. Препарат тривалої дії.</text>
+	</string>
+	<string id="st_drug_radioprotector_descr">
+		<text>Радіопротектор «Індралін-Б190» входив до складу особистих аптечок працівників АЕС. З'явився у Зоні як заміна надто токсичному цистаміну гидрохлоріду (РС1). Зменшує вплив гамма-випромінювання на тканини живого організму. Цей препарат бажано застосовувати превентивно, до опромінення, оскільки він не має миттєвого ефекту. Відзначається пролонгованою дію.</text>
+	</string>
+	<string id="st_harmonica_name">
+		<text>Губна гармошка</text>
+	</string>
+	<string id="st_harmonica_descr">
+		<text>Для шанувальників блюзу та тюремної романтики</text>
+	</string>
+</string_table>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_surv_upgr_no_part">
+		<text>Немає деталі</text>
+	</string>
+	<string id="st_surv_upgr_no_parts">
+		<text>Немає відповідних деталей</text>
+	</string>
+	<string id="st_surv_inv_equipment">
+		<text>СПОРЯДЖЕННЯ</text>
+	</string>
+	<string id="st_surv_inv_backpack">
+		<text>Рюкзак</text>
+	</string>
+	<string id="st_surv_inv_loot">
+		<text>ВМІСТ</text>
+	</string>
+	<string id="st_surv_inv_weapon1">
+		<text>Зброя 1</text>
+	</string>
+	<string id="st_surv_inv_weapon2">
+		<text>Зброя 2</text>
+	</string>
+	<string id="st_surv_inv_helmet">
+		<text>ШОЛОМ</text>
+	</string>
+	<string id="st_surv_inv_detector">
+		<text>Детектор</text>
+	</string>
+	<string id="st_surv_inv_outfit">
+		<text>Броня</text>
+	</string>
+	<string id="st_surv_inv_pistol">
+		<text>ПІСТОЛЕТ</text>
+	</string>
+	<string id="st_surv_inv_health">
+		<text>ЗДОРОВ'Я</text>
+	</string>
+	<string id="st_surv_inv_weight">
+		<text>Вага</text>
+	</string>
+	<string id="st_surv_condition">
+		<text>Стан</text>
+	</string>
+	<string id="st_surv_upg_title">
+		<text>МОДИФІКАЦІЯ</text>
+	</string>
+	<string id="st_surv_upg_repair">
+		<text>Ремонт</text>
+	</string>
+	<string id="st_surv_addons">
+		<text>%c[255,201,168,76]Обвіс:\n%c[default]</text>
+	</string>
+	<string id="st_surv_rnd_tasks_caption">
+		<text>Отримано додаткові завдання.</text>
+	</string>
+	<string id="st_surv_rnd_tasks_text">
+		<text>З повним списком можна ознайомитися в КПК.</text>
+	</string>
+</string_table>
