@@ -1,291 +1,291 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="surv_ui_personal_notes">
-		<text>Личные заметки</text>
+		<text>Personal notes</text>
 	</string>
 	<string id="surv_note_diary0_name">
-		<text>Запись 1</text>
+		<text>Entry 1</text>
 	</string>
 	<string id="surv_note_diary0_text1">
-		<text>Завтра мы вылетаем. Командование поставило чёткую и опасную задачу: помочь учёным, пострадавшим от нападения злоумышленников. Говорят, там был жестокий бой, семеро бойцов из роты охраны бункера погибли. Эти мрази ударили в самое слабое место: никто не мог предположить, что ренегатам вздумается штурмовать научную базу на озере Янтарь. Какова была их цель? Захват ценного оборудования, припасов, заложников? И главное: откуда в Зоне набралось столько вооруженных боевиков? Начальник охраны базы молодец, сумел организовать оборону, несмотря на то что его бойцов застали врасплох. Среди младших офицеров кто-то пустил байку, что на базе, мол, кто-то стучал, потому и атака получилась неожиданной... Всё может быть. А пока надо доставить учёным строительные материалы для ремонта здания бункера и заграждения - говорят, что ренегаты лупили по базе из РПГ. Главное, чтобы Зона пропустила - туда и обратно. А уж потом на хорошие премиальные да в заслуженном отпуске загуляю как следует! Давно Марине обещал приехать... Главное - вернуться.</text>
+		<text>We fly out tomorrow. Command gave us a clear and dangerous job: help the scientists who were hit by an attack. They say there was a brutal fight, seven men from the bunker's guard company were killed. Those scumbags hit the weakest spot: nobody could have imagined the renegades would decide to storm the science base on Lake Yantar. What were they after? Valuable equipment, supplies, hostages? And the big question: where did the Zone get so many armed fighters? The base security chief did good, he managed to organize a defense even though his men were caught off guard. Some of the junior officers are spreading a story that somebody at the base was a snitch, and that's why the attack came as such a surprise... Could be. For now we have to deliver building materials to the scientists to repair the bunker and the fences - word is the renegades hit the base with RPGs. As long as the Zone lets us through - there and back. And then, with a nice bonus, I'll party hard on my well-earned leave! I promised Marina I'd come visit a long time ago... The main thing is to come back.</text>
 	</string>
 	<string id="surv_ui_btn_back">
-		<text>НАЗАД</text>
+		<text>BACK</text>
 	</string>
 	<string id="surv_ui_btn_next">
-		<text>ДАЛЕЕ</text>
+		<text>NEXT</text>
 	</string>
 	<string id="surv_note_diary1_name">
-		<text>Запись 2</text>
+		<text>Entry 2</text>
 	</string>
 	<string id="surv_note_diary1_text1">
-		<text>Что с нами произошло? Сначала отказали все приборы, затем заглох один движок. Машина шла загруженная до предела, мощности одного двигателя не хватило, и лётчик объявил вынужденную посадку. Штурман молился, чтобы вертолёт не сорвался в штопор... Удар о землю был таким, что нас всех выбросило из кресел и мощно ударило о потолок кабины! Я был в защитном шлеме, и он меня спас, но из ушей пошла кровь... Мы на земле. Затем был короткий разговор с раненым сержантом. Ящик с боеприпасами - его возили на случай ЧП, но чтобы предотвратить воровство, держали запертым на замок. Будь проклят этот замок, ведь внутри единственная вещь, которая может спасти меня - аварийный передатчик! Зона встретила нас жестко - свора слепых псов словно бы ждала того момента, когда с неба свалится обед. Если бы не этот странный незнакомец, то я разделил бы судьбу несчастного Лыкова. Но кто он? Не похож на бандита - их я видел сам, в изоляторе на базе. Говорит о каком-то деле. Что это может быть? Артефакты или нечто подобное? Ох, не нравится мне его мутное "дело"...</text>
+		<text>What happened to us? First all the instruments failed, then one engine died. The bird was loaded to the max, one engine wasn't enough, and the pilot called an emergency landing. The navigator was praying the chopper wouldn't go into a spin... We hit the ground so hard that we were all thrown out of our seats and slammed into the cabin ceiling! I had my helmet on, and it saved me, but my ears were bleeding... We're on the ground. Then there was a short talk with the wounded sergeant. The ammo crate - they carried it for emergencies, but kept it padlocked to prevent theft. Damn that padlock, because inside is the only thing that can save me - the emergency transmitter! The Zone gave us a rough welcome - a pack of blind dogs was waiting like they knew lunch was about to fall out of the sky. If it weren't for that strange stranger, I'd have shared poor Lykov's fate. But who is he? Doesn't look like a bandit - I've seen those myself, in the lockup at the base. He talks about some kind of business. What could it be? Artifacts or something like that? Man, I don't like this shady "business" of his...</text>
 	</string>
 	<string id="surv_note_diary2_name">
-		<text>Запись 3</text>
+		<text>Entry 3</text>
 	</string>
 	<string id="surv_note_diary2_text1">
-		<text>Странный тип продолжает удивлять и пугать. Что он задумал? Использует меня как личного убийцу. Эти мародёры - чем они ему мешают? Таких утырков в Зоне полно, неужели незнакомец задумал бороться здесь за справедливость? Бред. Хотя, учитывая то задание с "отмычкой"... Не хочу делать преждевременных выводов, но если я имею дело с двинутым по фазе, то лучше начать думать головой и брать ситуацию в собственные руки. Но как?</text>
+		<text>The weird guy keeps surprising and scaring me. What's he up to? He's using me as his personal hitman. These marauders - what's he got against them? The Zone is full of lowlifes like that, is the stranger really planning to fight for justice here? Nonsense. Although, considering that job with the "dummy"... I don't want to jump to conclusions, but if I'm dealing with a nutjob, I'd better start using my head and take matters into my own hands. But how?</text>
 	</string>
 	<string id="surv_note_diary3_name">
-		<text>Запись 4</text>
+		<text>Entry 4</text>
 	</string>
 	<string id="surv_note_diary3_text1">
-		<text>Этот незнакомец, оказывается, мстит за убитого брата. Я допускаю, что такое может быть, это Зона, и здесь нет закона. Что же, он вполне соответствует такому образу: хмурый, деловой, не спешит раскрывать свою личность. Видимо, жажда мести ожесточила его. Вот только почему он действует инкогнито? Что мешает ему гнобить этих мародёров вместе со мной, тем более что он много про них знает? Что-то он недоговаривает...</text>
+		<text>Turns out this stranger is avenging his murdered brother. I suppose that could be true, this is the Zone, and there's no law here. Well, he fits the picture: gloomy, all business, in no hurry to reveal who he is. I guess the thirst for revenge has hardened him. But why is he acting incognito? What's stopping him from wiping out these marauders together with me, especially since he knows so much about them? He's not telling me something...</text>
 	</string>
 	<string id="surv_note_diary4_name">
-		<text>Запись 5</text>
+		<text>Entry 5</text>
 	</string>
 	<string id="surv_note_diary4_text1">
-		<text>Незнакомец подставил меня как последнего лоха - сдал в руки главаря Гоги. Как вероломно... Впрочем, я сам виноват: это Зона, здесь нет законов. Сбои дают даже общечеловеческие принципы... И как теперь быть? Надо выбраться из плена любой ценой и отыскать этого урода. Если получится, то под его дудку я точно плясать не стану!</text>
+		<text>The stranger set me up like a total sucker - handed me over to the boss, Gogi. How treacherous... But then, it's my own fault: this is the Zone, there are no laws here. Even basic human decency breaks down here... So what now? I have to break out of captivity at any cost and find that bastard. If I manage it, I'm sure as hell not dancing to his tune anymore!</text>
 	</string>
 	<string id="surv_note_diary5_name">
-		<text>Запись 6</text>
+		<text>Entry 6</text>
 	</string>
 	<string id="surv_note_diary5_text1">
-		<text>Перед смертью незнакомец не успел поделиться со мной нужной информацией... Что теперь мне делать с этим секретным блоком памяти? И кто были эти наёмники, атаковавшие меня у тайника? Всё это подозрительно напоминает происки спецслужб. Выбросить бы эту железяку подальше, но подозреваю, что именно она поможет выйти на тех людей, которые выведут меня отсюда. Главное, чтобы эти люди не пустили мне пулю в лоб. Но я не идиот, чтобы идти с ними на контакт с этим блоком в кармане! Сначала спрячу его в укромном месте, а потом уж использую как козырь в переговорах, хотя... Не даёт покоя мысль: что это был за спутник и чем так ценен этот блок? Не стоит ли вопрос о государственной безопасности? Не наломать бы дров...</text>
+		<text>The stranger died before he could share the information I needed... What do I do now with this secret memory unit? And who were those mercenaries who attacked me at the stash? This all smells suspiciously like secret services. I'd love to throw this piece of junk as far as I can, but I suspect it's exactly what will lead me to the people who can get me out of here. As long as those people don't put a bullet in my head. But I'm not an idiot, I'm not going to meet them with this unit in my pocket! First I'll hide it somewhere safe, and then use it as a bargaining chip, although... I can't shake the thought: what kind of satellite was it, and why is this unit so valuable? Could national security be at stake? I'd better not screw this up...</text>
 	</string>
 	<string id="surv_note_diary6_name">
-		<text>Запись 7</text>
+		<text>Entry 7</text>
 	</string>
 	<string id="surv_note_diary6_text1">
-		<text>Вот и всё, тайна незнакомца раскрыта. Я не сожалею о своём выборе, и единственное, чего хочу - завершить всё, начатое здесь. Когда я только осознал, что нахожусь в Зоне, то возненавидел её, а вместе с ней и свою судьбу - и это было естественно. Теперь же мною руководят спокойствие и уверенность. Накопленный опыт не даст мне погибнуть, а полученные данные позволят попрощаться с этим местом в любой удобный момент. Арриведерчи!</text>
+		<text>That's it, the stranger's secret is out. I don't regret my choice, and the only thing I want is to finish everything I started here. When I first realized I was in the Zone, I hated it, and my fate along with it - and that was only natural. Now calm and confidence guide me. The experience I've gained won't let me die, and the data I've got will let me say goodbye to this place whenever I want. Arrivederci!</text>
 	</string>
 	<string id="surv_ui_notebook">
-		<text>Блокнот</text>
+		<text>Notebook</text>
 	</string>
 	<string id="surv_note_info1_name">
-		<text>Советы по выживанию</text>
+		<text>Survival tips</text>
 	</string>
 	<string id="surv_note_notes_name">
-		<text>Найденные записки</text>
+		<text>Found notes</text>
 	</string>
 	<string id="surv_note_notes_text1">
-		<text>Данные персонажа:</text>
+		<text>Character data:</text>
 	</string>
 	<string id="surv_note_notes_btn_1">
-		<text>1. Хозяин дома</text>
+		<text>1. House owner</text>
 	</string>
 	<string id="surv_note_notes_btn_2">
-		<text>2. Военный пилот</text>
+		<text>2. Military pilot</text>
 	</string>
 	<string id="surv_note_notes_btn_3">
-		<text>3. Ликвидатор</text>
+		<text>3. Liquidator</text>
 	</string>
 	<string id="surv_note_notes_btn_4">
-		<text>4. Прощелыга</text>
+		<text>4. Weasel</text>
 	</string>
 	<string id="surv_note_notes_btn_5">
-		<text>5. Учёный</text>
+		<text>5. Scientist</text>
 	</string>
 	<string id="surv_note_notes_btn_6">
-		<text>6. Завхоз</text>
+		<text>6. Quartermaster</text>
 	</string>
 	<string id="surv_note_notes_btn_7">
-		<text>7. Искатель</text>
+		<text>7. Seeker</text>
 	</string>
 	<string id="surv_note_notes_btn_8">
-		<text>8. Самоубийца</text>
+		<text>8. Suicide</text>
 	</string>
 	<string id="surv_note_notes_btn_9">
-		<text>9. Снайпер</text>
+		<text>9. Sniper</text>
 	</string>
 	<string id="surv_note_start_auto_static">
-		<text>Разделы</text>
+		<text>Sections</text>
 	</string>
 	<string id="surv_note_start_text1">
-		<text>Разделы:</text>
+		<text>Sections:</text>
 	</string>
 	<string id="surv_note_start_btn_1">
-		<text>1. Личные заметки</text>
+		<text>1. Personal notes</text>
 	</string>
 	<string id="surv_note_start_btn_2">
-		<text>2. Найденные записки</text>
+		<text>2. Found notes</text>
 	</string>
 	<string id="surv_note_start_btn_3">
-		<text>3. Советы</text>
+		<text>3. Tips</text>
 	</string>
 	<string id="surv_note_start_btn_4">
-		<text>Тайники</text>
+		<text>Stashes</text>
 	</string>
 	<string id="surv_note_start_btn_exit">
-		<text>ЗАКРЫТЬ</text>
+		<text>CLOSE</text>
 	</string>
 	<string id="surv_ui_found_note">
-		<text>Найденная записка</text>
+		<text>Found note</text>
 	</string>
 	<string id="surv_note_arthunter_note1_name">
-		<text>Дневник искателя 1</text>
+		<text>Seeker's diary 1</text>
 	</string>
 	<string id="surv_note_arthunter_note1_text1">
-		<text>Выгодный контракт привёл меня сюда. К сожалению, меня опередили: клиент прислал сообщение, что где-то здесь уже орудует мой конкурент-искатель артефактов. Очень не хотелось бы встретить его, тем более упустить ценный артефакт, ведь его свойство поистине уникально! На кону такие деньги, каких я не зарабатывал за все годы моего искательского ремесла. Кто же это может быть? Думаю, что Ворон сюда не полезет, он ещё не отошел от ранения. Нюхача вроде посадили в тюрьму, а Шмыгу, по слухам, убили на периметре. Остаётся Шурик из Бердичева. Он ещё зелёный, хотя учил его сам Калган... Не знаю, чего ожидать от этого салабона, но оружие завтра в ходку возьму. А идти недалеко: подходящие условия для возникновения "Трамплина" могут быть только в одном определённом месте. Главное - успеть первым.</text>
+		<text>A lucrative contract brought me here. Unfortunately, someone beat me to it: my client sent word that a rival artifact seeker is already working somewhere around here. I'd really hate to run into him, and even more to lose out on a valuable artifact, because its property is truly unique! There's more money on the line than I've made in all my years in the seeking trade. Who could it be? I don't think Raven would come out here, he's still recovering from his wound. Sniffer got thrown in jail, I hear, and Shmyga, rumor has it, got killed at the perimeter. That leaves Shurik from Berdychiv. He's still green, even though Kalgan himself trained him... I don't know what to expect from that greenhorn, but I'm taking a gun on the run tomorrow. And it's not far to go: the right conditions for a "Springboard" to form can only exist in one particular place. The main thing is to get there first.</text>
 	</string>
 	<string id="surv_note_arthunter_note2_name">
-		<text>Дневник искателя 2</text>
+		<text>Seeker's diary 2</text>
 	</string>
 	<string id="surv_note_arthunter_note2_text1">
-		<text>Дерьмовое место, радиация зашкаливает, вокруг электры... А вот "Трамплина" нет, хотя по всем признакам он обязан быть именно здесь! Неужели этот желтопузый таки опередил меня? Вот жеж сученок... Жить ему осталось недолго, это факт. Главное - выбраться из этого очага целым и невредимым.</text>
+		<text>Shitty place, radiation's off the charts, electros all around... But no "Springboard", even though by all signs it's supposed to be right here! Did that yellow-bellied punk beat me to it after all? That little son of a bitch... He doesn't have long to live, that's a fact. The main thing is to get out of this hotspot in one piece.</text>
 	</string>
 	<string id="surv_note_arthunter_note3_name">
-		<text>Записка искателя-новичка</text>
+		<text>Rookie seeker's note</text>
 	</string>
 	<string id="surv_note_arthunter_note3_text1">
-		<text>Два дня наблюдал за этим мужиком. Видно, что опытный искатель. Надо ни в коем случае не показываться ему на глаза. Он и опытнее, и сильнее меня, к тому же здесь Зона, а у него есть оружие... Но моим оружием станут хитрость и терпение. Судя по всему, мой конкурент вчера не добился успеха и завтра снова полезет под ту опору ЛЭП, чтобы найти "Трамплин", но почему-то он не заметил того, что все вышки, кроме этой, подключены к трансформатору у деревни, а к этой провода оборваны... В том трансформаторе образовалась мощная аномалия, и я полагаю, что именно её энергия способна породить "Трамплин", но для этого её надо перенаправить, включив рубильник. Что ж, я подожду.</text>
+		<text>I've been watching this guy for two days. You can tell he's an experienced seeker. I can't let him see me, no matter what. He's more experienced and stronger than me, plus this is the Zone, and he's got a gun... But cunning and patience will be my weapons. Looks like my rival had no luck yesterday and will climb under that power line tower again tomorrow to find the "Springboard", but for some reason he hasn't noticed that every tower except this one is hooked up to the transformer by the village, and this one's wires are cut... A powerful anomaly has formed in that transformer, and I figure its energy is exactly what can create a "Springboard", but for that it has to be redirected by throwing the switch. Well, I'll wait.</text>
 	</string>
 	<string id="surv_note_deadman_note1_name">
-		<text>Запись бывшего хозяина 1</text>
+		<text>Former owner's note 1</text>
 	</string>
 	<string id="surv_note_deadman_note1_text1">
-		<text>Мы приехали сюда с женой в начале осени. Я твёрдо решил отыскать этот Артефакт, и я найду его, а пока что надо обустроить себе убежище. Старый дом в окрестностях Грачей - кому он принадлежал? Судя по обстановке, здесь жил деревенский плотник или столяр, но почему отдельно от людей? Мутный, видимо, он был тип... Впрочем, здесь мы нашли почти всё необходимое для выживания, а если чего-то не хватит - позаимствую у мародёров. Завтра я планирую обследовать одно из мест вероятного нахождения Артефакта - саму деревню. Жиган уверял, что подстреленный мародёр долго возился в одном из подвальчиков - я проверю эту информацию.</text>
+		<text>My wife and I came here at the beginning of fall. I've firmly decided to find this Artifact, and I will find it, but for now I need to set up a shelter. An old house on the outskirts of Grachi - who did it belong to? Judging by the furnishings, a village carpenter or joiner lived here, but why apart from everyone else? Must have been a shady type... Anyway, we found almost everything we need to survive here, and if anything's missing - I'll borrow it from the marauders. Tomorrow I plan to search one of the places where the Artifact is likely to be - the village itself. Hotshot swore that a marauder he shot had spent a long time fiddling around in one of the cellars - I'll check that out.</text>
 	</string>
 	<string id="surv_note_deadman_note2_name">
-		<text>Запись бывшего хозяина 2</text>
+		<text>Former owner's note 2</text>
 	</string>
 	<string id="surv_note_deadman_note2_text1">
-		<text>Светлану оставил под охраной Мухтара, а сам пошел обыскивать деревню. В погребке дома действительно обнаружился схрон, но кто-то уже в нём похозяйничал! Оставил только разную ерунду, артефактом здесь и не пахнет... Вылезая на поверхность, я краем глаза заметил какой-то полупрозрачный силуэт, юркнувший за угол. Полтергейст! Кажется, я понял: это его работа. Нужно догнать мерзавца и нашинковать маслинами, но сначала выведать местоположение его логова. Там, скорее всего, и будет находиться мой Артефакт.</text>
+		<text>I left Svetlana with Mukhtar to guard her and went to search the village. There really was a stash in the cellar of the house, but somebody had already helped themselves! They left only all kinds of junk, no sign of an artifact here at all... As I was climbing back up, I caught a glimpse of some translucent silhouette darting around the corner. A poltergeist! I think I get it now: this is its doing. I have to catch the bastard and fill it full of lead, but first find out where its lair is. That's most likely where my Artifact will be.</text>
 	</string>
 	<string id="surv_note_deadman_note3_name">
-		<text>Запись бывшего хозяина 3</text>
+		<text>Former owner's note 3</text>
 	</string>
 	<string id="surv_note_deadman_note3_text1">
-		<text>Обшарил всё логово полтергейста, но так ничего и не нашел. А может... Это обман? Кто-то специально пустил меня по ложному следу? Нет, я не отдам никому мой Артефакт, мою прелесть... Ещё раз как следует всё осмотрел и обнаружил на пыльном полу следы ботинок, явно не моих: кто-то снова меня опередил - так и есть, они всегда на шаг впереди. Ничего, я не сдамся. Так, вроде следы ведут к дороге, а она - к старому кладбищу. Направлюсь туда.</text>
+		<text>I searched the poltergeist's whole lair and found nothing. Or maybe... It's a trick? Did somebody deliberately put me on a false trail? No, I won't give my Artifact to anyone, my precious... I took another good look around and found boot prints on the dusty floor, definitely not mine: somebody beat me to it again - just as I thought, they're always one step ahead. That's fine, I won't give up. Okay, the tracks seem to lead to the road, and the road leads to the old cemetery. I'll head there.</text>
 	</string>
 	<string id="surv_note_deadman_note4_name">
-		<text>Запись бывшего хозяина 4</text>
+		<text>Former owner's note 4</text>
 	</string>
 	<string id="surv_note_deadman_note4_text1">
-		<text>И здесь ничего - это уже начинает напрягать! Нет, Жиган не мог обмануть меня, ему незачем было делать это: на смертном одре лгать бессмысленно. Тем не менее тайник в могиле пуст, а рядом снова чужие следы, но куда они ведут - неясно. Вдали слышится стон... Мародёры такой фигнёй не занимаются! Ладно, пойду проверю. Звук идёт откуда-то с запада.</text>
+		<text>Nothing here either - this is starting to get on my nerves! No, Hotshot couldn't have lied to me, he had no reason to: there's no point lying on your deathbed. And yet the cache in the grave is empty, and there are someone else's tracks next to it again, but where they lead is unclear. I can hear moaning in the distance... Marauders don't do that kind of crap! Fine, I'll go check it out. The sound is coming from somewhere to the west.</text>
 	</string>
 	<string id="surv_note_deadman_note5_name">
-		<text>Запись бывшего хозяина 5</text>
+		<text>Former owner's note 5</text>
 	</string>
 	<string id="surv_note_deadman_note5_text1">
-		<text>Вот так находка: чьи-то кости на склоне обрыва. Очевидно, этот бродяга ночью плёлся по краю, свалился и сломал себе шею. Неужели это тот самый шустрый тип, который увёл у меня мой Артефакт, мою прелесть? Если так, то поделом! Но где же вещи этого прощелыги? Рюкзак, валяющийся рядом, пуст. И... снова следы. Те самые! Нет, это уже не смешно! Пошарив как следует в траве, я нашел ржавый ключ с тремя бороздками. Где-то я уже видел замок с похожими царапинами...</text>
+		<text>Now that's a find: somebody's bones on the slope of the cliff. Obviously this drifter was stumbling along the edge at night, fell and broke his neck. Could this be that slippery guy who stole my Artifact, my precious? If so, he had it coming! But where are this weasel's things? The backpack lying nearby is empty. And... tracks again. The same ones! No, this isn't funny anymore! After a good search through the grass, I found a rusty key with three notches. I've seen a lock with scratches like that somewhere before...</text>
 	</string>
 	<string id="surv_note_deadman_note6_name">
-		<text>Запись бывшего хозяина 6</text>
+		<text>Former owner's note 6</text>
 	</string>
 	<string id="surv_note_deadman_note6_text1">
-		<text>Дверь открыта, и вот он передо мной - мой Артефакт, моя прелесть! Но что это? Я слышу голос... Он говорит со мной?! Это наваждение. Нет! Это же он, мой Артефакт, за которым я шел так долго, который видел во сне! Если он говорит, не надо закрывать уши, надо слушать! Его кристальный голос звучит в моей голове, он что-то просит... "Убей её... Убей свою жену." Что ж, никуда не денешься - я сделал это быстро, подошел сзади и ножом по горлу... Вернулся в подвал и снова услышал Его голос: "Вверх... Взгляни вверх." Что там, мой хороший, что вверху, под потолком? Веревка? Я понял тебя. Хорошо, пусть будет так. Аминь...</text>
+		<text>The door is open, and there it is in front of me - my Artifact, my precious! But what's this? I hear a voice... Is it talking to me?! It's a delusion. No! It's him, my Artifact, the one I've been after for so long, the one I saw in my dreams! If he speaks, I mustn't cover my ears, I must listen! His crystal voice rings in my head, he's asking for something... "Kill her... Kill your wife." Well, there's no getting around it - I did it quick, came up from behind and slit her throat... I went back to the basement and heard His voice again: "Up... Look up." What's up there, my dear, what's up there under the ceiling? A rope? I understand you. All right, so be it. Amen...</text>
 	</string>
 	<string id="surv_note_likvidator_note1_name">
-		<text>Запись ликвидатора 1 (1987 г.)</text>
+		<text>Liquidator's note 1 (1987)</text>
 	</string>
 	<string id="surv_note_likvidator_note1_text1">
-		<text>После отсидки три месяца отработал на автобазе, как вдруг направили в Зону. Вместе с такими же бродягами буду ликвидировать радиационное заражение, очищать площади, короче, разгребать всё это дерьмо. Хорошо хоть заплатить обещали. Третьего дня нас доставили в ту заброшенную деревеньку на окраине и дали задание снести несколько домов, которые сильно фонили. Я ковырялся в развалинах, как вдруг среди кирпичей заметил ящичек. Поднял, открыл - там было полно золотых червонцев! Клад... Теперь главное - утаить находку от бригадира. Перепрячу золото в более надёжном месте и вернусь за ним позже.</text>
+		<text>After doing my time, I worked three months at a motor depot, and then all of a sudden they sent me to the Zone. Along with other drifters like me, I'll be cleaning up radioactive contamination, decontaminating areas, basically shoveling all this shit. At least they promised to pay. Two days ago they brought us to that abandoned village on the outskirts and told us to tear down a few houses that were giving off a lot of radiation. I was digging around in the rubble when I spotted a little box among the bricks. Picked it up, opened it - it was full of gold chervonets coins! Treasure... Now the main thing is to hide the find from the foreman. I'll stash the gold somewhere safer and come back for it later.</text>
 	</string>
 	<string id="surv_note_likvidator_note2_name">
-		<text>Запись ликвидатора 2 (1987 г.)</text>
+		<text>Liquidator's note 2 (1987)</text>
 	</string>
 	<string id="surv_note_likvidator_note2_text1">
-		<text>Похоже, бригадир что-то подозревает. Стал чаще меня проверять, докапывается по мелочам, а вчера заставил вывернуть карманы. Кто-то настучал на меня, но кто? Не имеет значения. Вечером стало известно, что меня хотят снять с объекта и перебросить на рембазу, что западнее деревни. Делайте что хотите, но золота не найдете - ещё утром спрятал в своём КамАЗе, а по прибытии на рембазу перепрячу ещё надёжнее - на крыше, в одном раструбе... Если получится выбраться из Зоны не с пустыми руками - тогда заживу...</text>
+		<text>Looks like the foreman suspects something. He's been checking on me more often, nitpicking over every little thing, and yesterday he made me turn out my pockets. Somebody ratted on me, but who? Doesn't matter. In the evening I found out they want to pull me off the site and transfer me to the repair depot west of the village. Do what you want, but you won't find the gold - this morning I hid it in my KamAZ, and when I get to the repair depot I'll hide it even better - on the roof, in one of the vent pipes... If I manage to get out of the Zone with my pockets full - then I'll live it up...</text>
 	</string>
 	<string id="surv_note_likvidator_note3_name">
-		<text>Запись ликвидатора 3 (1987 г.)</text>
+		<text>Liquidator's note 3 (1987)</text>
 	</string>
 	<string id="surv_note_likvidator_note3_text1">
-		<text>Они меня раскрыли! Сегодня утром выхожу из бытовки и вижу бригадира и двух милиционеров, направляющихся прямо ко мне. Решил не сдаваться просто так, схватил ключи, запрыгнул в родной КамАЗ и дал дёру. Куда? Хрен его знает... Уже в пути сообразил, что в кузове полно бочек с радиоактивным веществом - чистейший яд. Куда его деть, ведь лишний груз? Скину в озерцо, что к северу от деревни, чтоб концы в воду. А потом - за периметр, а там будь что будет.</text>
+		<text>They found me out! This morning I walked out of the trailer and saw the foreman and two militiamen heading straight for me. I decided not to give up that easy, grabbed the keys, jumped into my good old KamAZ and took off. Where to? Hell if I know... On the way I realized the truck bed is full of barrels of radioactive stuff - pure poison. What do I do with it, it's just dead weight? I'll dump it in the little lake north of the village, so no one finds a trace. And then - beyond the perimeter, and come what may.</text>
 	</string>
 	<string id="surv_note_lostsold_note1_name">
-		<text>Запись пилота 1</text>
+		<text>Pilot's note 1</text>
 	</string>
 	<string id="surv_note_lostsold_note1_text1">
-		<text>Теперь, когда я уже несколько часов провёл в Зоне, я, кажется, понял причину аварии нашего Ми-24: это была аномалия, действующая на психику. В визуальном плане всё было чисто, погода хорошая, видимость под сто. Встроенный детектор ничего не показал, однако, когда мы немного снизились над этим холмом, то стрелок закричал и потерял сознание. У меня потемнело в глазах, сильно заболела голова, и через пару секунд я тоже отключился... Очнулся уже на земле, стрелок-радист был мёртв. Почему не погиб я? Вертолёт повреждён, на горизонте появились какие-то мутанты, и я решил бежать. Но куда? Помню, что на подлёте мы поймали какой-то зацикленный сигнал из этого района, координаты мною записаны. Проверю это место, возможно, выйду к своим.</text>
+		<text>Now that I've spent a few hours in the Zone, I think I understand what caused our Mi-24 to crash: it was an anomaly that affects the mind. Visually everything was clear, good weather, visibility near a hundred percent. The onboard detector showed nothing, but when we dropped a little lower over this hill, the gunner screamed and passed out. My vision went dark, I got a splitting headache, and a couple of seconds later I blacked out too... I came to on the ground, the gunner-radio operator was dead. Why didn't I die? The chopper's damaged, some mutants showed up on the horizon, and I decided to run. But where? I remember that on approach we picked up some looped signal from this area, I wrote down the coordinates. I'll check that place out, maybe I'll find our guys.</text>
 	</string>
 	<string id="surv_note_lostsold_note2_name">
-		<text>Запись пилота 2</text>
+		<text>Pilot's note 2</text>
 	</string>
 	<string id="surv_note_lostsold_note2_text1">
-		<text>Источником сигнала оказалась старая рация, принадлежавшая погибшим военным, воспользоваться ею уже не получится. Кругом такая дичь, что страх берёт, нужно отыскать временное убежище, и поскорее. Странное дело: когда я возился с радио, то за спиной кто-то отчётливо кашлянул. Я обернулся, но никого не было. Глюки, однако... Ладно, вроде с верхотуры было видно какую-то деревню, следует наведаться туда. Если забаррикадироваться в одном из домов, то можно будет продержаться до прихода своих. Аварийный маячок в нашем вертолёте работает.</text>
+		<text>The signal turned out to be coming from an old radio that belonged to some dead soldiers, there's no way to use it now. It's so wild around here it's scary, I need to find a temporary shelter, and fast. Weird thing: while I was messing with the radio, somebody clearly coughed behind me. I turned around, but there was nobody there. Hallucinations, I guess... Okay, from up high I think I saw some village, I should head there. If I barricade myself in one of the houses, I can hold out until our guys come. The emergency beacon in our chopper is working.</text>
 	</string>
 	<string id="surv_note_lostsold_note3_name">
-		<text>Запись пилота 3</text>
+		<text>Pilot's note 3</text>
 	</string>
 	<string id="surv_note_lostsold_note3_text1">
-		<text>Кругом бродят мутанты, изредка попадаются патрули каких-то уродов, которые стреляют без предупреждения. Короче, полная задница. Запёрся в этом доме, но... Этот голос. Он начал преследовать меня! Вроде бы кто-то тихо просит о чём-то (не могу расслышать). Сначала я думал, что это глюки, пил лекарства, но теперь... Неужели я схожу с ума? Вечером мне удалось увидеть того, кто меня преследует: это был маленький человек, ростом чуть выше метра, словно ребёнок. Откуда здесь он? В общем, надо сваливать из этой деревни. Присмотрел я ещё одно место неподалёку, утром направлюсь туда.</text>
+		<text>Mutants are roaming all around, and every now and then I run into patrols of some freaks who shoot without warning. Basically, I'm totally screwed. I locked myself in this house, but... That voice. It's started following me! It sounds like someone quietly asking for something (I can't make it out). At first I thought it was hallucinations, took my meds, but now... Am I going crazy? In the evening I managed to see the one who's following me: it was a little man, just over a meter tall, like a child. Where did he come from? Anyway, I have to get out of this village. I've spotted another place nearby, I'll head there in the morning.</text>
 	</string>
 	<string id="surv_note_lostsold_note4_name">
-		<text>Запись пилота 4</text>
+		<text>Pilot's note 4</text>
 	</string>
 	<string id="surv_note_lostsold_note4_text1">
-		<text>Этот дом у ремонтной базы вполне сгодится - место защищённое и от выброса можно укрыться. Однако снова этот голос! Сегодня он меня вывел из себя, и я открыл огонь по маленькой тени, копошащейся в углу - безрезультатно. Чуть позже я расслышал тихий, но отчётливый смех и снова просьбу... Он просил послушать его... Я вслух ответил ему "Говори громче". После этого он зашептал более отчётливо: "Я хочу помочь, - говорил он, - покажу тебе выход отсюда! Пойди на холм за рембазой, там будет секретный проход, и ты..." Голос стих. Что там будет, на холме? Впрочем, что-то подсказывает мне, что надо пойти и проверить это место.</text>
+		<text>This house by the repair depot will do just fine - the place is protected and you can take cover from an emission. But that voice again! Today it drove me nuts, and I opened fire on a little shadow scurrying around in the corner - no use. A bit later I heard quiet but clear laughter and that request again... He asked me to listen to him... I answered out loud, "Speak up". After that he whispered more clearly: "I want to help," he said, "I'll show you the way out of here! Go to the hill behind the repair depot, there will be a secret passage, and you..." The voice faded. What will be there, on the hill? Anyway, something tells me I should go and check that place out.</text>
 	</string>
 	<string id="surv_note_narkoman_note1_name">
-		<text>Запись учёного 1</text>
+		<text>Scientist's note 1</text>
 	</string>
 	<string id="surv_note_narkoman_note1_text1">
-		<text>Проклятый Fomes fomentarius! Разве такого результата я добивался? Надо срочно всё пересчитать. А формулу реагента Х-222 придётся дорабатывать. И всё же обидно: сколько времени и расчётов коту под хвост... Нет, надо попробовать в последний раз и увеличить концентрацию втрое! Будь что будет.</text>
+		<text>Damn Fomes fomentarius! Is that the result I was after? I need to recalculate everything right away. And the formula for reagent X-222 will have to be reworked. Still, it's frustrating: so much time and so many calculations down the drain... No, I have to try one last time and triple the concentration! Come what may.</text>
 	</string>
 	<string id="surv_note_narkoman_note2_name">
-		<text>Запись учёного 2</text>
+		<text>Scientist's note 2</text>
 	</string>
 	<string id="surv_note_narkoman_note2_text1">
-		<text>Я на месте, и всё необходимое оборудование со мной. Глухомань жуткая, но чем не пожертвуешь ради науки? Зато происки соперников не помешают мне завершить свои исследования! Теперь они переходят в фазу полевых испытаний. С точки зрения любого уважающего себя биохимика, состав X-222 не может проявить весь спектр свойств в лабораторных условиях. Завтра приступлю к проведению цепи реакций. Однако придётся обезопасить себя... Что-нибудь придумаю. Если получится испытать изобретённый мной реагент в условиях повышенной радиоактивности непосредственно на живом существе, то это будет большой удачей. Место для проведения опыта я уже присмотрел.</text>
+		<text>I'm on site, and I've got all the necessary equipment with me. It's the middle of nowhere, but what wouldn't you sacrifice for science? On the other hand, my rivals' scheming won't keep me from finishing my research! Now it's moving into the field testing phase. From the standpoint of any self-respecting biochemist, compound X-222 can't show its full range of properties in a lab. Tomorrow I'll start running a chain of reactions. But I'll have to protect myself... I'll think of something. If I manage to test the reagent I invented under high radioactivity directly on a living organism, that will be a great success. I've already picked out a spot for the experiment.</text>
 	</string>
 	<string id="surv_note_narkoman_note3_name">
-		<text>Запись учёного 3</text>
+		<text>Scientist's note 3</text>
 	</string>
 	<string id="surv_note_narkoman_note3_text1">
-		<text>Вместо запланированной реакции подопытные Fomes fomentarius стали вдруг интенсивно выделять неизвестное едкое вещество зеленоватого цвета. Очень странно... Я переключил прибор на другой диапазон и снова нанёс на образец порцию Х-222, как вдруг раздалось шипение, гриб вздулся и лопнул, осыпав меня едкой зеленоватой начинкой. Хорошо, что я был в защитном комбинезоне. Видимо, здешний сорт трутовиков не подходит для моих опытов. Не беда, есть у меня на примете ещё одно местечко, там и продолжу. Ещё одно наблюдение: облучать грибы лучше в ночное время, так как процессы метаболизма в это время замедлены.</text>
+		<text>Instead of the planned reaction, the Fomes fomentarius samples suddenly began intensively secreting an unknown caustic greenish substance. Very strange... I switched the device to another range and applied another dose of X-222 to the sample, when suddenly there was a hiss, the fungus swelled up and burst, showering me with caustic greenish goo. Good thing I was wearing a protective suit. Apparently the local variety of tinder fungus isn't suitable for my experiments. No problem, I've got another little spot in mind, I'll continue there. One more observation: it's better to irradiate the fungi at night, since their metabolic processes slow down then.</text>
 	</string>
 	<string id="surv_note_narkoman_note4_name">
-		<text>Запись учёного 4</text>
+		<text>Scientist's note 4</text>
 	</string>
 	<string id="surv_note_narkoman_note4_text1">
-		<text>Здесь реакция грибов на реагент была немного лучше. По крайней мере, кислотой в меня никто не плевал. Однако когда я перевёл прибор на другой диапазон интенсивности, то клеточные структуры почему-то стали быстро разрушаться. Что-то я делаю не так, но что? Идея! Надо попробовать перенастроить излучающий прибор, но где взять детали? У меня в убежище был сканер артефактов, можно разобрать его. Штука вроде дорогая, но чего не сделаешь на благо науки, верно? Вернусь в дом, переделаю прибор и начну завтра с чистого листа. Главное - не забыть код от сейфа со сканером: 2847751.</text>
+		<text>Here the fungi reacted to the reagent a bit better. At least nobody spat acid at me. But when I switched the device to another intensity range, the cell structures for some reason began to break down rapidly. I'm doing something wrong, but what? I've got it! I should try retuning the emitter, but where do I get the parts? I had an artifact scanner back at the shelter, I can take it apart. It's an expensive thing, I think, but what wouldn't you do for science, right? I'll go back to the house, rebuild the device and start fresh tomorrow. The main thing is not to forget the code to the safe with the scanner: 2847751.</text>
 	</string>
 	<string id="surv_note_personal_dog_note1_name">
-		<text>Запись Прощелыги 1</text>
+		<text>Weasel's note 1</text>
 	</string>
 	<string id="surv_note_personal_dog_note1_text1">
-		<text>Эта деревенька не выглядит опасным местом. Но чутьё не позволило мне сразу же приступить к исследованию, и я решил немного понаблюдать за ней в бинокль. Через некоторое время заметил группу вооруженных людей, обосновавшихся в одном из домов. Судя по одежде и снаряжению, это не Долг и не Свобода, скорее какая-то бандитская шайка. Вскоре они ушли из деревни. Что же, баба с возу - кобыла в курсе дела... Я зарядил свой модифицированный детектор и подготовил снаряжение, теперь можно приступать к поискам. Если верить Осведомителю, то "Чёрную дыру" видели в последний раз именно здесь. Главное, чтобы никто не помешал мне.</text>
+		<text>This little village doesn't look like a dangerous place. But my gut wouldn't let me start exploring right away, so I decided to watch it through binoculars for a while. After some time I spotted a group of armed men who had settled into one of the houses. Judging by their clothes and gear, they're not Duty and not Freedom, more like some bandit gang. Soon they left the village. Well, good riddance... I charged my modified detector and got my gear ready, now I can start searching. If the Informant is to be believed, the "Black Hole" was last seen right here. The main thing is that nobody gets in my way.</text>
 	</string>
 	<string id="surv_note_personal_dog_note2_name">
-		<text>Запись Прощелыги 2</text>
+		<text>Weasel's note 2</text>
 	</string>
 	<string id="surv_note_personal_dog_note2_text1">
-		<text>"Чёрную дыру" я нашел, но она образовалась в очень неудобном месте: за решеткой в обваленном туннеле. Решетка старая, капитальная, пробовал выбить её, но ничего не вышло. Что же делать? У меня появилась идея: использовать какой-то инструмент. Судя по карте, неподалёку располагается рембаза, где когда-то чинили технику. Возможно, там найдётся что-то вроде напильника или ножовки. Работа предстоит трудная, но оно того стоит. Уникальная способность, которую даст мне "Чёрная дыра", сделает меня сильнее и опаснее.</text>
+		<text>I found the "Black Hole", but it formed in a really inconvenient spot: behind a grate in a collapsed tunnel. The grate is old and solid, I tried to knock it out, but no luck. What do I do? I've got an idea: use some kind of tool. According to the map, there's a repair depot nearby where they used to fix vehicles. Maybe I'll find something like a file or a hacksaw there. It'll be hard work, but it's worth it. The unique ability the "Black Hole" will give me will make me stronger and more dangerous.</text>
 	</string>
 	<string id="surv_note_sniper_note1_name">
-		<text>Послание от Борзого</text>
+		<text>Message from Brash</text>
 	</string>
 	<string id="surv_note_sniper_note1_text1">
-		<text>Молись, Сиплый, потому что я приду за тобой. Думал, что если загнал меня в могилу, то и концы в воду? Как бы не так. Жить тебе осталось два-три дня. Мне плевать, чем ты будешь заниматься в это время - станешь раздавать долги, нажрёшься, как свинья, или залезешь в какую-нибудь нору - всё равно моя пуля найдёт тебя. Приятелю своему, Хмырю, что у Грачей ошивается, передай, что он следующий. Аминь.</text>
+		<text>Pray, Raspy, because I'm coming for you. Thought that if you put me in the grave, nobody would ever find out? Think again. You've got two or three days to live. I don't care what you do in that time - pay off your debts, get drunk as a pig or crawl into some hole - my bullet will find you anyway. Tell your buddy Creep, the one hanging around Grachi, that he's next. Amen.</text>
 	</string>
 	<string id="surv_note_sniper_note2_name">
-		<text>Малява от Сиплого Хмырю</text>
+		<text>Kite from Raspy to Creep</text>
 	</string>
 	<string id="surv_note_sniper_note2_text1">
-		<text>Вечер в хату, ментов на вату. Пацаны с рембазы мне сказали, что типа видели на днях того чела по кличке Борзой, которого мы с тобой в овраге за деревней слили. Бакланят, что, мол, выжил и всё такое. Ты, кароче, не ссы, а пойди и разведай, чё по чём: то ли мы того пидора не добили тогда, то ли это просто похожий хер там ошивается. Как узнаешь, гони маляву. Сам я буду в леске, что у Чёрного оврага. Пакедава.</text>
+		<text>Yo, what's good, fuck the cops. The boys from the repair depot told me they, like, saw that dude called Brash the other day, the one you and me wasted in the ravine behind the village. They're runnin' their mouths that he survived and all that. So, like, don't piss yourself, just go and find out what's what: either we didn't finish that faggot off back then, or it's just some dickhead who looks like him hangin' around. Once you find out, send me a kite. I'll be in the woods by the Black Ravine. Peace out.</text>
 	</string>
 	<string id="surv_note_suicider_note1_name">
-		<text>Запись самоубийцы 1 (1986 г.)</text>
+		<text>Suicide's note 1 (1986)</text>
 	</string>
 	<string id="surv_note_suicider_note1_text1">
-		<text>Как же хорошо весной в нашей деревне! Земля просыпается после зимы... Славно, что удалось выбраться на природу после изнурительной работы на атомной станции. Жаль только, что Грачи постепенно приходят в упадок: деревня вымирает, остались одни старики. Родительский дом покосился и требует ремонта. Надо будет поговорить с ребятами из стройтреста, может, помогут... Первую ночь я спал как младенец: свежий деревенский воздух успокоил нервы. Утром обнаружил на крыльце записку: кто-то просит, чтобы я подошел вечером к развилке, что за магазином. Странное послание. Парни из соседней деревни? Возьму на всякий случай с собой отцовскую двустволку, хоть в воздух пальну, если что. Дикие места, однако!</text>
+		<text>Spring is so lovely in our village! The earth is waking up after winter... It's great that I managed to get out into nature after the exhausting work at the nuclear plant. Too bad Grachi is slowly falling apart: the village is dying out, only old folks are left. My parents' house is sagging and needs repairs. I should talk to the guys from the construction trust, maybe they'll help... The first night I slept like a baby: the fresh country air calmed my nerves. In the morning I found a note on the porch: someone is asking me to come to the fork in the road behind the store in the evening. Strange message. Guys from the neighboring village? Just in case, I'll take my father's double-barrel with me, I can at least fire into the air if anything happens. It's wild country out here, after all!</text>
 	</string>
 	<string id="surv_note_suicider_note2_name">
-		<text>Запись самоубийцы 2 (1986 г.)</text>
+		<text>Suicide's note 2 (1986)</text>
 	</string>
 	<string id="surv_note_suicider_note2_text1">
-		<text>У магазина никого не оказалось, а сам он был закрыт. Я уж думал, что это детвора надо мной подшутила, и собрался домой, но вдруг откуда-то сверху к моим ногам шлёпнулся небольшой камень, завёрнутый в записку. В ней было нечто очень странное: "Уходи со станции, иначе будет большая беда" - вот так номер! Откуда местные узнали, что я работаю на ЧАЭС, да и кому это здесь вообще мешает? Завистники? Но ведь не купаюсь я в золоте, зарплата небольшая, на автомобиль коплю уже пять лет и всё скопить не могу... И какая там может быть беда, ведь наша станция новая, современная, оборудование надёжное. Бред какой-то! Ладно, спишу всё на шуточки каких-то чудаков и не стану морочить себе голову. Пойду прогуляюсь к своему любимому месту, что за деревней, посижу в тени под дубом и поразмыслю о том о сём.</text>
+		<text>There was nobody at the store, and it was closed. I thought it was just kids playing a joke on me and was about to head home, when suddenly a small stone wrapped in a note plopped down at my feet from somewhere above. It said something very strange: "Leave the plant, or there will be a great disaster" - how about that! How did the locals find out I work at the ChNPP, and who around here would even care? Envious people? But I'm not exactly rolling in money, my salary is small, I've been saving for a car for five years and still can't save enough... And what kind of disaster could there be, our plant is new and modern, the equipment is reliable. What nonsense! Fine, I'll chalk it all up to some weirdos' jokes and won't worry about it. I'll take a walk to my favorite spot behind the village, sit in the shade under the oak and think about this and that.</text>
 	</string>
 	<string id="surv_note_suicider_note3_name">
-		<text>Запись самоубийцы 3 (1986 г.)</text>
+		<text>Suicide's note 3 (1986)</text>
 	</string>
 	<string id="surv_note_suicider_note3_text1">
-		<text>Проснулся в три часа ночи от далёкого грохота. Взглянул в окно, на горизонте увидел зарево. Сразу понял, что это на станции. В чём был, вскочил на мотоцикл и через час был уже на ЧАЭС - но поздно... Там уже были пожарные, всё оцеплено. Это катастрофа. Опытным глазом энергетика я сразу понял, что взорвался реактор. Причина может быть только одна: из-за моих экспериментов с оборудованием, скорее всего, накрылись насосы охладительного контура. Это всё - из-за меня? Нет! Я не выдержу этого. Вернулся в деревню, теперь вот сижу один в тёмной избе и смотрю в окно. Что ж, это фиаско. Зачем мучиться, лучше быстро и сразу. Яд, которым я травил волков, возьму в кладовке, ключ от отчего дома выброшу в поле, где камни уложены кругом... Прощайте и простите.</text>
+		<text>I woke up at three in the morning to a distant rumble. Looked out the window and saw a glow on the horizon. I knew right away it was at the plant. I jumped on my motorcycle in whatever I had on, and an hour later I was at the ChNPP - but too late... The firefighters were already there, everything was cordoned off. It's a catastrophe. With a power engineer's trained eye, I realized right away that the reactor had exploded. There can be only one reason: because of my experiments with the equipment, the cooling circuit pumps most likely failed. All this - because of me? No! I can't bear this. I came back to the village, and now I'm sitting alone in a dark cottage staring out the window. Well, it's a fiasco. Why suffer, better quick and all at once. I'll take the poison I used on the wolves from the pantry, and throw the key to my father's house into the field where the stones are laid in a circle... Farewell, and forgive me.</text>
 	</string>
 	<string id="surv_note_suicider_note4_name">
-		<text>Запись самоубийцы 4 (1986 г.)</text>
+		<text>Suicide's note 4 (1986)</text>
 	</string>
 	<string id="surv_note_suicider_note4_text1">
-		<text>Очнулся в каком-то странном месте... Дом на островке среди озера. Яд не подействовал? Этого не может быть. Я лежал на кровати и не мог пошевелиться, меня сковала какая-то неведомая сила. Вдруг в дверь вошел ОН. Как-то сразу мне стало ясно, что это мой хозяин, Армадеус. Хозяин подошел и прикоснулся ко мне пальцем - и силы вернулись. Я встал и тут же упал на колени перед своим спасителем, однако он велел мне подняться. Его приказ был таков: я должен буду жить здесь и следить за порядком. Искупить свой грех, свою вину за эту аварию я могу, только охраняя это место на протяжении 50 лет. "Тебе не понадобятся ни вода, ни пища, твоё тело станет меньше, но сильнее" - сказал Армадеус. Он также добавил, что моей пищей станут умы других людей. Это интересно! Что ж, я готов служить тебе, хозяин.</text>
+		<text>I came to in some strange place... A house on an islet in the middle of a lake. The poison didn't work? That's impossible. I was lying on a bed and couldn't move, some unknown force held me down. Suddenly HE walked in through the door. Somehow it became clear to me at once that he was my master, Armadeus. The master came up and touched me with his finger - and my strength returned. I got up and immediately fell to my knees before my savior, but he ordered me to rise. His order was this: I must live here and keep order. I can only atone for my sin, my guilt for this disaster, by guarding this place for 50 years. "You will need neither water nor food, your body will become smaller, but stronger," said Armadeus. He also added that the minds of other people would become my food. How interesting! Well, I am ready to serve you, master.</text>
 	</string>
 	<string id="surv_note_zavhoz_note_name">
-		<text>Запись мародёра-завхоза</text>
+		<text>Marauder quartermaster's note</text>
 	</string>
 	<string id="surv_note_zavhoz_note_text1">
-		<text>Пахан сказал приныкать общак как следует. Ну чё, подрихтовал я ржавый "запор" и отвёз добро народное в укромное место. Местечко хитрое: лох не пройдёт, мент не пролезет! Хреново, что пришлось левого чела с собой брать: сейф тяжёлый был. Ну да хрен с ним, позже солью его по-тихому.</text>
+		<text>The Boss said to stash the common fund real good. So I fixed up the rusty "Zaporozhets" and drove the people's treasure off to a hidey-hole. Real tricky spot: no sucker gets through, no cop squeezes in! Sucks that I had to take some random dude with me: the safe was heavy. Whatever, I'll waste him quietly later.</text>
 	</string>
 </string_table>
