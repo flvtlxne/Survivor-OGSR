@@ -24,7 +24,7 @@ Survivor OGSR
 <span style="color: #f0a25b;">**Original mod**</span> · *Survivor. Escape from the Zone* 1.2.2  
 <span style="color: #f0a25b;">**Port**</span> · flvtlxne  
 <span style="color: #f0a25b;">**Engine**</span> · OGSR Engine  
-<span style="color: #f0a25b;">**Language**</span> · English, Russian (voice acting in Russian only)
+<span style="color: #f0a25b;">**Language**</span> · English, Russian, Ukrainian (voice acting in Russian only)
 
 A military engineer ends up in the Exclusion Zone by chance and now wants to get beyond the perimeter as soon as possible. A port of the mod to OGSR Engine with fixes of the original bugs, a new interface, new weapons and gameplay improvements.
 

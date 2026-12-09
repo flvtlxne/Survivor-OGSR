@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Update",
+      "title": "Update 1.0.3 (December 10, 2026)",
+      "summary": "Ukrainian translation of the game text.",
+      "content": "• Added a full Ukrainian translation of the game text. The language is picked automatically from your OS language and can be changed in the settings\n• If your OS language is neither Russian nor Ukrainian, the game now starts in English by default",
+      "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_9.jpg"
+    },
+    {
+      "category": "Update",
       "title": "Update 1.0.2 (December 10, 2026)",
       "summary": "English translation, language selection and UI fixes.",
       "content": "• Added a full English translation of the game text. The language is picked automatically from your OS language and can be changed in the settings\n• Option checkboxes now show Enabled and Disabled labels\n• Note text no longer overlaps the buttons and can be scrolled\n• Long item names in item descriptions now wrap to a new line, and the weight and condition no longer overlap the name\n• You can leave the house right away at the start of the game, without checking every point of interest",
