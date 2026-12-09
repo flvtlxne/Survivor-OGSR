@@ -4,10 +4,10 @@
 
 
 <specific_character id="mg_scavenger" team_default = "1">
-    <name>Гладиатор</name>
+    <name>surv_npc_mg_scavenger_name</name>
     <icon>ui_inGame2_bandit_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_scavenger</class>
     <community>bandit</community>
@@ -28,10 +28,10 @@
   
   
  <specific_character id="mg_scavenger_strong" team_default = "1">
-    <name>Гладиатор</name>
+    <name>surv_npc_mg_scavenger_name</name>
     <icon>ui_inGame2_bandit_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_scavenger_strong</class>
     <community>bandit</community>
@@ -58,10 +58,10 @@
 
 
 <specific_character id="mg_kpp_lider_assistant" team_default = "1">
-    <name>Помощник Волчары</name>
+    <name>surv_npc_mg_kpp_lider_assistant_name</name>
     <icon>ui_inGame2_bandit_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_kpp_lider_assistant</class>
     <community>bandit</community>
@@ -82,10 +82,10 @@
 
 
 <specific_character id="mg_agent_courier" team_default = "1">
-    <name>Миха Северный</name>
+    <name>surv_npc_mg_agent_courier_name</name>
     <icon>ui_inGame2_bandit_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_agent_courier</class>
     <community>bandit</community>
@@ -108,10 +108,10 @@
 
 
 	<specific_character id="mg_art_robber_npc" team_default = "1">
-    <name>Жиган</name>
+    <name>surv_npc_mg_art_robber_npc_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_art_robber_npc</class>
     <community>bandit</community>
@@ -140,10 +140,10 @@
 
 
 	<specific_character id="mg_legend_npc1" team_default = "1">
-    <name>Дядька Яр</name>
+    <name>surv_npc_mg_legend_npc1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc1</class>
     <community>freedom</community>
@@ -176,10 +176,10 @@
   
   
   <specific_character id="mg_legend_npc2" team_default = "1">
-    <name>Вано</name>
+    <name>surv_npc_mg_legend_npc2_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc2</class>
     <community>stalker</community>
@@ -212,10 +212,10 @@
   
   
   <specific_character id="mg_legend_npc3" team_default = "1">
-    <name>Кардан</name>
+    <name>surv_npc_mg_legend_npc3_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc3</class>
     <community>stalker</community>
@@ -248,10 +248,10 @@
   
   
   <specific_character id="mg_legend_npc4" team_default = "1">
-    <name>Зулус</name>
+    <name>surv_npc_mg_legend_npc4_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc4</class>
     <community>stalker</community>
@@ -285,10 +285,10 @@
   
   
   <specific_character id="mg_legend_npc5" team_default = "1">
-    <name>Меченый</name>
+    <name>surv_npc_mg_legend_npc5_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc5</class>
     <community>stalker</community>
@@ -321,10 +321,10 @@
   
   
   <specific_character id="mg_legend_npc6" team_default = "1">
-    <name>Азот</name>
+    <name>surv_npc_mg_legend_npc6_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc6</class>
     <community>stalker</community>
@@ -357,10 +357,10 @@
   
   
   <specific_character id="mg_legend_npc7" team_default = "1">
-    <name>Ной</name>
+    <name>surv_npc_mg_legend_npc7_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc7</class>
     <community>stalker</community>
@@ -393,10 +393,10 @@
   
   
   <specific_character id="mg_legend_npc8" team_default = "1">
-    <name>Шрам</name>
+    <name>surv_npc_mg_legend_npc8_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc8</class>
     <community>stalker</community>
@@ -429,10 +429,10 @@
   
   
   <specific_character id="mg_legend_npc9" team_default = "1">
-    <name>Бродяга</name>
+    <name>surv_npc_mg_legend_npc9_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc9</class>
     <community>stalker</community>
@@ -466,10 +466,10 @@
   
   
   <specific_character id="mg_legend_npc10" team_default = "1">
-    <name>Новиков</name>
+    <name>surv_npc_mg_legend_npc10_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc10</class>
     <community>stalker</community>
@@ -502,10 +502,10 @@
   
   
   <specific_character id="mg_legend_npc11" team_default = "1">
-    <name>Соколов</name>
+    <name>surv_npc_mg_legend_npc11_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc11</class>
     <community>stalker</community>
@@ -538,10 +538,10 @@
   
   
   <specific_character id="mg_legend_npc12" team_default = "1">
-    <name>Отец Валерьян</name>
+    <name>surv_npc_mg_legend_npc12_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc12</class>
     <community>stalker</community>
@@ -574,10 +574,10 @@
   
   
   <specific_character id="mg_legend_npc13" team_default = "1">
-    <name>Йога</name>
+    <name>surv_npc_mg_legend_npc13_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc13</class>
     <community>stalker</community>
@@ -610,10 +610,10 @@
   
   
   <specific_character id="mg_legend_npc14">
-    <name>Майор Дегтярёв</name>
+    <name>surv_npc_mg_legend_npc14_name</name>
     <icon>ui_inGame2_Soldier_4</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_legend_npc14</class>
     <community>stalker</community>
@@ -650,7 +650,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_npc_tank1</class>
     <community>bandit</community>
@@ -681,10 +681,10 @@
 
 
   <specific_character id="mg_companion1" team_default = "1">
-    <name>Одноглазый</name>
+    <name>surv_npc_mg_companion1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_companion1</class>
     <community>stalker</community>
@@ -719,7 +719,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_assault1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -753,7 +753,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_assault2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -787,10 +787,10 @@
 
 
 	<specific_character id="mg_kpp_guard1" team_default = "1">
-    <name>Охранник компании</name>
+    <name>surv_npc_mg_kpp_guard1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_kpp_guard1</class>
     <community>killer</community>
@@ -811,10 +811,10 @@
   
 
   <specific_character id="mg_kpp_guard2" team_default = "1">
-    <name>Охранник компании</name>
+    <name>surv_npc_mg_kpp_guard1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_kpp_guard2</class>
     <community>killer</community>
@@ -835,10 +835,10 @@
 
 
   <specific_character id="mg_kpp_boss" team_default = "1">
-    <name>Волчара</name>
+    <name>surv_npc_mg_kpp_boss_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>mg_kpp_boss</class>
     <community>stalker</community>
@@ -864,10 +864,10 @@
 
 
   <specific_character id="quest_sniper2" team_default = "1">
-    <name>Снайпер</name>
+    <name>surv_npc_quest_sniper2_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>quest_sniper2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -888,10 +888,10 @@
   </specific_character>
 
   <specific_character id="quest_sniper" team_default = "1">
-    <name>Снайпер</name>
+    <name>surv_npc_quest_sniper2_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>quest_sniper</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -921,10 +921,10 @@
 
   
     <specific_character id="quest_sniper_maroder1" team_default = "1">
-    <name>Сиплый</name>
+    <name>surv_npc_quest_sniper_maroder1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>quest_sniper_maroder1</class>
     <community>bandit</community>
@@ -952,10 +952,10 @@
   </specific_character>
   
   <specific_character id="quest_sniper_maroder2" team_default = "1">
-    <name>Хмырь</name>
+    <name>surv_npc_quest_sniper_maroder2_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>quest_sniper_maroder2</class>
     <community>bandit</community>
@@ -986,11 +986,11 @@
 
 
 <specific_character id="karlik_npc" team_default="1">
-		<name>Карлик</name>
+		<name>surv_npc_karlik_npc_name</name>
 		<icon>ui_masterskaya</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Тварь</bio>
+		<bio>surv_npc_karlik_npc_bio</bio>
 
 		<class>karlik_npc</class>
 		<community>ecolog</community>
@@ -1013,7 +1013,7 @@
 
 
 <specific_character id="karlik_psyzone_zomb1">
-		<name>Слуга карлика</name>
+		<name>surv_npc_karlik_psyzone_zomb1_name</name>
 		<icon>ui_inGame2_Zombied_1</icon>
 		<map_icon x="1" y="0"></map_icon>
 		<bio></bio>
@@ -1042,7 +1042,7 @@
 </specific_character>
 
 <specific_character id="karlik_psyzone_zomb2">
-		<name>Слуга карлика</name>
+		<name>surv_npc_karlik_psyzone_zomb1_name</name>
 		<icon>ui_inGame2_Zombied_1</icon>
 		<map_icon x="1" y="0"></map_icon>
 		<bio></bio>
@@ -1071,7 +1071,7 @@
 </specific_character>
 
 <specific_character id="karlik_psyzone_zomb3">
-		<name>Слуга карлика</name>
+		<name>surv_npc_karlik_psyzone_zomb1_name</name>
 		<icon>ui_inGame2_Zombied_1</icon>
 		<map_icon x="1" y="0"></map_icon>
 		<bio></bio>
@@ -1101,10 +1101,10 @@
 
 
 	<specific_character id="lw_scientist" team_default = "1">
-    <name>Профессор</name>
+    <name>surv_npc_lw_scientist_name</name>
 	<icon>ui_kalancha_icon</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>lw_scientist</class>
     <community>stalker</community>
@@ -1132,10 +1132,10 @@
 
 
   <specific_character id="lw_mad_npc" team_default = "1">
-    <name>Чудак</name>
+    <name>surv_npc_lw_mad_npc_name</name>
 	<icon>ui_lw_mad_npc_icon</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>lw_mad_npc</class>
     <community>stalker</community>
@@ -1158,10 +1158,10 @@
 
 
   <specific_character id="lw_stranger" team_default = "1">
-    <name>Незнакомец</name>
+    <name>surv_npc_lw_stranger_name</name>
     <icon>ui_inGame2_neutral_nauchniy</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>lw_stranger</class>
     <community>stalker</community>
@@ -1191,10 +1191,10 @@
 
 
   <specific_character id="lw_newbie" team_default = "1">
-    <name>Колян</name>
+    <name>surv_npc_lw_newbie_name</name>
     <icon>ui_inGame2_neutral_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>lw_newbie</class>
     <community>stalker</community>
@@ -1219,10 +1219,10 @@
 
 
   <specific_character id="arthunter_friend" team_default = "1">
-    <name>Шурик</name>
+    <name>surv_npc_arthunter_friend_name</name>
     <icon>ui_inGame2_neutral_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>arthunter_friend</class>
     <community>stalker</community>
@@ -1245,10 +1245,10 @@
 
 
   <specific_character id="razlom_wound_maroder" team_default = "1">
-    <name>Вася Блох</name>
+    <name>surv_npc_razlom_wound_maroder_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>razlom_wound_maroder</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1277,10 +1277,10 @@
 
 
   <specific_character id="btr_seif_maroder" team_default = "1">
-    <name>Медвежатник</name>
+    <name>surv_npc_btr_seif_maroder_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>btr_seif_maroder</class>
     <community>bandit</community>
@@ -1309,10 +1309,10 @@
 
 
   <specific_character id="maroder_killer1" team_default = "1">
-    <name>Головорез-камикадзе</name>
+    <name>surv_npc_maroder_killer1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_killer1</class>
     <community>bandit</community>
@@ -1341,10 +1341,10 @@
 
 
   <specific_character id="maroder_killer2" team_default = "1">
-    <name>Головорез-камикадзе</name>
+    <name>surv_npc_maroder_killer1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_killer2</class>
     <community>bandit</community>
@@ -1373,10 +1373,10 @@
 
 
   <specific_character id="maroder_killer3" team_default = "1">
-    <name>Головорез-камикадзе</name>
+    <name>surv_npc_maroder_killer1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_killer3</class>
     <community>bandit</community>
@@ -1405,10 +1405,10 @@
   
   
   <specific_character id="maroder_killer4" team_default = "1">
-    <name>Головорез-камикадзе</name>
+    <name>surv_npc_maroder_killer1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_killer4</class>
     <community>bandit</community>
@@ -1439,10 +1439,10 @@
 
 
   <specific_character id="traktor_npc" team_default = "1">
-    <name>Мужик</name>
+    <name>surv_npc_traktor_npc_name</name>
     <icon>ui_inGame2_neutral_nauchniy</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>traktor_npc</class>
     <community>stalker</community>
@@ -1463,7 +1463,7 @@
 
 
 <specific_character id="lw_stranger_zombied">
-		<name>Незнакомец</name>
+		<name>surv_npc_lw_stranger_name</name>
 		<icon>ui_inGame2_Zombied_1</icon>
 		<map_icon x="1" y="0"></map_icon>
 		<bio></bio>
@@ -1487,10 +1487,10 @@
 
 
   <specific_character id="village_roof_maroder" team_default = "1">
-    <name>Падальщик</name>
+    <name>surv_npc_village_roof_maroder_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>village_roof_maroder</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1516,10 +1516,10 @@
 
 
   <specific_character id="maroder_zavhoz" team_default = "1">
-    <name>Завхоз</name>
+    <name>surv_npc_maroder_zavhoz_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_zavhoz</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1538,10 +1538,10 @@
 
 
   <specific_character id="zavhoz_friend" team_default = "1">
-    <name>Торчок</name>
+    <name>surv_npc_zavhoz_friend_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>zavhoz_friend</class>
     <community>bandit</community>
@@ -1562,11 +1562,11 @@
 
 
 	<specific_character id="lost_soldier" team_default="1">
-		<name>Лейтенант Михеев</name>
+		<name>surv_npc_lost_soldier_name</name>
 		<icon>ui_inGame2_Soldier_3</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>lost_soldier</class>
 		<community>army</community>
@@ -1591,10 +1591,10 @@
 
 
   <specific_character id="shron_merc_lider">
-    <name>Коршун</name>
+    <name>surv_npc_shron_merc_lider_name</name>
     <icon>ui_inGame2_merc_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>shron_merc_lider</class>
     <community>killer</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1622,10 +1622,10 @@
 
 
   <specific_character id="shron_merc_guard">
-    <name>Наёмник</name>
+    <name>surv_npc_shron_merc_guard_name</name>
     <icon>ui_inGame2_merc_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>shron_merc_guard</class>
     <community>killer</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1653,10 +1653,10 @@
 
 
   <specific_character id="kpp_merc_lider">
-    <name>Кондор</name>
+    <name>surv_npc_kpp_merc_lider_name</name>
     <icon>ui_inGame2_merc_4</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>kpp_merc_lider</class>
     <community>killer</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1686,10 +1686,10 @@
 
 
   <specific_character id="kpp_merc_guard">
-    <name>Наёмник</name>
+    <name>surv_npc_shron_merc_guard_name</name>
     <icon>ui_inGame2_merc_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>kpp_merc_guard</class>
     <community>killer</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1717,10 +1717,10 @@
 
 
   <specific_character id="sbu_comand_lider">
-    <name>Лейтенант Дегтярёв</name>
+    <name>surv_npc_sbu_comand_lider_name</name>
     <icon>ui_inGame2_Soldier_4</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>sbu_comand_lider</class>
     <community>army</community>
@@ -1748,10 +1748,10 @@
 
 
   <specific_character id="sbu_comand_sold">
-    <name>Агент СБУ</name>
+    <name>surv_npc_sbu_comand_sold_name</name>
     <icon>ui_inGame2_Soldier_4</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>sbu_comand_sold</class>
     <community>army</community>
@@ -1778,10 +1778,10 @@
 
 
   <specific_character id="hostage_scenar_maroder1" team_default = "1">
-    <name>Крыса</name>
+    <name>surv_npc_hostage_scenar_maroder1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>hostage_scenar_maroder1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1813,10 +1813,10 @@
 
 
   <specific_character id="hostage_scenar_maroder2" team_default = "1">
-    <name>Чекан</name>
+    <name>surv_npc_hostage_scenar_maroder2_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>hostage_scenar_maroder2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1848,10 +1848,10 @@
 
 
   <specific_character id="hostage_scenar_maroder3" team_default = "1">
-    <name>Гвоздь</name>
+    <name>surv_npc_hostage_scenar_maroder3_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>hostage_scenar_maroder3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1885,10 +1885,10 @@
 
 
   <specific_character id="ambush_scenar_maroder_guard1" team_default = "1">
-    <name>Охранник</name>
+    <name>surv_npc_ambush_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>ambush_scenar_maroder_guard1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1920,10 +1920,10 @@
 
 
   <specific_character id="scaner_maroder1" team_default = "1">
-    <name>Борзой</name>
+    <name>surv_npc_scaner_maroder1_name</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>scaner_maroder1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1957,10 +1957,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard1" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -1991,10 +1991,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard2" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2024,10 +2024,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard3" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2057,10 +2057,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard4" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard4</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2091,10 +2091,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard5" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard5</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2124,10 +2124,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard6" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard6</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2157,10 +2157,10 @@
 
 
   <specific_character id="workshop_scenar_maroder_guard7" team_default = "1">
-    <name>Телохранитель</name>
+    <name>surv_npc_workshop_scenar_maroder_guard1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>workshop_scenar_maroder_guard7</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2198,7 +2198,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2232,7 +2232,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2267,7 +2267,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2304,7 +2304,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder4</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2339,7 +2339,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder5</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2374,7 +2374,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder6</class>
     <community>bandit</community>
@@ -2410,7 +2410,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder7</class>
     <community>bandit</community>
@@ -2446,7 +2446,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder8</class>
     <community>bandit</community>
@@ -2481,7 +2481,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder9</class>
     <community>bandit</community>
@@ -2516,7 +2516,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_2</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>test_marouder10</class>
     <community>bandit</community>
@@ -2552,11 +2552,11 @@
 
 
 	<specific_character id="mechanical_npc1" team_default="1">
-		<name>Мастерская</name>
+		<name>surv_npc_mechanical_npc1_name</name>
 		<icon>ui_masterskaya</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>mechanical_npc1</class>
 		<community>ecolog</community>
@@ -2625,7 +2625,7 @@
 		<name>GENERATE_NAME_stalker</name>
 		<icon>ui_inGame2_Hero</icon>
 		<map_icon x="1" y="0"></map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>actor_visual_stalker</class>
 		<community>ecolog</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2670,11 +2670,11 @@
 
 
 	<specific_character id="helicrash_body1" team_default="1">
-		<name>Сержант Лыков</name>
+		<name>surv_npc_helicrash_body1_name</name>
 		<icon>ui_inGame2_Soldier_3</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>helicrash_body1</class>
 		<community>army</community>
@@ -2699,11 +2699,11 @@
 
 
 	<specific_character id="helicrash_body2" team_default="1">
-		<name>Майор Дубченко</name>
+		<name>surv_npc_helicrash_body2_name</name>
 		<icon>ui_inGame2_Soldier_4</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>helicrash_body2</class>
 		<community>army</community>
@@ -2726,11 +2726,11 @@
 
 
 	<specific_character id="helicrash_body3" team_default="1">
-		<name>Лейтенант Щукин</name>
+		<name>surv_npc_helicrash_body3_name</name>
 		<icon>ui_inGame2_Soldier_3</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>helicrash_body3</class>
 		<community>army</community>
@@ -2754,11 +2754,11 @@
 
 
 	<specific_character id="mi24_body1" team_default="1">
-		<name>Лейтенант Сухомлин</name>
+		<name>surv_npc_mi24_body1_name</name>
 		<icon>ui_inGame2_Soldier_3</icon>
 		<map_icon x="1" y="0">
 		</map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>mi24_body1</class>
 		<community>army</community>
@@ -2788,7 +2788,7 @@
 		<name>GENERATE_NAME_stalker</name>
 		<icon>ui_inGame2_neutral_1</icon>
 		<map_icon x="1" y="0"></map_icon>
-		<bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+		<bio>surv_npc_mg_scavenger_bio</bio>
 
 		<class>Stalker_general</class>
 		<community>stalker</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2822,10 +2822,10 @@
 
 
   <specific_character id="marouder_lider1" team_default = "1">
-    <name>Дед</name>
+    <name>surv_npc_marouder_lider1_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2857,10 +2857,10 @@
 
 
   <specific_character id="marouder_lider2" team_default = "1">
-    <name>Дерзкий</name>
+    <name>surv_npc_marouder_lider2_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2894,10 +2894,10 @@
 
 
   <specific_character id="marouder_lider3" team_default = "1">
-    <name>Гоги</name>
+    <name>surv_npc_marouder_lider3_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2932,10 +2932,10 @@
 
 
   <specific_character id="marouder_lider4" team_default = "1">
-    <name>Хирург</name>
+    <name>surv_npc_marouder_lider4_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider4</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -2968,10 +2968,10 @@
 
 
   <specific_character id="marouder_lider5" team_default = "1">
-    <name>Башка</name>
+    <name>surv_npc_marouder_lider5_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider5</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3005,10 +3005,10 @@
 
 
   <specific_character id="marouder_lider6" team_default = "1">
-    <name>Шрам</name>
+    <name>surv_npc_mg_legend_npc8_name</name>
     <icon>ui_inGame2_bandit_3_mask</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>marouder_lider6</class>
     <community>stalker</community>
@@ -3045,10 +3045,10 @@
 
 
   <specific_character id="actor_enemy1" team_default = "1">
-    <name>Инженер</name>
+    <name>surv_npc_actor_enemy1_name</name>
     <icon>ui_inGame2_Hero</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>actor_enemy1</class>
     <community>army</community>
@@ -3077,10 +3077,10 @@
 
 
   <specific_character id="actor_enemy2" team_default = "1">
-    <name>Инженер</name>
+    <name>surv_npc_actor_enemy1_name</name>
     <icon>ui_inGame2_Hero</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>actor_enemy2</class>
     <community>army</community>
@@ -3109,10 +3109,10 @@
 
 
   <specific_character id="actor_enemy3" team_default = "1">
-    <name>Инженер</name>
+    <name>surv_npc_actor_enemy1_name</name>
     <icon>ui_inGame2_Hero</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>actor_enemy3</class>
     <community>army</community>
@@ -3141,10 +3141,10 @@
 
 
   <specific_character id="actor_enemy4" team_default = "1">
-    <name>Инженер</name>
+    <name>surv_npc_actor_enemy1_name</name>
     <icon>ui_inGame2_Hero</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>actor_enemy4</class>
     <community>army</community>
@@ -3175,7 +3175,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_companion1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3206,7 +3206,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_companion2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3237,7 +3237,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_companion3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3268,7 +3268,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_companion4</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3306,7 +3306,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_courier1</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3342,7 +3342,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_courier2</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3377,7 +3377,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_courier3</class>
     <community>bandit</community> <terrain_sect>stalker_terrain</terrain_sect>
@@ -3412,7 +3412,7 @@
     <name>GENERATE_NAME_bandit</name>
     <icon>ui_inGame2_bandit_1</icon>
     <map_icon x="1" y="0"></map_icon>
-    <bio>Опытный сталкер. Детальная информация отсутствует.</bio>
+    <bio>surv_npc_mg_scavenger_bio</bio>
 
     <class>maroder_courier4</class>
     <community>bandit</community>

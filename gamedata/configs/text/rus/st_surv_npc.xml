@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_npc_mg_scavenger_name">
+		<text>Гладиатор</text>
+	</string>
+	<string id="surv_npc_mg_scavenger_bio">
+		<text>Опытный сталкер. Детальная информация отсутствует.</text>
+	</string>
+	<string id="surv_npc_mg_kpp_lider_assistant_name">
+		<text>Помощник Волчары</text>
+	</string>
+	<string id="surv_npc_mg_agent_courier_name">
+		<text>Миха Северный</text>
+	</string>
+	<string id="surv_npc_mg_art_robber_npc_name">
+		<text>Жиган</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc1_name">
+		<text>Дядька Яр</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc2_name">
+		<text>Вано</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc3_name">
+		<text>Кардан</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc4_name">
+		<text>Зулус</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc5_name">
+		<text>Меченый</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc6_name">
+		<text>Азот</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc7_name">
+		<text>Ной</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc8_name">
+		<text>Шрам</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc9_name">
+		<text>Бродяга</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc10_name">
+		<text>Новиков</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc11_name">
+		<text>Соколов</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc12_name">
+		<text>Отец Валерьян</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc13_name">
+		<text>Йога</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc14_name">
+		<text>Майор Дегтярёв</text>
+	</string>
+	<string id="surv_npc_mg_companion1_name">
+		<text>Одноглазый</text>
+	</string>
+	<string id="surv_npc_mg_kpp_guard1_name">
+		<text>Охранник компании</text>
+	</string>
+	<string id="surv_npc_mg_kpp_boss_name">
+		<text>Волчара</text>
+	</string>
+	<string id="surv_npc_quest_sniper2_name">
+		<text>Снайпер</text>
+	</string>
+	<string id="surv_npc_quest_sniper_maroder1_name">
+		<text>Сиплый</text>
+	</string>
+	<string id="surv_npc_quest_sniper_maroder2_name">
+		<text>Хмырь</text>
+	</string>
+	<string id="surv_npc_karlik_npc_name">
+		<text>Карлик</text>
+	</string>
+	<string id="surv_npc_karlik_npc_bio">
+		<text>Тварь</text>
+	</string>
+	<string id="surv_npc_karlik_psyzone_zomb1_name">
+		<text>Слуга карлика</text>
+	</string>
+	<string id="surv_npc_lw_scientist_name">
+		<text>Профессор</text>
+	</string>
+	<string id="surv_npc_lw_mad_npc_name">
+		<text>Чудак</text>
+	</string>
+	<string id="surv_npc_lw_stranger_name">
+		<text>Незнакомец</text>
+	</string>
+	<string id="surv_npc_lw_newbie_name">
+		<text>Колян</text>
+	</string>
+	<string id="surv_npc_arthunter_friend_name">
+		<text>Шурик</text>
+	</string>
+	<string id="surv_npc_razlom_wound_maroder_name">
+		<text>Вася Блох</text>
+	</string>
+	<string id="surv_npc_btr_seif_maroder_name">
+		<text>Медвежатник</text>
+	</string>
+	<string id="surv_npc_maroder_killer1_name">
+		<text>Головорез-камикадзе</text>
+	</string>
+	<string id="surv_npc_traktor_npc_name">
+		<text>Мужик</text>
+	</string>
+	<string id="surv_npc_village_roof_maroder_name">
+		<text>Падальщик</text>
+	</string>
+	<string id="surv_npc_maroder_zavhoz_name">
+		<text>Завхоз</text>
+	</string>
+	<string id="surv_npc_zavhoz_friend_name">
+		<text>Торчок</text>
+	</string>
+	<string id="surv_npc_lost_soldier_name">
+		<text>Лейтенант Михеев</text>
+	</string>
+	<string id="surv_npc_shron_merc_lider_name">
+		<text>Коршун</text>
+	</string>
+	<string id="surv_npc_shron_merc_guard_name">
+		<text>Наёмник</text>
+	</string>
+	<string id="surv_npc_kpp_merc_lider_name">
+		<text>Кондор</text>
+	</string>
+	<string id="surv_npc_sbu_comand_lider_name">
+		<text>Лейтенант Дегтярёв</text>
+	</string>
+	<string id="surv_npc_sbu_comand_sold_name">
+		<text>Агент СБУ</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder1_name">
+		<text>Крыса</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder2_name">
+		<text>Чекан</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder3_name">
+		<text>Гвоздь</text>
+	</string>
+	<string id="surv_npc_ambush_scenar_maroder_guard1_name">
+		<text>Охранник</text>
+	</string>
+	<string id="surv_npc_scaner_maroder1_name">
+		<text>Борзой</text>
+	</string>
+	<string id="surv_npc_workshop_scenar_maroder_guard1_name">
+		<text>Телохранитель</text>
+	</string>
+	<string id="surv_npc_mechanical_npc1_name">
+		<text>Мастерская</text>
+	</string>
+	<string id="surv_npc_helicrash_body1_name">
+		<text>Сержант Лыков</text>
+	</string>
+	<string id="surv_npc_helicrash_body2_name">
+		<text>Майор Дубченко</text>
+	</string>
+	<string id="surv_npc_helicrash_body3_name">
+		<text>Лейтенант Щукин</text>
+	</string>
+	<string id="surv_npc_mi24_body1_name">
+		<text>Лейтенант Сухомлин</text>
+	</string>
+	<string id="surv_npc_marouder_lider1_name">
+		<text>Дед</text>
+	</string>
+	<string id="surv_npc_marouder_lider2_name">
+		<text>Дерзкий</text>
+	</string>
+	<string id="surv_npc_marouder_lider3_name">
+		<text>Гоги</text>
+	</string>
+	<string id="surv_npc_marouder_lider4_name">
+		<text>Хирург</text>
+	</string>
+	<string id="surv_npc_marouder_lider5_name">
+		<text>Башка</text>
+	</string>
+	<string id="surv_npc_actor_enemy1_name">
+		<text>Инженер</text>
+	</string>
+</string_table>

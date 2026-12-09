@@ -8,7 +8,7 @@
 	</table>
 
 	<name x="250" y="95" width="480" height="500" stretch="1" complex_mode="1">
-		<text x="0" y="0" r="235" g="235" b="118" a="158" font="graffiti22">Мародёр</text>
+		<text x="0" y="0" r="235" g="235" b="118" a="158" font="graffiti22">surv_ui_maroder_icon_name</text>
 	</name>
 
 

@@ -7,6 +7,7 @@ local opt_types = {
 
 local vid_opt_params = {
     { "separator",               "separator", 0, "ui_mm_opt_caption_gameplay_1" },
+    { "language",                    "list",  0 },
     { "important_save",              "check", 0 },
     { "base_save_only",              "check", 0 },
     { "quick_save_count",            "list",  0 },

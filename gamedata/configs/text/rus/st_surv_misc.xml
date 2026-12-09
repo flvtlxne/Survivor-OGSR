@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_spot_marauder_stash">
+		<text>Схрон мародёров</text>
+	</string>
+	<string id="surv_spot_transport">
+		<text>Транспорт</text>
+	</string>
+	<string id="surv_spot_airdrop">
+		<text>Груз с вертолёта</text>
+	</string>
+	<string id="surv_spot_safe_zone">
+		<text>Безопасная зона</text>
+	</string>
+	<string id="surv_spot_artifact">
+		<text>Артефакт</text>
+	</string>
+	<string id="surv_spot_uaz">
+		<text>УАЗ</text>
+	</string>
+	<string id="surv_wpn_script_bomb">
+		<text>Взрывчатка</text>
+	</string>
+	<string id="surv_wpn_npc_bomb">
+		<text>Граната</text>
+	</string>
+	<string id="ui_mm_language">
+		<text>Язык</text>
+	</string>
+	<string id="rus">
+		<text>Русский</text>
+	</string>
+	<string id="eng">
+		<text>English</text>
+	</string>
+</string_table>

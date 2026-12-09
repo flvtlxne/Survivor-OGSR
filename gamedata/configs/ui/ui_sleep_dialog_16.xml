@@ -1,7 +1,7 @@
 <w>
 	<background x="251.6" y="232" width="520.8" height="304"><texture>surv_frame</texture>
 		<auto_static x="24" y="52" width="472.8" height="1.07" stretch="1"><texture r="201" g="168" b="76" a="170">surv_inv_white</texture></auto_static>
-		<auto_static x="24" y="14" width="472.8" height="34"><text font="ui_font_surv_btn" r="201" g="168" b="76" align="l" vert_align="c">Œ“ƒ€’</text></auto_static>
+		<auto_static x="24" y="14" width="472.8" height="34"><text font="ui_font_surv_btn" r="201" g="168" b="76" align="l" vert_align="c">surv_ui_sleep_dialog_auto_static</text></auto_static>
 	</background>
 	<sleep_static x="24" y="70" width="472.8" height="118" stretch="1"><texture>ui_inGame2_sky_panorama</texture></sleep_static>
 	<static_cover x="24" y="70" width="472.8" height="118">
@@ -35,7 +35,7 @@
 	<sleep_st_22 x="437.7" y="192" width="19.7" height="18" complex_mode="0"><text align="l" vert_align="c" font="ui_font_surv_small" r="165" g="160" b="148"/></sleep_st_22>
 	<sleep_st_23 x="457.4" y="192" width="19.7" height="18" complex_mode="0"><text align="l" vert_align="c" font="ui_font_surv_small" r="165" g="160" b="148"/></sleep_st_23>
 	<sleep_st_24 x="477.1" y="192" width="19.7" height="18" complex_mode="0"><text align="l" vert_align="c" font="ui_font_surv_small" r="165" g="160" b="148"/></sleep_st_24>
-	<time_track x="24" y="214" width="472.8" height="16" is_integer="1" step="1"><options_item entry="g_sleep_time" group="sleep" depend="runtime"/><output_wnd format="—ÓÌ: %d ˜" x="0" y="40" width="260" height="34"><text font="ui_font_surv_btn" r="201" g="168" b="76" align="l" vert_align="c"/></output_wnd></time_track>
-	<btn_sleep x="190.8" y="254" width="150" height="34" check_mode="0" stretch="1"><window_name>button_yes</window_name><texture>surv_msg_btn</texture><text font="ui_font_surv_btn_s" align="c" vert_align="c">—œ¿“‹</text><text_color><e r="165" g="160" b="148"/><h r="201" g="168" b="76"/><t r="201" g="168" b="76"/><d r="100" g="100" b="100"/></text_color></btn_sleep>
-	<btn_cancel x="346.8" y="254" width="150" height="34" check_mode="0" stretch="1"><window_name>button_no</window_name><texture>surv_msg_btn</texture><text font="ui_font_surv_btn_s" align="c" vert_align="c">Œ“Ã≈Õ¿</text><text_color><e r="165" g="160" b="148"/><h r="201" g="168" b="76"/><t r="201" g="168" b="76"/><d r="100" g="100" b="100"/></text_color></btn_cancel>
+	<time_track x="24" y="214" width="472.8" height="16" is_integer="1" step="1"><options_item entry="g_sleep_time" group="sleep" depend="runtime"/><output_wnd format="surv_ui_sleep_format" x="0" y="40" width="260" height="34"><text font="ui_font_surv_btn" r="201" g="168" b="76" align="l" vert_align="c"/></output_wnd></time_track>
+	<btn_sleep x="190.8" y="254" width="150" height="34" check_mode="0" stretch="1"><window_name>button_yes</window_name><texture>surv_msg_btn</texture><text font="ui_font_surv_btn_s" align="c" vert_align="c">surv_ui_sleep_dialog_btn_sleep</text><text_color><e r="165" g="160" b="148"/><h r="201" g="168" b="76"/><t r="201" g="168" b="76"/><d r="100" g="100" b="100"/></text_color></btn_sleep>
+	<btn_cancel x="346.8" y="254" width="150" height="34" check_mode="0" stretch="1"><window_name>button_no</window_name><texture>surv_msg_btn</texture><text font="ui_font_surv_btn_s" align="c" vert_align="c">surv_ui_sleep_dialog_btn_cancel</text><text_color><e r="165" g="160" b="148"/><h r="201" g="168" b="76"/><t r="201" g="168" b="76"/><d r="100" g="100" b="100"/></text_color></btn_cancel>
 </w>

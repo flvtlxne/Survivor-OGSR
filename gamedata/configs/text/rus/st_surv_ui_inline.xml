@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_ui_master_mode">
+		<text>Режим «Мастер»</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_name">
+		<text>ВЫ ПОГИБЛИ</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_text1">
+		<text>Попытка окончена. Можно начать режим заново или выйти в главное меню.</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_btn_1">
+		<text>ЕЩЕ ПОПЫТКА</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_btn_2">
+		<text>В ГЛАВНОЕ МЕНЮ</text>
+	</string>
+	<string id="surv_ui_comp_interface_auto_static">
+		<text>Случайные задания</text>
+	</string>
+	<string id="surv_ui_comp_interface_name">
+		<text>КОМПЬЮТЕР</text>
+	</string>
+	<string id="surv_ui_comp_interface_text1">
+		<text>Отменить текущие случайные задания и получить порцию новых?</text>
+	</string>
+	<string id="surv_ui_btn_yes">
+		<text>ДА</text>
+	</string>
+	<string id="surv_ui_btn_no">
+		<text>НЕТ</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_auto_static">
+		<text>Граница Зоны</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_name">
+		<text>ПОПЫТКА К БЕГСТВУ</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_text1">
+		<text>Покинуть Зону отчуждения?</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_auto_static">
+		<text>Химический стол</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_name">
+		<text>ЛАБОРАТОРИЯ</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_text1">
+		<text>Из химикатов и других веществ можно изготовить медицинские препараты. Нажмите на строку, чтобы изготовить; квадрат горит, когда все нужное есть в рюкзаке.</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint1">
+		<text>антисептик + бинт</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint2">
+		<text>антисептик + бинт + жгут</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint3">
+		<text>ветошь + антисептик</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint4">
+		<text>шприц + раствор для инъекций + йод</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint5">
+		<text>шприц + раствор для инъекций + антисептик</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint6">
+		<text>кофеин + мельдоний + гематоген</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint7">
+		<text>шприц + раствор для инъекций + уголь</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint8">
+		<text>дрожжи + сахар</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_1">
+		<text>Аптечка самодельная</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_2">
+		<text>Аптечка улучшенная</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_3">
+		<text>Бинт</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_4">
+		<text>Антирад</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_5">
+		<text>Сыворотка</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_6">
+		<text>Стимулятор</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_7">
+		<text>Нейтрализатор</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_8">
+		<text>Брага</text>
+	</string>
+	<string id="surv_ui_btn_exit">
+		<text>ВЫХОД</text>
+	</string>
+	<string id="surv_ui_maroder_icon_name">
+		<text>Мародёр</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_auto_static">
+		<text>Сборка оружия</text>
+	</string>
+	<string id="surv_ui_workshop">
+		<text>МАСТЕРСКАЯ</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_text1">
+		<text>Из полного набора компонентов можно собрать оружие. Компоненты чаще всего лежат в ящиках на стоянках мародеров и в именных тайниках. Квадрат горит, когда весь набор есть.</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_3">
+		<text>ТОЗ-34</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_4">
+		<text>АКС-74У</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_5">
+		<text>АКМ</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_7">
+		<text>ВСС "Винторез"</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_8">
+		<text>ПП-19 "Бизон"</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_9">
+		<text>Сайга-12К</text>
+	</string>
+	<string id="surv_ui_btn_back">
+		<text>НАЗАД</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_auto_static">
+		<text>Верстак</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_text1">
+		<text>Здесь можно чинить, модифицировать, собирать и разбирать на запчасти имеющееся оружие. Запчасти потом пригодятся для ремонта поврежденных образцов. Апгрейды ставятся при наличии расходных материалов.</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_1">
+		<text>РАЗБОРКА</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_2">
+		<text>СБОРКА</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_3">
+		<text>АПГРЕЙД И РЕМОНТ</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_4">
+		<text>ПРОЧЕЕ</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static">
+		<text>Прочее</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_2">
+		<text>Кейс курьера</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_3">
+		<text>Расходники для ремонта (3 набора)</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_4">
+		<text>Три любых расходника для брони</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text1">
+		<text>Сборка комплектов для ремонта транспорта, оружия, брони и прочего. Квадрат горит, когда все детали есть в рюкзаке.</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text2">
+		<text>Подшипники + масло + литол + набор ключей + проводка + домкрат + WD-40 + аккумулятор + покрышка</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_1">
+		<text>РЕМКОМПЛЕКТ ДЛЯ АВТО</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text3">
+		<text>Газовый баллон + аккумулятор + проводка</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_2">
+		<text>САМОДЕЛЬНАЯ БОМБА</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_3">
+		<text>ВЗЛОМАТЬ КЕЙС КУРЬЕРА</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_5">
+		<text>РЕМКОМПЛЕКТ ДЛЯ ОРУЖИЯ</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_4">
+		<text>РЕМКОМПЛЕКТ ДЛЯ БРОНИ</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_auto_static">
+		<text>Разборка оружия</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_text1">
+		<text>Разобрав оружие, вы получите наборы деталей. Три набора собираются в один ремкомплект. Оружие в слотах разборке не подлежит.</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_1">
+		<text>Форт-12</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_2">
+		<text>АПБ</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_3">
+		<text>Обрез БМ-16</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_all">
+		<text>РАЗОБРАТЬ ВСЕ</text>
+	</string>
+	<string id="surv_ui_incoming_call">
+		<text>Входящий вызов</text>
+	</string>
+	<string id="surv_ui_radio">
+		<text>РАЦИЯ</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface1_text1">
+		<text>Приветствую тебя, военный. Как самочувствие?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface1_btn_1">
+		<text>1. Нормально. С кем имею честь?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_text1">
+		<text>Называй меня своим спасителем. Почему? Я тот, кто может вывести тебя из Зоны во внешний мир безопасным путем. Взамен потребую только одно: отдать блок памяти, имеющийся у тебя. Как предложение?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_btn_1">
+		<text>1. Вынужден отказаться.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_btn_2">
+		<text>2. С удовольствием.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_text1">
+		<text>Подумай хорошо. Мы следили за тобой и твоим приятелем и знаем, что ты хороший боец, но мы - профессионалы, лучше тебя в разы. В последний раз предлагаю: отдай нам эту штуку!</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_btn_1">
+		<text>1. Нет. Это преступление против Родины.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_btn_2">
+		<text>2. Уговорил.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface4_text1">
+		<text>Тогда извини. Ничего личного.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface4_btn_1">
+		<text>1. Как скажешь.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface5_text1">
+		<text>Отлично, тогда оставайся на месте. Сейчас мы подойдем.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface5_btn_1">
+		<text>1. Окей, жду.</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_name">
+		<text>ВЫБОР ТОЧКИ ВЫСАДКИ</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_text1">
+		<text>Самое увлекательное соревнование, награда за которое - ваша жизнь! Выбрать точку можно, если с собой есть талисман от Дегтярева, иначе остается случайное место.</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_1">
+		<text>Вертолет</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_2">
+		<text>Дом отшельника</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_3">
+		<text>Деревня Грачи</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_4">
+		<text>Кладбище</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_5">
+		<text>Блокпост</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_6">
+		<text>Овраг</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_7">
+		<text>Рембаза</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_8">
+		<text>Лагерь в лесу</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_9">
+		<text>Очаг радиации</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_10">
+		<text>Островок</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_11">
+		<text>Роща на холме</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_12">
+		<text>СЛУЧАЙНОЕ МЕСТО</text>
+	</string>
+	<string id="surv_ui_position_informer_levelname">
+		<text>Уровень - </text>
+	</string>
+	<string id="surv_ui_position_informer_gamevertexid">
+		<text>Вертекс игры - </text>
+	</string>
+	<string id="surv_ui_position_informer_levelvertexid">
+		<text>Вертекс уровня - </text>
+	</string>
+	<string id="surv_ui_position_informer_position">
+		<text>Позиция - </text>
+	</string>
+	<string id="surv_ui_position_informer_direction">
+		<text>Поворот - </text>
+	</string>
+	<string id="surv_ui_position_informer_btn_show">
+		<text>Показать</text>
+	</string>
+	<string id="surv_ui_position_informer_btn_q">
+		<text>Выход</text>
+	</string>
+	<string id="surv_ui_position_informer_btn_s">
+		<text>Сохранить</text>
+	</string>
+	<string id="surv_ui_position_informer_caption1">
+		<text>Данные о позиции можно сохранить, введите имя!</text>
+	</string>
+	<string id="surv_ui_position_informer_caption2">
+		<text>Имя - </text>
+	</string>
+	<string id="surv_ui_secret_interface_auto_static">
+		<text>Для отладки</text>
+	</string>
+	<string id="surv_ui_secret_interface_auto_static_2">
+		<text>Действия:</text>
+	</string>
+	<string id="surv_ui_secret_interface_name">
+		<text>ЧИТ-МЕНЮ</text>
+	</string>
+	<string id="surv_ui_secret_interface_text1">
+		<text>К позиции:</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_11">
+		<text>Роща</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_12">
+		<text>Спавн</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_13">
+		<text>Лечение</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_14">
+		<text>Инфопоршн</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_15">
+		<text>Убить мутантов</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_16">
+		<text>Убить НПС</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_17">
+		<text>Неуязвимость</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_auto_static">
+		<text>ОТДЫХ</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_btn_sleep">
+		<text>СПАТЬ</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_btn_cancel">
+		<text>ОТМЕНА</text>
+	</string>
+	<string id="surv_ui_sleep_format">
+		<text>Сон: %d ч</text>
+	</string>
+</string_table>

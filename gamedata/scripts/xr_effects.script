@@ -4119,7 +4119,7 @@ function mark_helicrash_maroders_box1()
    local obj = get_story_object("helicrash_box")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end
@@ -4128,7 +4128,7 @@ function unmark_helicrash_maroders_box1()
    local obj = get_story_object("helicrash_box")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end
@@ -11435,7 +11435,7 @@ function mark_kpp_maroders_box1()
    local obj = get_story_object("kpp_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end
@@ -11444,7 +11444,7 @@ function mark_kpp_maroders_box2()
    local obj = get_story_object("kpp_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end
@@ -11454,7 +11454,7 @@ function mark_village_maroders_box1()
    local obj = get_story_object("willage_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end	
@@ -11464,7 +11464,7 @@ function mark_graveyard_maroders_box1()
    local obj = get_story_object("graveyard_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end
@@ -11474,7 +11474,7 @@ function mark_island_maroders_box1()
    local obj = get_story_object("island_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end	
@@ -11483,7 +11483,7 @@ function mark_island_maroders_box2()
    local obj = get_story_object("island_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end		
@@ -11493,7 +11493,7 @@ function mark_radhill_maroders_box1()
    local obj = get_story_object("radhill_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end		
@@ -11503,7 +11503,7 @@ function mark_workshop_maroders_box1()
    local obj = get_story_object("kolhoz_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end	
@@ -11512,7 +11512,7 @@ function mark_workshop_maroders_box2()
    local obj = get_story_object("kolhoz_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end	
@@ -11522,7 +11522,7 @@ function mark_razlom_maroders_box1()
    local obj = get_story_object("razlom_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end	
@@ -11532,7 +11532,7 @@ function mark_forest_camp_maroders_box1()
    local obj = get_story_object("forest_camp_invbox2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end		
@@ -11542,7 +11542,7 @@ function mark_forest_maroders_box1()
    local obj = get_story_object("forest_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_add_object_spot_ser(obj_id,"treasure",text)
    end
 end		
@@ -11554,7 +11554,7 @@ function unmark_kpp_maroders_box1()
    local obj = get_story_object("kpp_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11563,7 +11563,7 @@ function unmark_kpp_maroders_box2()
    local obj = get_story_object("kpp_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end		
@@ -11572,7 +11572,7 @@ function unmark_village_maroders_box1()
    local obj = get_story_object("willage_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11581,7 +11581,7 @@ function unmark_graveyard_maroders_box1()
    local obj = get_story_object("graveyard_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11590,7 +11590,7 @@ function unmark_island_maroders_box1()
    local obj = get_story_object("island_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11599,7 +11599,7 @@ function unmark_island_maroders_box2()
    local obj = get_story_object("island_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11608,7 +11608,7 @@ function unmark_radhill_maroders_box1()
    local obj = get_story_object("radhill_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11618,7 +11618,7 @@ function unmark_workshop_maroders_box1()
    local obj = get_story_object("kolhoz_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11627,7 +11627,7 @@ function unmark_workshop_maroders_box2()
    local obj = get_story_object("kolhoz_invbox_2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end		
@@ -11637,7 +11637,7 @@ function unmark_razlom_maroders_box1()
    local obj = get_story_object("razlom_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11647,7 +11647,7 @@ function unmark_forest_camp_maroders_box1()
    local obj = get_story_object("forest_camp_invbox1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11656,7 +11656,7 @@ function unmark_forest_camp_maroders_box2()
    local obj = get_story_object("forest_camp_invbox2")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end	
@@ -11666,7 +11666,7 @@ function unmark_forest_maroders_box1()
    local obj = get_story_object("forest_invbox_1")
    local obj_id = obj:id()
    if obj_id then
-   text = "Схрон мародёров"
+   text = "surv_spot_marauder_stash"
 	level.map_remove_object_spot(obj_id,"treasure",text)
    end
 end
@@ -14960,7 +14960,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_niva") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -14974,7 +14974,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_uaz_01") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -14988,7 +14988,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_uaz_02") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -15002,7 +15002,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_uaz_buhanka") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -15016,7 +15016,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_zaz") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -15030,7 +15030,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^veh_moskvich") then
-		text = "Транспорт"
+		text = "surv_spot_transport"
 		level.map_add_object_spot_ser(obj_id,"mg_car_mark",text)
    end
   end
@@ -16447,7 +16447,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^mg_airdrop") then
-		text = "Груз с вертолёта"
+		text = "surv_spot_airdrop"
 		level.map_add_object_spot_ser(obj_id,"mg_airdrop_mark",text)
    end
   end
@@ -16630,7 +16630,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^mg_scavenger") then
-		text = "Гладиатор"
+		text = "surv_npc_mg_scavenger_name"
 		level.map_add_object_spot_ser(obj_id,"mg_npc_scav_mark",text)
    end
   end
@@ -16646,7 +16646,7 @@ local obj = sim:object( a )
   if obj then
   local obj_id = obj.id
    if obj:section_name():find("^mg_scavenger_strong") then
-		text = "Гладиатор"
+		text = "surv_npc_mg_scavenger_name"
 		level.map_add_object_spot_ser(obj_id,"mg_npc_scav_mark",text)
    end
   end
@@ -16826,7 +16826,7 @@ function mark_mg_deadzone_zone1a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark1a",text)
    end
 end
@@ -16835,7 +16835,7 @@ function mark_mg_deadzone_zone1b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark1b",text)
    end
 end
@@ -16844,7 +16844,7 @@ function unmark_mg_deadzone_zone1a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark1a",text)
    end
 end
@@ -16853,7 +16853,7 @@ function unmark_mg_deadzone_zone1b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark1b",text)
    end
 end
@@ -16872,7 +16872,7 @@ function mark_mg_deadzone_zone2a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark2a",text)
 	unmark_mg_deadzone_zone1a()
    end
@@ -16882,7 +16882,7 @@ function mark_mg_deadzone_zone2b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark2b",text)
 	unmark_mg_deadzone_zone1b()
    end
@@ -16892,7 +16892,7 @@ function unmark_mg_deadzone_zone2a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark2a",text)
    end
 end
@@ -16901,7 +16901,7 @@ function unmark_mg_deadzone_zone2b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark2b",text)
    end
 end
@@ -16920,7 +16920,7 @@ function mark_mg_deadzone_zone3a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark3a",text)
 	unmark_mg_deadzone_zone2a()
    end
@@ -16930,7 +16930,7 @@ function mark_mg_deadzone_zone3b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark3b",text)
 	unmark_mg_deadzone_zone2b()
    end
@@ -16940,7 +16940,7 @@ function unmark_mg_deadzone_zone3a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark3a",text)
    end
 end
@@ -16949,7 +16949,7 @@ function unmark_mg_deadzone_zone3b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark3b",text)
    end
 end
@@ -16968,7 +16968,7 @@ function mark_mg_deadzone_zone4a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark4a",text)
 	unmark_mg_deadzone_zone3a()
    end
@@ -16978,7 +16978,7 @@ function mark_mg_deadzone_zone4b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark4b",text)
 	unmark_mg_deadzone_zone3b()
    end
@@ -16988,7 +16988,7 @@ function unmark_mg_deadzone_zone4a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark4a",text)
    end
 end
@@ -16997,7 +16997,7 @@ function unmark_mg_deadzone_zone4b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark4b",text)
    end
 end
@@ -17016,7 +17016,7 @@ function mark_mg_deadzone_zone5a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark5a",text)
 	unmark_mg_deadzone_zone4a()
    end
@@ -17026,7 +17026,7 @@ function mark_mg_deadzone_zone5b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark5b",text)
 	unmark_mg_deadzone_zone4b()
    end
@@ -17036,7 +17036,7 @@ function unmark_mg_deadzone_zone5a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark5a",text)
    end
 end
@@ -17045,7 +17045,7 @@ function unmark_mg_deadzone_zone5b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark5b",text)
    end
 end
@@ -17064,7 +17064,7 @@ function mark_mg_deadzone_zone6a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark6a",text)
 	unmark_mg_deadzone_zone5a()
    end
@@ -17074,7 +17074,7 @@ function mark_mg_deadzone_zone6b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark6b",text)
 	unmark_mg_deadzone_zone5b()
    end
@@ -17084,7 +17084,7 @@ function unmark_mg_deadzone_zone6a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark6a",text)
    end
 end
@@ -17093,7 +17093,7 @@ function unmark_mg_deadzone_zone6b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark6b",text)
    end
 end
@@ -17112,7 +17112,7 @@ function mark_mg_deadzone_zone7a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark7a",text)
 	unmark_mg_deadzone_zone6a()
    end
@@ -17122,7 +17122,7 @@ function mark_mg_deadzone_zone7b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark7b",text)
 	unmark_mg_deadzone_zone6b()
    end
@@ -17132,7 +17132,7 @@ function unmark_mg_deadzone_zone7a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark7a",text)
    end
 end
@@ -17141,7 +17141,7 @@ function unmark_mg_deadzone_zone7b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark7b",text)
    end
 end
@@ -17160,7 +17160,7 @@ function mark_mg_deadzone_zone8a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark8a",text)
 	unmark_mg_deadzone_zone7a()
    end
@@ -17170,7 +17170,7 @@ function mark_mg_deadzone_zone8b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_add_object_spot_ser(obj_id,"mg_deathzone_mark8b",text)
 	unmark_mg_deadzone_zone7b()
    end
@@ -17180,7 +17180,7 @@ function unmark_mg_deadzone_zone8a()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark8a",text)
    end
 end
@@ -17189,7 +17189,7 @@ function unmark_mg_deadzone_zone8b()
    local obj = get_story_object("mg_deadzone")
    local obj_id = obj:id()
    if obj_id then
-   text = "Безопасная зона"
+   text = "surv_spot_safe_zone"
 	level.map_remove_object_spot(obj_id,"mg_deathzone_mark8b",text)
    end
 end

@@ -2288,7 +2288,7 @@ function mark_helicrash_rnd_artefact()
    local obj = get_story_object("helicrash_rnd_artefact")
    local obj_id = obj:id()
    if obj_id then
-   text = "Артефакт"
+   text = "surv_spot_artifact"
 	level.map_add_object_spot_ser(obj_id,"alife_presentation_squad_neutral",text)
    end
 end

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_spot_marauder_stash">
+		<text>Marauder stash</text>
+	</string>
+	<string id="surv_spot_transport">
+		<text>Vehicle</text>
+	</string>
+	<string id="surv_spot_airdrop">
+		<text>Helicopter cargo</text>
+	</string>
+	<string id="surv_spot_safe_zone">
+		<text>Safe zone</text>
+	</string>
+	<string id="surv_spot_artifact">
+		<text>Artifact</text>
+	</string>
+	<string id="surv_spot_uaz">
+		<text>UAZ</text>
+	</string>
+	<string id="surv_wpn_script_bomb">
+		<text>Explosives</text>
+	</string>
+	<string id="surv_wpn_npc_bomb">
+		<text>Grenade</text>
+	</string>
+	<string id="ui_mm_language">
+		<text>Language</text>
+	</string>
+	<string id="rus">
+		<text>Русский</text>
+	</string>
+	<string id="eng">
+		<text>English</text>
+	</string>
+</string_table>

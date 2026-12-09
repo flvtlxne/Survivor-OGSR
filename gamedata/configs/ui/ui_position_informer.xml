@@ -7,7 +7,7 @@
 
 	
 	<levelname x="60" y="205" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Уровень - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_levelname</text>
 	</levelname>
 	
 	<levelname_box x="140" y="205" width="430" height="25">
@@ -16,7 +16,7 @@
 	</levelname_box>
 	
 	<gamevertexid x="60" y="235" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Вертекс игры - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_gamevertexid</text>
 	</gamevertexid>
 	
 	<gamevertexid_box x="140" y="235" width="430" height="25">
@@ -25,7 +25,7 @@
 	</gamevertexid_box>
 	
 	<levelvertexid x="60" y="265" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Вертекс уровня - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_levelvertexid</text>
 	</levelvertexid>
 	
 	<levelvertexid_box x="140" y="265" width="430" height="25">
@@ -34,7 +34,7 @@
 	</levelvertexid_box>
 	
 	<position x="60" y="295" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Позиция - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_position</text>
 	</position>
 	
 	<positionX x="140" y="295" width="140" height="25">
@@ -53,7 +53,7 @@
 	</positionZ>
 	
 	<direction x="60" y="325" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Поворот - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_direction</text>
 	</direction>
 	
 	<directionX x="140" y="325" width="140" height="25">
@@ -75,28 +75,28 @@
 	<texture_e>ui_button_ordinary_e</texture_e>
 	<texture_t>ui_button_ordinary_t</texture_t>
 	<texture_h>ui_button_ordinary_h</texture_h>
-		<text font="letterica16">Показать</text>
+		<text font="letterica16">surv_ui_position_informer_btn_show</text>
 	</btn_show>
 	<btn_q x="455" y="485" width="120" height="30">
 	<texture_e>ui_button_ordinary_e</texture_e>
 	<texture_t>ui_button_ordinary_t</texture_t>
 	<texture_h>ui_button_ordinary_h</texture_h>
-		<text font="letterica16">Выход</text>
+		<text font="letterica16">surv_ui_position_informer_btn_q</text>
 	</btn_q>
 	
 	<btn_s x="455" y="450" width="120" height="30">
 	<texture_e>ui_button_ordinary_e</texture_e>
 	<texture_t>ui_button_ordinary_t</texture_t>
 	<texture_h>ui_button_ordinary_h</texture_h>
-		<text font="letterica16">Сохранить</text>
+		<text font="letterica16">surv_ui_position_informer_btn_s</text>
 	</btn_s>
 	
 	<caption1 x="60" y="390" width="480" height="25">
-		<text font="letterica16" r="240" g="217" b="182">Данные о позиции можно сохранить, введите имя!</text>
+		<text font="letterica16" r="240" g="217" b="182">surv_ui_position_informer_caption1</text>
 	</caption1>
 	
 	<caption2 x="60" y="420" width="50" height="25">
-		<text font="letterica16" r="255" g="255" b="0">Имя - </text>
+		<text font="letterica16" r="255" g="255" b="0">surv_ui_position_informer_caption2</text>
 	</caption2>
 
 	<edit_box x="140" y="420" width="430" height="25">

@@ -770,6 +770,15 @@
 			<texture>surv_sep</texture>
 		</separator_separator>
 
+		<cap_language x="8" y="0" width="400" height="34">
+			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_language</text>
+		</cap_language>
+		<list_language x="424" y="7" width="464" height="20" scroll_profile="surv">
+			<options_item entry="g_language" group="mm_opt_gameplay"/>
+			<list_font font="ui_font_surv_small" r="190" g="184" b="170"/>
+			<text_color><e r="214" g="209" b="196"/><d r="100" g="100" b="100"/></text_color>
+		</list_language>
+
 		<cap_difficulty x="8" y="0" width="400" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_difficulty</text>
 		</cap_difficulty>
