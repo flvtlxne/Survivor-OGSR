@@ -1,1555 +1,1555 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="helicrash_body1_dialog_phrase_1">
-		<text>Твою мать... Как больно...</text>
+		<text>Son of a bitch... It hurts like hell...</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_2">
-		<text>Держись!</text>
+		<text>Hang in there!</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_3">
-		<text>Кроме нас никто не уцелел... У меня сломаны рёбра, я не могу... Не могу идти...</text>
+		<text>Nobody else made it... My ribs are broken, I can't... I can't walk...</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_4">
-		<text>Сейчас, подожди. Я найду аптечку!</text>
+		<text>Hold on. I'll find a medkit!</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_5">
-		<text>Нет, сперва надо вызвать помощь. Возьми из ящика аварийный передатчик и свяжись с базой. Там ещё медикаменты, припасы, оружие...</text>
+		<text>No, call for help first. Grab the emergency transmitter from the crate and contact base. There's meds in there too, supplies, weapons...</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_6">
-		<text>Но он заперт!</text>
+		<text>But it's locked!</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_7">
-		<text>Ёлки, куда я ключ-то дел? Может, он у лейтенанта Щукина, проверь. Вон он лежит.</text>
+		<text>Damn it, where the hell did I put the key? Maybe Lieutenant Shchukin has it, check him. He's lying over there.</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_8">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_9">
-		<text>Поспеши! Мы посреди Зоны, кругом мутанты и аномалии, а ты и сам ранен... Стоп, что это? Вроде собаки лают?.. Это слепые псы! Беги!</text>
+		<text>Hurry! We're in the middle of the Zone, mutants and anomalies all around, and you're hurt too... Wait, what's that? Dogs barking?.. Blind dogs! Run!</text>
 	</string>
 	<string id="helicrash_body1_dialog_phrase_10">
-		<text>Чёрт!</text>
+		<text>Shit!</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_1">
-		<text>Оклемался? Ну наконец-то.</text>
+		<text>Back among the living? About time.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_2">
-		<text>Кто ты? Где я?</text>
+		<text>Who are you? Where am I?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_3">
-		<text>В безопасном месте.</text>
+		<text>Somewhere safe.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_4">
-		<text>А как же Лыков? Что с ним?</text>
+		<text>What about Lykov? What happened to him?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_5">
-		<text>Увы, мне удалось спасти только тебя, остальным было уже не помочь. Я нашел тебя в поле, обработал раны, сделал перевязку и притащил сюда. Ты провёл здесь три дня.</text>
+		<text>Sorry, I could only save you, the others were beyond help. I found you in a field, treated your wounds, bandaged you up and dragged you here. You've been out for three days.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_6">
-		<text>Хреново дело... Ты, наверное, сталкер? Охотник за артефактами? Благодарю тебя за помощь, но мне надо связаться с базой...</text>
+		<text>That's bad... You're a stalker, I take it? An artifact hunter? Thanks for the help, but I need to contact my base...</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_7">
-		<text>Не спеши, военный! Ты ещё слишком слаб. К тому же ты очень кстати здесь очутился.</text>
+		<text>Not so fast, soldier! You're still too weak. Besides, you showed up here at just the right time.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_8">
-		<text>Что ты имеешь в виду?</text>
+		<text>What do you mean?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_9">
-		<text>Понимаешь, я здесь обделываю одно дельце... Точнее, дело очень важное и ответственное. Обстоятельства сложились таким образом, что сам я не могу справиться с поставленной передо мной задачей, потому хочу прибегнуть к помощи постороннего лица. То есть тебя.</text>
+		<text>See, I've got a little business going on here... Well, a very important and serious business, actually. Things turned out so that I can't handle the job on my own, so I want to bring in an outsider. Meaning you.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_10">
-		<text>Вынужден отказаться. Я всё-таки военный инженер на службе, так что моя задача теперь одна: как можно быстрее покинуть Зону отчуждения и доложить командованию о крушении.</text>
+		<text>I'll have to pass. I'm a military engineer on duty, so I've only got one job now: get out of the Exclusion Zone as fast as I can and report the crash to command.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_11">
-		<text>Ничего, я подожду. Дело это неспешное... К тому же у тебя нет выбора, понимаешь?</text>
+		<text>That's fine, I'll wait. This business isn't going anywhere... Besides, you don't have a choice, understand?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_12">
-		<text>Ты как-то мутно говоришь... Кто ты вообще такой?</text>
+		<text>You're being real shady... Who the hell are you, anyway?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_13">
-		<text>Скажем так: я человек, который будет держать тебя здесь до тех пор, пока ты не выполнишь пару заданий.</text>
+		<text>Let's put it this way: I'm the man who's going to keep you here until you do a couple of jobs for me.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_14">
-		<text>Блин... Это уже не смешно. Мужик, кто бы ты ни был, знай - я тебе не слуга и не помощник.</text>
+		<text>Damn... This isn't funny anymore. Look, man, whoever you are, get this straight - I'm not your servant and I'm not your helper.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_15">
-		<text>Давай так: я пока что уйду и дам тебе время подумать и осмотреться. Когда ты ещё немного поправишься, я вернусь, и мы продолжим наш разговор.</text>
+		<text>Tell you what: I'll leave for now and give you some time to think and look around. When you've recovered a bit more, I'll come back and we'll pick up where we left off.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_16">
-		<text>Думаешь, что найдешь меня здесь в следующий раз?</text>
+		<text>You think you'll find me here next time?</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_17">
-		<text>Куда ты денешься? В общем, думай и не спеши с выводами.</text>
+		<text>Where are you gonna go? Anyway, think it over and don't jump to conclusions.</text>
 	</string>
 	<string id="lw_stranger_dialog1_phrase_18">
-		<text>Какой-то ты странный.</text>
+		<text>You're a weird one.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_1">
-		<text>Снова ты.</text>
+		<text>You again.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_2">
-		<text>Собственной персоной! Ты подумал над моим предложением?</text>
+		<text>In the flesh! Have you thought about my offer?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_3">
-		<text>Признайся, это ты стащил передатчик из аварийного ящика у вертолёта?</text>
+		<text>Admit it, you swiped the transmitter from the emergency crate at the chopper, didn't you?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_4">
-		<text>Поспешный вывод. Возможно, это были те парни, которых ты там только что повстречал?</text>
+		<text>Jumping to conclusions. Maybe it was those guys you just ran into over there?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_5">
-		<text>Откуда ты знаешь... И что это были за хмыри с пушками? Вообще объясни, чего ты от меня хочешь.</text>
+		<text>How do you know... And who were those creeps with guns? Just tell me what you want from me.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_6">
-		<text>Всё просто: ты работаешь на меня и в качестве награды получаешь свой передатчик, а потом можешь вызвать своих друзей по радио и лететь на все четыре стороны.</text>
+		<text>It's simple: you work for me and get your transmitter as a reward, then you can radio your buddies and fly off wherever you please.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_7">
-		<text>Значит, ты забрал его?</text>
+		<text>So you did take it?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_8">
-		<text>Вот заладил: "ты, не ты"... Какая разница? Пойми, я не хочу, чтобы ты погиб, иначе бы не стал тебя спасать. Да, мне пришлось немного тебя испытать, устроив ту встречу с мародёрами. И раз ты вернулся после этого живым, то это значит, что ты прошел испытание. Эти парни, о которых ты спрашивал, называются мародёрами. Они недавно разведали путь сюда и промышляют тем, что рыщут по ключевым точкам и шарят по всем углам в надежде найти кое-что...</text>
+		<text>There you go again: "was it you, wasn't it you"... What difference does it make? Look, I don't want you dead, otherwise I wouldn't have saved you. Yes, I had to test you a little by setting up that meeting with the marauders. And since you came back alive, that means you passed the test. Those guys you were asking about are called marauders. They recently scouted a way in here, and they make a living prowling the key spots and rummaging through every corner, hoping to find something...</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_9">
-		<text>Что именно?</text>
+		<text>Find what?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_10">
-		<text>Они тащат разные полезные штуки: материальные ценности, дорогие вещи, редкие материалы... Я планирую избавиться от них с твоей помощью.</text>
+		<text>They haul off all sorts of useful stuff: valuables, expensive things, rare materials... I plan to get rid of them with your help.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_11">
-		<text>Этих мародёров много?</text>
+		<text>Are there a lot of these marauders?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_12">
-		<text>Не очень, но проблема в другом. Их постоянно кто-то вербует в среде маргинальных личностей: отсидевших, безработных, бомжей, психов и сталкеров. Группами по 5-8 человек они проникают сюда регулярно.</text>
+		<text>Not really, but that's not the problem. Somebody keeps recruiting them from the dregs of society: ex-cons, the jobless, bums, psychos and stalkers. They sneak in here regularly in groups of five to eight.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_13">
-		<text>Что это вообще за место?</text>
+		<text>What is this place, anyway?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_14">
-		<text>Окрестности деревни Грачи. Один из окраинных регионов Зоны, не представляющий интереса для охотников за артефактами.</text>
+		<text>The outskirts of Grachi Village. One of the fringe areas of the Zone, of no interest to artifact hunters.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_15">
-		<text>Что за работу ты здесь делаешь?</text>
+		<text>What kind of work are you doing here?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_16">
-		<text>Этого я тебе сказать не могу, по крайней мере пока что... Всё, что ты должен делать - это выполнять мои поручения. Они будут рискованными, но даю честное слово, что после окончания моей миссии ты получишь не только свой передатчик, но и щедрую награду. Кроме того, я подскажу тебе самый безопасный путь отсюда.</text>
+		<text>That I can't tell you, at least not yet... All you have to do is carry out my errands. They'll be risky, but you have my word that once my mission is over, you'll get not only your transmitter back but a generous reward too. Plus, I'll show you the safest way out of here.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_17">
-		<text>Звучит странно.</text>
+		<text>Sounds weird.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_18">
-		<text>Понимаю. Однако ситуация именно такая. Что же, теперь я спрашиваю у тебя: задача тебе ясна?</text>
+		<text>I understand. But that's how things are. So now I'm asking you: is the job clear?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_19">
-		<text>То есть я должен торчать здесь, рыскать по окрестностям, периодически сталкиваясь с какими-то утырками, и искать то, не знаю что?</text>
+		<text>So I'm supposed to hang around here, comb the area, bump into some lowlifes every now and then, and look for God knows what?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_20">
-		<text>Да.</text>
+		<text>Yes.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_21">
-		<text>Выбора нет. Провизией и оружием меня обеспечишь?</text>
+		<text>Guess I've got no choice. Will you keep me supplied with food and weapons?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_22">
-		<text>А если я просто возьму тебя за горло и заставлю вернуть имущество прямо здесь и сейчас?</text>
+		<text>And what if I just grab you by the throat and make you hand over my stuff right here, right now?</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_23">
-		<text>Насчет оружия - только пистолет, ничего лучше дать не могу, увы... Вот несколько советов: \n1) Обыщи этот дом и двор, найдёшь кое-что полезное для выживания; \n2) Здесь есть мастерская, можно починить и модифицировать снаряжение; \n3) Есть место для сна, защита от выбросов, даже печка, в которой можно сжигать ненужный хлам; \n4) Отыщи топливо и заведи генератор, что за сараем - электричество тебе пригодится; \n5) Заряди газовый баллон на кухне и активируй лабораторию - штука полезная; \n6) Возьми ПДА на столе, там обозначены ключевые точки; \n7) Здесь встречаются автомобили. Они в плохом состоянии, но их можно починить; \n8) Периодически я буду присылать тебе на ПДА задания, за выполнение которых ты получишь припасы, патроны и прочее; \n А боеприпасы и пищу тебе придётся добывать у мародёров - ты же военный, тебя этому учили. Ближе к делу: я хочу разведать, что они планируют. Предлагаю начать с лагеря в лесу, что западнее, там должен быть их схрон.</text>
+		<text>As for weapons - just a pistol, I can't give you anything better, sorry... Here are a few tips: \n1) Search this house and the yard, you'll find some useful survival stuff; \n2) There's a workshop here where you can repair and modify your gear; \n3) There's a place to sleep, shelter from emissions, even a stove where you can burn useless junk; \n4) Find some fuel and start the generator behind the shed - you'll need the electricity; \n5) Hook up a gas canister in the kitchen and activate the lab - it's a handy thing; \n6) Take the PDA from the table, the key spots are marked on it; \n7) You'll come across cars around here. They're in bad shape, but they can be fixed; \n8) Every now and then I'll send jobs to your PDA, and you'll get supplies, ammo and other stuff for doing them; \n As for ammo and food, you'll have to take them off the marauders - you're a soldier, they trained you for this. Now, down to business: I want to find out what they're planning. I suggest you start with the camp in the forest to the west, they should have a stash there.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_24">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_25">
-		<text>Ты можешь убить меня, но тогда застрянешь здесь надолго и не факт, что выживешь. А будешь работать на меня - твои шансы на возвращение домой возрастут в разы.</text>
+		<text>You can kill me, but then you'll be stuck here for a long time, and you might not even survive. Work for me, and your chances of getting home go way up.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_26">
-		<text>Резонно.</text>
+		<text>Fair enough.</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_27">
-		<text>И помни: я всё вижу и всё знаю. Не пытайся меня надуть!</text>
+		<text>And remember: I see everything and I know everything. Don't try to double-cross me!</text>
 	</string>
 	<string id="lw_stranger_dialog2_phrase_28">
-		<text>Ну-ну...</text>
+		<text>Yeah, yeah...</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_1">
-		<text>Я осмотрел лагерь. Там кто-то сжигал личные вещи на костре.</text>
+		<text>I checked out the camp. Somebody was burning personal belongings in the campfire.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_2">
-		<text>Ещё что нашел?</text>
+		<text>Find anything else?</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_3">
-		<text>Рядом в палатке лежал детектор артефактов. Всё.</text>
+		<text>There was an artifact detector in a tent nearby. That's it.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_4">
-		<text>Мои догадки подтверждаются... Я полагаю, что мародёры хотят заняться сталкерским промыслом - добычей артефактов.</text>
+		<text>Just as I suspected... I think the marauders want to get into the stalker trade - artifact hunting.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_5">
-		<text>С чего бы это им делать? Они же специализируются на другом.</text>
+		<text>Why would they do that? That's not their line of work.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_6">
-		<text>Во-первых, это дело выгодное. Во-вторых, ты не знаешь главного: добывать артефакты из аномалий они собираются не сами, а планируют использовать для этого сталкеров-новичков, "отмычек". Те вещи, сожжённые на костре, скорее всего, принадлежали одному из таких горемык, попавших в лапы к мародёрам. И детектор был заготовлен для этого дела.</text>
+		<text>First, it's profitable. Second, you're missing the main thing: they don't plan on pulling artifacts out of anomalies themselves - they're going to use rookie stalkers for that, "dummies". The stuff burned in that campfire most likely belonged to one of those poor bastards who fell into the marauders' hands. And the detector was set aside for that job.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_7">
-		<text>И что теперь?</text>
+		<text>So now what?</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_8">
-		<text>Мы должны выручить этого новичка из беды. И для этого придётся выяснить, где именно мародёры планируют начать добычу артефактов.</text>
+		<text>We have to get that rookie out of trouble. And for that, we'll need to find out exactly where the marauders plan to start harvesting artifacts.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_9">
-		<text>А это нас вообще касается?</text>
+		<text>Is this any of our business?</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_10">
-		<text>Это касается меня, а значит, и тебя, ибо ты мне помогаешь. Добровольно, заметь это!</text>
+		<text>It's my business, which makes it yours too, since you're helping me. Of your own free will, mind you!</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_11">
-		<text>Лучше не шути так, я нервный...</text>
+		<text>Better not joke like that, I'm the nervous type...</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_12">
-		<text>Расслабься, вояка. И запиши эти координаты: здесь находится крупная аномалия и, как мне кажется, мародёры начнут именно с неё. Твоей задачей будет освободить "отмычку" - обязательно живым! Если он погибнет, то наше с тобой сотрудничество прекратится. Задача ясна?</text>
+		<text>Relax, soldier boy. And write down these coordinates: there's a big anomaly here, and I figure the marauders will start with that one. Your job is to free the "dummy" - and he has to be alive! If he dies, our partnership is over. Is that clear?</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_13">
-		<text>Вполне.</text>
+		<text>Crystal.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_14">
-		<text>Потом приведешь его сюда... А детектор оставь себе - используешь его для собственных нужд.</text>
+		<text>Then bring him here... And keep the detector - use it for your own needs.</text>
 	</string>
 	<string id="lw_stranger_dialog3_phrase_15">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_newbie_dialog1_phrase_1">
-		<text>А вот и ты! Идти сможешь?</text>
+		<text>There you are! Can you walk?</text>
 	</string>
 	<string id="lw_newbie_dialog1_phrase_2">
-		<text>Конечно!</text>
+		<text>Sure!</text>
 	</string>
 	<string id="lw_newbie_dialog1_phrase_3">
-		<text>Тогда следуй за мной.</text>
+		<text>Then follow me.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_1">
-		<text>Там, в сарае, чьи-то останки.</text>
+		<text>There's somebody's remains in the shed over there.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_2">
-		<text>И что? Здесь, в Зоне, на такое часто натыкаешься.</text>
+		<text>So? You run into that kind of thing a lot here in the Zone.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_3">
-		<text>Чей это дом? Кто здесь раньше жил?</text>
+		<text>Whose house is this? Who lived here before?</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_4">
-		<text>Понятия не имею. Когда я нашел это место, то здесь всё было как сейчас. Если эти кости тебе мешают, то возьми лопату в подвале и выбери место за домом... А если хочешь поиграть в детектива, то начни с этого самого подвала.</text>
+		<text>No idea. When I found this place, everything was just like it is now. If those bones bother you, grab the shovel in the basement and pick a spot behind the house... And if you want to play detective, start with that very basement.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_5">
-		<text>Он заперт.</text>
+		<text>It's locked.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_6">
-		<text>Ну, здесь ничем помочь не могу, ибо ключом не располагаю. Хочешь - ищи сам.</text>
+		<text>Well, can't help you there, I don't have the key. Look for it yourself if you want.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_7">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_stranger_scelet_dialog_phrase_8">
-		<text>Чёрт с ним.</text>
+		<text>To hell with it.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_1">
-		<text>Не беспокойся, здесь ты в безопасности.</text>
+		<text>Don't worry, you're safe here.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_2">
-		<text>Спасибо вам, товарищ военный, что выручили меня из плена! Я вам заплачу.</text>
+		<text>Thank you, soldier, for getting me out of there! I'll pay you.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_3">
-		<text>Что с тебя взять, с горемыки? Лучше расскажи, как оказался в этой заднице.</text>
+		<text>What could I take from a poor sap like you? Better tell me how you ended up in this shithole.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_4">
-		<text>Меня зовут Николай, и меня обманули... Хотел заработать денег, искал подработку. Связался с двумя мужиками, которые пообещали взять меня в поход за металлоломом.</text>
+		<text>My name's Nikolai, and I got double-crossed... I wanted to make some money, I was looking for odd jobs. I hooked up with two guys who promised to take me along on a scrap metal run.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_5">
-		<text>...а привели в Зону.</text>
+		<text>...and brought you to the Zone instead.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_6">
-		<text>Верно! Я понял это слишком поздно... Потом на привале они набросились на меня, отобрали вещи, документы и карту, ну и отвели к тому оврагу. Затем пришли вы.</text>
+		<text>Right! I figured it out way too late... Then, when we stopped to rest, they jumped me, took my stuff, my papers and my map, and dragged me to that ravine. Then you showed up.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_7">
-		<text>Лох ты, Колян.</text>
+		<text>You're a sucker, Kolyan.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_8">
-		<text>Знаю... Но как выберусь - больше сюда ни ногой!</text>
+		<text>I know... But once I get out, I'm never setting foot here again!</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_9">
-		<text>Я бы и сам не против отсюда свалить, да не всё так просто.</text>
+		<text>I wouldn't mind getting out of here myself, but it's not that simple.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_10">
-		<text>Как вы здесь оказались?</text>
+		<text>How did you end up here?</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_11">
-		<text>Я военный инженер. Мы летели на Янтарь, везли материалы учёным. Вертолёт упал неподалеку отсюда, выжил только я. Теперь мне надо помочь одному человеку, чтобы он помог мне отсюда выбраться.</text>
+		<text>I'm a military engineer. We were flying to Yantar, bringing supplies to the scientists. The chopper went down not far from here, and I'm the only survivor. Now I have to help a certain man so he'll help me get out of here.</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_12">
-		<text>А если у вас получится... То меня с собой возьмете?</text>
+		<text>And if it works out... Will you take me with you?</text>
 	</string>
 	<string id="lw_newbie_dialog2_phrase_13">
-		<text>Будешь вести себя хорошо - тогда конечно.</text>
+		<text>If you behave yourself - sure.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_1">
-		<text>Почему ты назначил встречу здесь? В убежище безопаснее.</text>
+		<text>Why'd you set up the meeting here? It's safer at the shelter.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_2">
-		<text>Мне не нужны лишние глаза и уши...</text>
+		<text>I don't need any extra eyes and ears...</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_3">
-		<text>Окей, что ты задумал на сей раз?</text>
+		<text>Okay, what are you up to this time?</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_4">
-		<text>Перед нами... Точнее, перед тобой стоит важная задача: ты должен ликвидировать одного из главарей мародёров по кличке Дед. У него стрелка с одним шнырём на окраине этой деревни, что в ложбине, видишь? Ты должен устроить ему засаду, дождаться, пока он придёт, и слить его.</text>
+		<text>We've got... Well, you've got an important job ahead: you have to take out one of the marauder bosses, a guy called Gramps. He's got a meet with one of his errand boys on the edge of this village, down in the hollow, see it? You're going to set up an ambush, wait for him to show and take him out.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_5">
-		<text>Это сложное и опасное задание, такое под силу только спецназовцу!</text>
+		<text>That's a tough and dangerous job, only a spec ops guy could pull it off!</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_6">
-		<text>Не переживай, я тебя подстрахую. Буду наблюдать за ними в бинокль и корректировать твои действия.</text>
+		<text>Don't sweat it, I'll back you up. I'll be watching them through binoculars and talking you through it.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_7">
-		<text>Это издевательство. У главаря, наверное, многочисленная охрана, ты посылаешь меня на верную смерть.</text>
+		<text>This is a joke. The boss probably has a ton of guards, you're sending me to certain death.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_8">
-		<text>Выбора у тебя нет. Пойми это. А так будет хоть какой-то шанс...</text>
+		<text>You've got no choice. Get that through your head. This way you'll at least have some kind of chance...</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_9">
-		<text>Ну ты и сволочь...</text>
+		<text>You're a real bastard...</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_10">
-		<text>Будешь действовать так: спрячешься в сторожке, дождёшься их прихода. Сначала явится тот самый шнырь, он нам не нужен. Вторым придёт главарь с двумя или тремя охранниками. Увидишь его - стреляй на поражение, после чего можешь уходить. Если всё пройдёт удачно, я буду ждать тебя в условленном месте.</text>
+		<text>Here's how you'll play it: hide in the watchman's hut and wait for them to show up. That errand boy will come first, we don't need him. Then the boss will come with two or three guards. When you see him - shoot to kill, and then you can get out of there. If all goes well, I'll be waiting for you at the agreed spot.</text>
 	</string>
 	<string id="lw_stranger_dialog4_phrase_11">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_1">
-		<text>Что на этот раз? В какую задницу ты меня пошлёшь?</text>
+		<text>What now? What kind of shit are you gonna send me into this time?</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_2">
-		<text>Успокойся, военный. Твоё дело - выполнять поручения. Если не нравится, прошу на выход... Голодные мутанты уже слюнки пускают!</text>
+		<text>Calm down, soldier. Your job is to run my errands. If you don't like it, there's the door... The hungry mutants are already drooling!</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_3">
-		<text>Ну-ну.</text>
+		<text>Yeah, yeah.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_4">
-		<text>Итак, после того, как ты ликвидировал Деда, мародёры сидеть сложа руки не станут. Он был одним из самых уважаемых их главарей, и многие захотят отомстить тебе лично.</text>
+		<text>So, now that you've taken out Gramps, the marauders won't just sit on their hands. He was one of their most respected bosses, and a lot of them will want to get even with you personally.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_5">
-		<text>Но без лидера они уже не так организованы.</text>
+		<text>But without a leader they're not as organized anymore.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_6">
-		<text>Дед был лидером одной из пяти шаек, которые в совокупности составляют весь мародёрский контингент в данной местности. Другие главари куда более опасны и жестоки. В общем, у меня созрела одна идея... Назовём это "ловлей на живца".</text>
+		<text>Gramps led one of the five gangs that together make up all the marauders in this area. The other bosses are a lot more dangerous and ruthless. Anyway, I've come up with an idea... Let's call it "fishing with live bait".</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_7">
-		<text>Только не это!</text>
+		<text>Oh no, not that!</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_8">
-		<text>Не ссы, вояка. Мародёров хоть и много, но если ухитриться завалить всех без исключения лидеров, то это сыграет свою роль. Как минимум, они начнут грызню за общак и власть, что отвлечёт их от промысла здесь надолго. Как максимум - деморализует гадов и заставит многих свалить из Зоны вообще. Тогда моя цель и будет достигнута.</text>
+		<text>Don't piss your pants, soldier boy. There may be a lot of marauders, but if we manage to whack every last one of their leaders, it'll make a difference. At the very least, they'll start fighting over the common fund and power, and that'll keep them busy and away from here for a long time. At best, it'll break the bastards' spirit and make a lot of them clear out of the Zone for good. Then my goal will be achieved.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_9">
-		<text>То есть ты хочешь избавиться от этих мародёров? Но зачем тебе это? Кто ты такой?</text>
+		<text>So you want to get rid of these marauders? But why? Who are you?</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_10">
-		<text>Моё имя для тебя не играет никакой роли. Видишь ли, год назад эти уроды заманили в Зону и угробили моего родного брата Сашку, земля ему пухом... После этого я поклялся отомстить. Кто именно из мародёрских главарей несёт за это ответственность, я не знаю, но по своим каналам получил инфу, что идею использовать "отмычек" выдвинул кто-то из них... Теперь ты меня понимаешь?</text>
+		<text>My name doesn't matter to you. See, a year ago those freaks lured my own brother Sashka into the Zone and got him killed, may he rest in peace... After that I swore revenge. I don't know which of the marauder bosses is responsible, but my sources tell me it was one of them who came up with the idea of using "dummies"... Now do you understand?</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_11">
-		<text>Вон оно что... Сочувствую тебе, но всё же это не повод использовать меня. Почему ты сам не возьмешь автомат и не...</text>
+		<text>So that's what it is... I'm sorry for you, but that's still no reason to use me. Why don't you grab a rifle yourself and...</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_12">
-		<text>Ты не знаешь всего, военный. Когда моя миссия здесь будет выполнена, я расскажу тебе всё до конца, а пока что будь добр меня слушаться. Осталось сделать не так много.</text>
+		<text>You don't know the whole story, soldier. When my mission here is done, I'll tell you everything, but for now, be so kind as to do as I say. There's not much left to do.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_13">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_14">
-		<text>Итак, ты выступишь приманкой для другого лидера по кличке Хирург. Он был приятелем Деда, очень его уважал и точно захочет отомстить. Однако никто из мародёров не знает, где находится твоё убежище, поэтому ты отправишься в известное им место и привлечешь к себе внимание. Затем тебе нужно будет дождаться появления Хирурга и ликвидировать его.</text>
+		<text>So, you're going to be bait for another leader, the one they call Surgeon. He was a buddy of Gramps, had a lot of respect for him and will definitely want revenge. But none of the marauders know where your shelter is, so you'll go to a place they know and draw attention to yourself. Then you'll have to wait for Surgeon to show up and take him out.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_15">
-		<text>Привлеку к себе внимание и получу пулю в ответку.</text>
+		<text>I'll draw attention to myself and get a bullet for my trouble.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_16">
-		<text>Нет, Хирург получил свою кличку за то, что мастерски владеет навыками ножевого боя и любит применять их на деле. Так что он пойдёт к тебе первым... Охранники, конечно, будут его страховать, но и ты не мешкай: завалишь гада и сразу руки в ноги.</text>
+		<text>No, Surgeon got his name because he's a master with a knife and loves to put his skills to use. So he'll come at you himself first... Sure, his guards will cover him, but don't you hesitate either: drop the bastard and haul ass right away.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_17">
-		<text>Ты понимаешь, на что меня посылаешь? А сам, небось, будешь наблюдать за всем спектаклем издалека.</text>
+		<text>You realize what you're sending me into? And you'll probably be watching the whole show from a safe distance.</text>
 	</string>
 	<string id="lw_stranger_dialog5_phrase_18">
-		<text>С удовольствием помог бы тебе, но повторяю: я не могу вмешиваться. Удачи тебе.</text>
+		<text>I'd be glad to help you, but I'll say it again: I can't get involved. Good luck.</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_1">
-		<text>Хирург мёртв.</text>
+		<text>Surgeon's dead.</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_2">
-		<text>Замечательно. Понимаю, что тебе пришлось несладко, но не переживай: нам осталось избавиться от двух последних главарей. И если это нам удастся, то обещаю, что не только верну тебе передатчик, но и снабжу хорошей картой Зоны с разведанными тропами, которой пользуюсь сам...</text>
+		<text>Excellent. I know it was rough on you, but don't worry: we've only got the last two bosses left to get rid of. And if we pull it off, I promise I'll not only give you back your transmitter, but also hook you up with a good map of the Zone with scouted trails, the one I use myself...</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_3">
-		<text>Давай уже покончим с ними. Я хочу домой.</text>
+		<text>Let's just finish them off already. I want to go home.</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_4">
-		<text>Два последних главных урода - Дерзкий и Башка. Они тусуются вместе за периметром и сюда наведываются редко, но есть один нюанс: похоже, затронуты финансовые интересы мародёров. Речь идёт о крупной партии артефактов, которую удалось перехватить их подчинённым. Как они это сделали - неизвестно, но, скорее всего, им просто повезло: тормознули какого-то прихабарённого сталкера или же перехватили курьера от торговца... Неважно. Но и Дерзкий, и Башка, по моим данным, недавно прибыли сюда для того, чтобы лично разделить жирный кусок. Делаться это будет, разумеется, тайно, так что нам предстоит сначала получить информацию о месте их встречи.</text>
+		<text>The last two big bastards are Cocky and Noggin. They hang out together beyond the perimeter and rarely come around here, but there's a catch: it looks like the marauders' money is on the line. We're talking about a big batch of artifacts their boys managed to intercept. How they did it is anyone's guess, but most likely they just got lucky: stopped some stalker loaded with loot or intercepted a trader's courier... Doesn't matter. But according to my info, both Cocky and Noggin recently came here to split the fat prize in person. It'll be done in secret, of course, so first we need to find out where they're meeting.</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_5">
-		<text>Что ты предлагаешь?</text>
+		<text>What do you suggest?</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_6">
-		<text>Ты должен сначала "взять языка". У меня на примете есть группа из трёх мародёров, которые тусуются вот в этом районе...</text>
+		<text>First you have to snatch someone for questioning. I've got my eye on a group of three marauders who hang out right around here...</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_7">
-		<text>Если получу инфу о главарях - грохнуть их сразу?</text>
+		<text>If I get info on the bosses - do I whack them right away?</text>
 	</string>
 	<string id="lw_stranger_dialog6_phrase_8">
-		<text>Разумеется. Потом я свяжусь с тобой.</text>
+		<text>Of course. I'll contact you afterward.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_1">
-		<text>Руки за голову, шваль!</text>
+		<text>Hands behind your head, scumbag!</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_2">
-		<text>Не стреляй, братишка! Я тебе денег дам!</text>
+		<text>Don't shoot, bro! I'll give you money!</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_3">
-		<text>Где Дерзкий и Башка?</text>
+		<text>Where are Cocky and Noggin?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_4">
-		<text>Я таких корешей не знаю ваще.</text>
+		<text>Never heard of them dudes, man.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_5">
-		<text>А если я тебе сейчас ствол в ухо вставлю и на курок нажму?</text>
+		<text>And what if I stick a barrel in your ear right now and pull the trigger?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_6">
-		<text>Всё-всё, типа вспомнил! На рембазе старой стрела у них, отвечаю.</text>
+		<text>Okay, okay, I kinda remember now! They got a meet at the old repair depot, I swear.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_7">
-		<text>Катись к чертям.</text>
+		<text>Get the hell out of here.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_8">
-		<text>Живи, мародёр.</text>
+		<text>You get to live, marauder.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_9">
-		<text>Браток, спасибо, что не стал мочить! Слышь, а давай я тебе помогать буду? Чисто бесплатно, как пацан пацану...</text>
+		<text>Thanks for not wasting me, bro! Hey, how about I help you out? Totally free, bro to bro...</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog1_phrase_10">
-		<text>Иди за мной. Я за тобой прослежу.</text>
+		<text>Follow me. I'll be keeping an eye on you.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_1">
-		<text>Ну, что скажешь, мародёрская твоя рожа?</text>
+		<text>So, what do you have to say, you marauder scum?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_2">
-		<text>Начальник, да ты чё, я не при делах ваще.</text>
+		<text>Come on, chief, I ain't got nothin' to do with it, man.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_3">
-		<text>А как же. Скажи ещё, что у тебя руки не по локоть в крови.</text>
+		<text>Yeah, right. Next you'll tell me you don't have blood up to your elbows.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_4">
-		<text>Э-э-э, дядя, а ведь у тебя у самого белы ручки-то не чистые совсем...</text>
+		<text>Hey, mister, your own lily-white hands ain't exactly clean either...</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_5">
-		<text>Ладно, проехали. Чего в Зону припёрся, говори.</text>
+		<text>Fine, forget it. Tell me why you dragged your ass into the Zone.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_6">
-		<text>Меня ваще кинули, сказали, что на север на работу отвезут, а привезли сюда... Не суди строго, начальник, лучше дай сигаретку. Курить хочется - пиздец...</text>
+		<text>They totally screwed me over, man, said they'd take me up north for work and brought me here instead... Don't be too hard on me, chief, just gimme a smoke. I'm dying for a fucking cigarette...</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_7">
-		<text>Потерпишь. Кстати, каким путём ты сюда притопал, помнишь?</text>
+		<text>You'll live. By the way, do you remember which way you came in?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog2_phrase_8">
-		<text>Не, ни хрена. С памятью голимо в последнее время, особенно после ганджубаса... А покурить ты мне, начальник, всё же принеси. Я за это тебе что-то прикольное расскажу.</text>
+		<text>Nah, not a damn thing. My memory's been shit lately, especially after the weed... But you still bring me a smoke, chief. I'll tell you somethin' cool for it.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_1">
-		<text>Что скажешь на этот раз, сволочь?</text>
+		<text>What do you have to say this time, you bastard?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_2">
-		<text>Ты?? Как тебе удалось?.. Впрочем, неважно. Раз ты здесь, значит, либо Гоги меня обманул, либо он оказался тупее, чем я думал... Что тебе нужно от меня? Передатчик?</text>
+		<text>You?? How did you manage... Never mind. If you're here, then either Gogi double-crossed me, or he turned out to be dumber than I thought... What do you want from me? The transmitter?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_3">
-		<text>Просто так ты не уйдешь.</text>
+		<text>You're not getting off that easy.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_4">
-		<text>Я же оставил тебе нож за плинтусом, ты нашел его?.. Вижу, что тебе хочется со мной поквитаться, но выслушай меня в последний раз.</text>
+		<text>I left you a knife behind the baseboard, did you find it?.. I can see you want to get even with me, but hear me out one last time.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_5">
-		<text>Говори.</text>
+		<text>Talk.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_6">
-		<text>Заткнись и сдохни!</text>
+		<text>Shut up and die!</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_7">
-		<text>Благодарю. Вся эта история, участником которой ты поневоле стал, является не просто афёрой хитрого сталкера. На самом деле я не сталкер вообще. Уже два года я, сотрудник Службы безопасности Украины, нахожусь здесь и работаю "под прикрытием". Ранее я просто собирал информацию, но месяц назад получил ответственное задание: разыскать и доставить в нужное место одну чрезвычайно важную вещь. Важную в первую очередь для безопасности государства.</text>
+		<text>Thank you. This whole story you got dragged into isn't just some sly stalker's scam. Truth is, I'm not a stalker at all. I'm an officer of the Security Service of Ukraine, and I've been here undercover for two years now. At first I was just gathering intel, but a month ago I got a serious assignment: find one extremely important item and deliver it to the right place. Important first and foremost for national security.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_8">
-		<text>Продолжай.</text>
+		<text>Go on.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_9">
-		<text>Дело в том, что ещё во времена второй катастрофы на ЧАЭС произошло одно ЧП: во время "пробоя" ноосферы Земли над этим местом чернобыльской зоны на орбите находился секретный военный спутник-шпион. Чей он был - лично мне неизвестно, но факт в том, что после аварии он вышел из строя и рухнул где-то здесь - в окрестностях деревни Грачи... Поскольку блок с модулем памяти был хорошо защищён, он уцелел, и моей задачей было найти его и доставить в руки наших аналитиков. Задача эта осложнилась тем, что это была территория Зоны, к тому же здесь промышляли банды мародёров. Когда я прибыл сюда, то сразу же определил место падения спутника: это был тот самый "Чёрный овраг", где ты недавно спасал "отмычку". Обследовав это место, я понял, что модуль памяти уцелел, но кто-то нашел его до меня.</text>
+		<text>The thing is, back during the second disaster at the ChNPP there was an incident: when the Earth's noosphere was "breached", a secret military spy satellite was in orbit over this part of the Chernobyl Zone. Whose it was, I personally don't know, but the fact is that after the disaster it failed and crashed somewhere around here - near Grachi Village... Since the memory module unit was well protected, it survived, and my job was to find it and get it into the hands of our analysts. It got complicated because this was Zone territory, and on top of that, marauder gangs were operating here. As soon as I got here, I pinpointed the crash site: it was that very "Black Ravine" where you saved the "dummy" not long ago. After checking the place out, I realized the memory module had survived, but somebody had found it before me.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_10">
-		<text>Мародёры подсуетились?</text>
+		<text>The marauders beat you to it?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_11">
-		<text>Увы, да. Вскоре мне удалось выйти на связь с тем самым Гоги, который был лидером одной из местных шаек. Он детально описал нужную мне вещь и дал понять, что в курсе моей миссии здесь. Кто-то "слил" информацию о нашей операции мародёрам...</text>
+		<text>Unfortunately, yes. Soon I managed to get in touch with that same Gogi, who led one of the local gangs. He described the item I needed in detail and made it clear he knew about my mission here. Somebody leaked info about our operation to the marauders...</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_12">
-		<text>Как военный могу сказать, что грош цена такой организации...</text>
+		<text>Speaking as a soldier, an outfit like that isn't worth a damn...</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_13">
-		<text>С этим разберутся в штабе. Мне пришлось пойти с ним на сотрудничество. Гоги поставил одно условие: я должен был помочь ему избавиться от лидеров всех конкурирующих банд, действующих в округе. Таким образом он хотел взять под контроль всю близлежащую территорию.</text>
+		<text>HQ will sort that out. I had to cooperate with him. Gogi set one condition: I had to help him get rid of the leaders of all the rival gangs operating in the area. That way he wanted to take control of all the surrounding territory.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_14">
-		<text>Зачем?</text>
+		<text>What for?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_15">
-		<text>Это бизнес. Бригады мародёров тащат не только разнокалиберный хлам, но и ценные артефакты, и в их общаках оседают значительные суммы. В принципе, это те же самые сталкеры, только действующие куда более "грязными" методами: если у сталкеров в приоритете добыча артефактов из аномалий, то мародёры не гнушаются ничем. Избавившись от конкурентов, Гоги через своих людей планировал получить доступ к общакам всех банд. А мне пришлось работать на него и врать тебе.</text>
+		<text>It's business. Marauder crews haul off not just all kinds of junk, but valuable artifacts too, and serious money piles up in their common funds. Basically they're the same as stalkers, just with much "dirtier" methods: stalkers mostly pull artifacts out of anomalies, but marauders won't stop at anything. With the competition gone, Gogi planned to get access to every gang's common fund through his people. And I had to work for him and lie to you.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_16">
-		<text>История с погибшим братом, как я понял, тоже выдумка.</text>
+		<text>And the story about your dead brother was made up too, I take it.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_17">
-		<text>Да. Прошу меня извинить, но я был вынужден воспользоваться случаем. Тем более что ты на своём вертолёте рухнул как снег на голову.</text>
+		<text>Yes. I apologize, but I had to take the opportunity. Especially since you dropped out of the sky in that chopper of yours out of nowhere.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_18">
-		<text>Почему упал наш вертолёт?</text>
+		<text>Why did our chopper go down?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_19">
-		<text>Понятия не имею.</text>
+		<text>No idea.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_20">
-		<text>Зачем ты сдал меня мародёрам?</text>
+		<text>Why did you sell me out to the marauders?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_21">
-		<text>Таково было условие сделки... Я планировал выручить тебя, клянусь! Просто первым делом хотел удостовериться, что Гоги мне не соврал насчёт модуля... Он дал мне координаты схрона с ним, и я спешил проверить информацию.</text>
+		<text>That was part of the deal... I was planning to get you out, I swear! I just wanted to make sure first that Gogi hadn't lied to me about the module... He gave me the coordinates of the stash where it was, and I was rushing to check it out.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_22">
-		<text>Непростительная наивность для человека из СБУ. Ладно, где мой передатчик?</text>
+		<text>Unforgivably naive for an SBU man. Fine, where's my transmitter?</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_23">
-		<text>Передатчик, к сожалению, оказался разбит. Не переживай, у меня имеется план отхода, о карте я тебе не врал. И карта тоже есть.</text>
+		<text>Unfortunately, the transmitter turned out to be smashed. Don't worry, I've got an escape plan, I didn't lie to you about the map. And I do have the map.</text>
 	</string>
 	<string id="lw_stranger_dialog7_phrase_24">
-		<text>Ну так показывай!</text>
+		<text>So show me!</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_1">
-		<text>Можешь вспомнить дорогу сюда? Как тебя вели?</text>
+		<text>Can you remember the way here? Which way did they bring you?</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_2">
-		<text>Вряд ли. Мы шли ночью, а карту у меня отобрали ещё у периметра.</text>
+		<text>Not really. We walked at night, and they took my map away back at the perimeter.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_3">
-		<text>Скверно.</text>
+		<text>That's bad.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_4">
-		<text>Не переживайте, я думаю, что нас не бросят в беде! Вот прям чувство у меня такое.</text>
+		<text>Don't worry, I don't think they'll leave us hanging! I've got this feeling, you know?</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_5">
-		<text>Ну, если у тебя такое чувство, значит, точно не бросят, угу...</text>
+		<text>Well, if you've got a feeling, then they definitely won't, uh-huh...</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_6">
-		<text>Ой, да ладно, чего вы? Давайте я вам один секрет расскажу. Когда я был в плену у мародёров, они привели меня к той аномалии, чтобы...</text>
+		<text>Oh, come on, what's with you? Let me tell you a secret. When the marauders were holding me, they took me to that anomaly to...</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_7">
-		<text>Заставить добывать из неё артефакты. Я в курсе.</text>
+		<text>Make you pull artifacts out of it. I know.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_8">
-		<text>Главное, что они возились с каким-то научным прибором, который называли "датчиком". Вроде бы он должен был сигнализировать о том, имеются ли в аномальной зоне артефакты, то есть стоит ли туда лезть вообще. По их разговорам я понял, что обращаться с ним они не умели, потому решили показать прибор какому-то своему "бугру", который должен был находиться где-то в этом месте... Не желаете проверить? Такой прибор и нам бы пригодился.</text>
+		<text>The thing is, they were messing around with some scientific device they called a "sensor". It was supposed to signal whether there are any artifacts in an anomalous zone, meaning whether it's even worth going in. From their talk I figured they didn't know how to use it, so they decided to show the device to some "big shot" of theirs who was supposed to be somewhere around here... Wanna check it out? A device like that would come in handy for us too.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_9">
-		<text>Конечно, давай координаты.</text>
+		<text>Sure, give me the coordinates.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_10">
-		<text>В другой раз.</text>
+		<text>Some other time.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_11">
-		<text>Другого раза может и не быть: мародёры - разгильдяи ещё те.</text>
+		<text>There might not be another time: those marauders are a real sloppy bunch.</text>
 	</string>
 	<string id="lw_newbie_dialog3_phrase_12">
-		<text>Вот здесь:</text>
+		<text>Right here:</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_1">
-		<text>Мы люди серьезные, потому сразу к делу. Блок при тебе?</text>
+		<text>We're serious people, so let's get right down to business. Do you have the unit on you?</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_2">
-		<text>Нет.</text>
+		<text>No.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_3">
-		<text>Знал, что ты не простак... Твои условия.</text>
+		<text>Knew you weren't a pushover... Name your terms.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_4">
-		<text>Выведете меня из Зоны?</text>
+		<text>Will you get me out of the Zone?</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_5">
-		<text>Соглашайся. Карта у нас хорошая, за неё заплачены большие деньги. Если заблудимся, можно будет выйти на связь со сталкером-проводником, который нанят заранее. Так что не переживай.</text>
+		<text>Take the deal. We've got a good map, big money was paid for it. If we get lost, we can contact a stalker guide we hired in advance. So don't worry.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_6">
-		<text>Блок находится в надёжном месте.</text>
+		<text>The unit is in a safe place.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_7">
-		<text>Я передумал.</text>
+		<text>I changed my mind.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_8">
-		<text>Тогда сообщи нам его координаты... Что за... Ты "хвост" притащил??</text>
+		<text>Then give us its coordinates... What the... Did you bring a "tail" with you??</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_9">
-		<text>...нет!</text>
+		<text>...no!</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_10">
-		<text>Так не пойдёт. Не захочешь отдавать - заставим. У нас есть специалисты по этому делу, так что подумай ещё раз.</text>
+		<text>That won't work. If you won't hand it over, we'll make you. We've got specialists for that kind of thing, so think again.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_11">
-		<text>Я не выдаю государственные тайны!</text>
+		<text>I don't give away state secrets!</text>
 	</string>
 	<string id="kpp_merc_lider_dialog1_phrase_12">
-		<text>Подумаю...</text>
+		<text>I'll think about it...</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_1">
-		<text>Старший лейтенант Дегтярёв, отдел специального назначения Службы безопасности Украины. Кто вы такой?</text>
+		<text>First Lieutenant Degtyarev, Special Operations Department, Security Service of Ukraine. Who are you?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_2">
-		<text>[...сообщить имя и звание]</text>
+		<text>[...state name and rank]</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_3">
-		<text>В данный момент наше ведомство проводит здесь спецоперацию. Доложите, что вы делаете в данном районе и как связаны с этими неизвестными лицами в бункере?</text>
+		<text>Our agency is currently conducting a special operation here. Report what you're doing in this area and how you're connected to these unidentified persons in the bunker.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_4">
-		<text>Мы летели на Янтарь, везли материалы учёным. Транспортный Ми-6, борт № 77. Потерпели крушение в этом регионе несколько дней назад. </text>
+		<text>We were flying to Yantar, bringing supplies to the scientists. Mi-6 transport, tail number 77. We crashed in this area a few days ago. </text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_5">
-		<text>Слышал об этом.</text>
+		<text>I heard about that.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_6">
-		<text>Я - единственный выживший. Чтобы получить возможность безопасно выбраться из Зоны отчуждения, вступил в контакт с местными сталкерами... Дальнейшие события привели меня сюда.</text>
+		<text>I'm the only survivor. To get a chance to safely make it out of the Exclusion Zone, I made contact with local stalkers... Further events led me here.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_7">
-		<text>Блок памяти у вас?</text>
+		<text>Do you have the memory unit?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_8">
-		<text>Никак нет, в надёжном месте. Могу указать на карте.</text>
+		<text>Negative, sir, it's in a safe place. I can mark it on the map.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_9">
-		<text>Хорошо. Сейчас мы должны задержать этих вооружённых людей как нарушителей периметра Зоны... Стоп! Внимание, потенциальный противник!! Отряд, боевая готовность!</text>
+		<text>Good. Right now we have to detain these armed men for violating the Zone perimeter... Hold it! Heads up, possible hostiles!! Squad, combat readiness!</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_10">
-		<text>Вот блин...</text>
+		<text>Oh, crap...</text>
 	</string>
 	<string id="sbu_comand_lider_dialog2_phrase_1">
-		<text>Похоже, мы в окружении. Какие будут указания?</text>
+		<text>Looks like we're surrounded. What are your orders?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog2_phrase_2">
-		<text>Не на тех напали! Штурмовой Ми-24 седьмой авиагруппы уже вылетел с военной базы под Черниговом. Всё, что нам нужно - продержаться до его прибытия. Задача ясна?</text>
+		<text>They picked the wrong guys to mess with! A Mi-24 gunship from the Seventh Air Group has already taken off from the military base near Chernigov. All we have to do is hold out until it gets here. Is that clear?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog2_phrase_3">
-		<text>Так точно.</text>
+		<text>Yes, sir.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_1">
-		<text>Как вы, лейтенант?</text>
+		<text>How are you, Lieutenant?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_2">
-		<text>Потрепали они нас знатно, хорошо, что я надел усиленный бронекостюм... Наёмники уничтожены? Блок у вас?</text>
+		<text>They roughed us up pretty good, it's a good thing I put on a reinforced armor suit... Are the mercenaries eliminated? Do you have the unit?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_3">
-		<text>Так точно. Координаты схрона с блоком сообщаю вам.</text>
+		<text>Yes, sir. I'm sending you the coordinates of the stash with the unit.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_4">
-		<text>Замечательно, наши аналитики заберут его. Теперь - отход. Присоединяйтесь к моей группе.</text>
+		<text>Excellent, our analysts will pick it up. Now - we pull out. Join my group.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_5">
-		<text>Есть! (покинуть Зону)</text>
+		<text>Yes, sir! (leave the Zone)</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_6">
-		<text>Товарищ лейтенант, разрешите действовать самостоятельно. (остаться в Зоне)</text>
+		<text>Lieutenant, sir, request permission to act on my own. (stay in the Zone)</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_7">
-		<text>Разрешаю. Но если передумаете - вот карта. Воспользовавшись ею, вы в любой момент сможете безопасно покинуть Зону. Благодарю за службу и даю вам последнюю команду - выжить.</text>
+		<text>Permission granted. But if you change your mind - here's a map. With it you can leave the Zone safely at any time. Thank you for your service, and here's your last order - survive.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_8">
-		<text>Будет сделано.</text>
+		<text>Will do.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_1">
-		<text>Агенты СБУ нейтрализованы.</text>
+		<text>The SBU agents are neutralized.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_2">
-		<text>Отличная работа, военный! Мой босс щедро с тобой рассчитается, а я лично помогу тебе с документами, если захочешь податься в эмиграцию. Всё-таки сбить Ми-24 - это не каждый сумеет.</text>
+		<text>Great work, soldier! My boss will pay you generously, and I'll personally help you with papers if you want to leave the country. Not everybody can shoot down a Mi-24, after all.</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_3">
-		<text>Что теперь?</text>
+		<text>What now?</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_4">
-		<text>Всё просто: ты даёшь нам координаты своего схрона с блоком памяти, мы выводим тебя из этого пекла и расстаёмся довольные друг другом. Итак?</text>
+		<text>It's simple: you give us the coordinates of your stash with the memory unit, we get you out of this hellhole, and we part ways happy with each other. So?</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_5">
-		<text>Вот координаты. Я готов выдвигаться прямо сейчас. (покинуть Зону)</text>
+		<text>Here are the coordinates. I'm ready to move out right now. (leave the Zone)</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_6">
-		<text>Вот координаты. Но с вами не пойду - есть ещё дела. (остаться в Зоне)</text>
+		<text>Here are the coordinates. But I'm not going with you - I've still got things to do. (stay in the Zone)</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_7">
-		<text>Как скажешь, военный! Но если всё-таки захочешь отсюда уйти - вот электронная карта местности с безопасными тропами. Кстати, из тебя получился бы неплохой наёмник, если захочешь поработать лично на меня - вот визитка... До встречи в Монако!</text>
+		<text>Whatever you say, soldier! But if you do decide to get out of here after all - here's an electronic map of the area with safe trails. By the way, you'd make a pretty good mercenary. If you want to work for me personally - here's my card... See you in Monaco!</text>
 	</string>
 	<string id="kpp_merc_lider_dialog2_phrase_8">
-		<text>До встречи.</text>
+		<text>See you.</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_1">
-		<text>А, это ты! Только не мешай.</text>
+		<text>Oh, it's you! Just don't get in the way.</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_2">
-		<text>Наконец-то я нашел тебя. Рад, что ты жив, товарищ по несчастью.</text>
+		<text>Finally I found you. Glad you're alive, brother in misfortune.</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_3">
-		<text>Тихо, не кричи! Разве не видишь - они открываются!</text>
+		<text>Quiet, don't shout! Can't you see - they're opening!</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_4">
-		<text>Что открывается?</text>
+		<text>What's opening?</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_5">
-		<text>Открываются... Врата... Большие чёрные врата открываются...</text>
+		<text>Opening... The gates... The great black gates are opening...</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_6">
-		<text>Ты не в себе.</text>
+		<text>You're out of your mind.</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_7">
-		<text>Голос, он обращается ко мне. Это он, Армадеус! Я слышу тебя, господин! Сейчас я присоединюсь к тебе и покину этот несовершенный мир...</text>
+		<text>The voice, it speaks to me. It's him, Armadeus! I hear you, my lord! I shall join you now and leave this imperfect world...</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_8">
-		<text>Ты что, вообще что ли с катушек съехал или водки обожрался?</text>
+		<text>What, have you gone completely nuts or just drunk yourself stupid?</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_9">
-		<text>Друг, давай отправимся вместе в чудесный край огненной зари! Во славу Армадеуса! Присоединяйся.</text>
+		<text>Friend, let us journey together to the wondrous land of the fiery dawn! For the glory of Armadeus! Join me.</text>
 	</string>
 	<string id="lost_soldier_dialog1_phrase_10">
-		<text>Ну тебя к чёрту!</text>
+		<text>The hell with you!</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_1">
-		<text>Ну, что интересного расскажешь?</text>
+		<text>So, got anything interesting to tell me?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_2">
-		<text>Слышь, начальник, а хош я тебе инфу прикольную солью?</text>
+		<text>Yo, chief, wanna hear some cool info?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_3">
-		<text>Полезная информация от мародёра? Не верю.</text>
+		<text>Useful information from a marauder? I don't buy it.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_4">
-		<text>Да я те атвечаю, там такая маза, что ёбаный в рот! Кароче, месяц назад мы с пацанами раскуривались на одной полянке, а у Пиндоса спички закончились, он и говорит: "щас, типа, пайду принесу". Ну и свалил. Мы ждали-ждали, потом слышим, он орёт типа: "ай, чиста не надо" и вся такая хуйня. Мы на стрёме, волыны расчехлили, потом на полянку к нам такое мурло выскочило, что просто пиздец! Пацаны шмальнули каждый по разу - ему похуй ваще. Мурло-то на пантеру похоже было, стрёмное такое.</text>
+		<text>I swear on my mama, it's a fuckin' sweet deal, man! So, like, a month ago me and the boys were gettin' high in this clearing, and Yankee ran outta matches, so he goes: "hold up, I'll go grab some". And he takes off. We wait and wait, then we hear him yellin' like "oh shit, no, please" and all that crap. We're on edge, pull out our pieces, then this ugly-ass thing jumps out into the clearing, total fuckin' nightmare! Every one of the boys pops off a shot at it - it don't give a shit. The freak looked kinda like a panther, creepy as hell.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_5">
-		<text>Возможно, это была химера?</text>
+		<text>Maybe it was a chimera?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_6">
-		<text>Химера, хуера, - я не заценил, потому что свалил нахрен. Но это всё херня, начальник. Я жеж главного не сказал: у Пиндоса, которого то мурло схавало, крутой артефакт был. Ясен пень, что не помешало бы его запиндюрить себе...</text>
+		<text>Chimera, schmimera - I didn't stick around to check it out, I got the fuck outta there. But that's all bullshit, chief. I ain't told you the main thing yet: Yankee, the guy that freak ate, had a sweet artifact on him. No shit it'd be nice to snag it for yourself...</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_7">
-		<text>Согласен. Где это произошло?</text>
+		<text>Agreed. Where did it happen?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_8">
-		<text>Э-э-э, начальник, ты мне - я тебе. Без абид, чисто, это так по-пацански полагается делать: если берешь чё-то с общака, то и подкинуть надо...</text>
+		<text>Whoa, chief, you scratch my back, I scratch yours. No offense, but that's how it works with real guys: you take somethin' outta the common fund, you gotta chip in too...</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_9">
-		<text>Угу, конечно. Говори цену.</text>
+		<text>Uh-huh, sure. Name your price.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_10">
-		<text>Пять штукарей - и всё на мази.</text>
+		<text>Five grand - and we're all good.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_11">
-		<text>Окей, вот 5000. Показывай место.</text>
+		<text>Okay, here's 5000. Show me the place.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog3_phrase_12">
-		<text>Таким хитрожопым мародёрам, как ты, я ничего не даю.</text>
+		<text>I don't give anything to smartass marauders like you.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_1">
-		<text>Приветствую, военный! Не стреляй, я не мародёр.</text>
+		<text>Greetings, soldier! Don't shoot, I'm not a marauder.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_2">
-		<text>Что ты здесь делаешь?</text>
+		<text>What are you doing here?</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_3">
-		<text>Охочусь на химеру. Здесь её логово, я нашел его вчера и устроил засаду. Тварь пришла, и мне удалось её подранить. Не встречал химеру поблизости?</text>
+		<text>Hunting a chimera. Its lair is here, I found it yesterday and set up an ambush. The beast came, and I managed to wound it. Have you run into a chimera nearby?</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_4">
-		<text>Как раз встретил. И добил.</text>
+		<text>Actually, I did. And finished it off.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_5">
-		<text>Ты сделал за меня мою работу... Очень хорошо.</text>
+		<text>You did my job for me... Very good.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_6">
-		<text>Я точно знаю, что в этом ящике должен находиться ценный артефакт...</text>
+		<text>I know for a fact there's supposed to be a valuable artifact in this box...</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_7">
-		<text>Да, там лежал "Колобок". Я забрал его.</text>
+		<text>Yeah, there was a "Kolobok" in there. I took it.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_8">
-		<text>Верни его мне, я тот, кому он принадлежит.</text>
+		<text>Give it back to me, it's mine.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_9">
-		<text>Понимаешь, какое дело: как раз на такой артефакт у меня заключён контракт, и я не хочу подводить клиента. Однако взамен могу предложить тебе другой, не менее ценный артефакт - "Пламя". Согласен?</text>
+		<text>See, here's the thing: I've got a contract for exactly that kind of artifact, and I don't want to let my client down. But in exchange I can offer you another artifact, just as valuable - a "Flame". Deal?</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_10">
-		<text>Слушай, это как-то не по-честному. Я убил твою химеру, а ты зажал мой собственный артефакт.</text>
+		<text>Look, that's not exactly fair. I killed your chimera, and you're holding out on my own artifact.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_11">
-		<text>Военный, я - наёмник, и воля клиента для меня - закон. Я не отдам тебе "Колобок" и не проси. Лучше возьми то, что я предлагаю взамен, иначе останешься вообще с пустыми руками.</text>
+		<text>Soldier, I'm a mercenary, and the client's will is law to me. I won't give you the "Kolobok", so don't even ask. Better take what I'm offering in exchange, or you'll walk away empty-handed.</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_12">
-		<text>Нет, так дело не пойдёт. Отдавай мне мой артефакт!</text>
+		<text>No, that's not how this is gonna go. Give me my artifact!</text>
 	</string>
 	<string id="chimera_hunter_dialog1_phrase_13">
-		<text>Хорошо, я возьму "Пламя".</text>
+		<text>Fine, I'll take the "Flame".</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_1">
-		<text>В натуре, спасибо за то, что собаку слил.</text>
+		<text>Seriously, man, thanks for wasting that dog.</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_2">
-		<text>Где вы с Завхозом спрятали "общак"?</text>
+		<text>Where did you and Quartermaster hide the common fund?</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_3">
-		<text>Короче, вот здесь на карте...</text>
+		<text>So, it's right here on the map...</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_4">
-		<text>Как пройти аномалию, которая его защищает?</text>
+		<text>How do I get past the anomaly that's guarding it?</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_5">
-		<text>Пошарься по кустам рядом, послушай, что ворона на кресте каркнет.</text>
+		<text>Poke around the bushes nearby, listen to what the crow on the cross has to say.</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_6">
-		<text>Что за бред?</text>
+		<text>What kind of nonsense is that?</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_7">
-		<text>Не бред, всё пучком... Всё, кароче, мне раскумариться надо.</text>
+		<text>Ain't nonsense, it's all good... That's it, man, I gotta get my fix.</text>
 	</string>
 	<string id="zavhoz_friend_dialog1_phrase_8">
-		<text>Смотри, если обманул.</text>
+		<text>You'd better not be double-crossing me.</text>
 	</string>
 	<string id="maroder_companion_dialog1_phrase_1">
-		<text>Ништяк, бугор. Командуй.</text>
+		<text>Sweet, boss. You call the shots.</text>
 	</string>
 	<string id="maroder_companion_dialog1_phrase_2">
-		<text>Я те не мент, чтобы команды раздавать. Просто сливаем этого утырка-инженера и идём бухать.</text>
+		<text>I ain't no cop to be barkin' orders. We just waste this punk engineer and go get wasted.</text>
 	</string>
 	<string id="maroder_companion_dialog1_phrase_3">
-		<text>Всё пучком, бугор! Его уже нет.</text>
+		<text>All good, boss! He's history.</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_1">
-		<text>Бля... Помираю...</text>
+		<text>Fuck... I'm dyin'...</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_2">
-		<text>Что случилось?</text>
+		<text>What happened?</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_3">
-		<text>Меня кореш подставил... Кароче, мы в аномалию залезли, чтоб части спутника пощупать... Он, сука, все таблетки от радиации себе загрёб, а мне какие-то левые дал... Я так нахватался, что вырубился прямо здесь, а он свалил...</text>
+		<text>My buddy screwed me over... See, we climbed into the anomaly to get our hands on some satellite parts... That bitch grabbed all the anti-rad pills for himself and gave me some fake crap... I got so much radiation I passed out right here, and he split...</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_4">
-		<text>Как его звали и куда он ушел?</text>
+		<text>What was his name and where did he go?</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_5">
-		<text>Медвежатником кликали этого урода... Он сейфы вскрывал хорошо... Теперь он пошел ящик военных у разбитого БТРа доламывать... Всё, не могу.</text>
+		<text>That freak goes by Safecracker... He was good at crackin' safes... Now he's gone to finish bustin' open the army crate by the wrecked APC... That's it, I can't...</text>
 	</string>
 	<string id="razlom_wound_maroder_dialog1_phrase_6">
-		<text>Надо его опередить.</text>
+		<text>I've got to beat him to it.</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_1">
-		<text>Здорово, мужик. Кто ты и что тут делаешь?</text>
+		<text>Hey there, man. Who are you and what are you doing here?</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_2">
-		<text>Да вот, трактор чиню. Слушай, уважаемый, а не подскажешь ли, как мне рощицу вот эту вот обойти? На карте её нету.</text>
+		<text>Oh, just fixing my tractor. Say, friend, could you tell me how to get around this here grove? It's not on the map.</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_3">
-		<text>А в чём проблема? Здесь относительно безопасно, мародёров не видно, монстров тоже.</text>
+		<text>What's the problem? It's relatively safe here, no marauders around, no monsters either.</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_4">
-		<text>Каких ещё монстров?</text>
+		<text>What monsters?</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_5">
-		<text>Ну каких... Кабаны там, псевдопсы. Контролёры одни чего стоят!</text>
+		<text>Well, you know... Boars, pseudodogs. And the controllers, those are something else!</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_6">
-		<text>Эх... Дурак ты. Сказал бы "зомби" или "кровосос" - ладно, но нас-то, контролёров, за что монстрами обзывать?!</text>
+		<text>Eh... You're a fool. If you'd said "zombies" or "bloodsuckers", fine, but why call us controllers monsters?!</text>
 	</string>
 	<string id="traktor_npc_dialog_phrase_7">
-		<text>Не понял.</text>
+		<text>Come again?</text>
 	</string>
 	<string id="lw_newbie_dialog4_phrase_1">
-		<text>Как дела, салага?</text>
+		<text>How's it going, greenhorn?</text>
 	</string>
 	<string id="lw_newbie_dialog4_phrase_2">
-		<text>Живот болит, ногу натёр. И домой хочется...</text>
+		<text>My stomach hurts, I've got a blister on my foot. And I want to go home...</text>
 	</string>
 	<string id="lw_newbie_dialog4_phrase_3">
-		<text>Не вешай нос, боец. Прорвёмся.</text>
+		<text>Chin up, soldier. We'll pull through.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog4_phrase_1">
-		<text>Ну что, воровская твоя рожа, небось, обратно хочется, в банду?</text>
+		<text>So, you thieving scum, bet you'd like to go back to your gang, huh?</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog4_phrase_2">
-		<text>Э-э-э, нет, начальник, туда мне уже путь закрыт, потому что по понятиям я типа "сукой" считаюсь. Потому что тебе помогал.</text>
+		<text>Whoa, no, chief, that road's closed for me now, 'cause by the code I'm, like, a "snitch" now. 'Cause I helped you out.</text>
 	</string>
 	<string id="hostage_scenar_maroder_dialog4_phrase_3">
-		<text>Да, ты в жопе, мародёр! Раз так, то веди себя смирно.</text>
+		<text>Yeah, you're screwed, marauder! So behave yourself.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_1">
-		<text>Руки вверх!</text>
+		<text>Hands up!</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_2">
-		<text>Потише, дядя, у тебя ведь даже ствола нет.</text>
+		<text>Easy there, pal, you don't even have a gun.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_3">
-		<text>Хи-хи-хи... А ты хитёр. Так далеко забрался!</text>
+		<text>Hee-hee-hee... Aren't you a sly one. Made it this far!</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_4">
-		<text>Подожди, ты кто такой вообще? Мародёр? Сталкер?</text>
+		<text>Wait, who are you, anyway? A marauder? A stalker?</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_5">
-		<text>Не-е-ет, я не такой! Слушай, меня тут попросили тебе кое-что передать.</text>
+		<text>No-o-o, I'm not like that! Listen, somebody asked me to pass something on to you.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_6">
-		<text>Кто тебя попросил?</text>
+		<text>Who asked you?</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_7">
-		<text>Мой хозяин, его зовут Армадеус. Слышал о нём?</text>
+		<text>My master, his name is Armadeus. Heard of him?</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_8">
-		<text>Нет, не слышал.</text>
+		<text>No, never heard of him.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_9">
-		<text>Да, слышал. Пилот упоминал это имя, но он сошел с ума и...</text>
+		<text>Yeah, I have. The pilot mentioned that name, but he went crazy and...</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_10">
-		<text>Как так? Ну, это неважно, слушай и запоминай: тирлим-бом-бом, тирлим-бом-бом!</text>
+		<text>How about that? Well, never mind, listen and remember: tiddly-pom, tiddly-pom!</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_11">
-		<text>Чего?!</text>
+		<text>What?!</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_12">
-		<text>Ха-ха-ха-ха! Купился, да? Я тоже хитёр.</text>
+		<text>Ha-ha-ha-ha! Fell for it, didn't you? I'm sly too.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_13">
-		<text>Ты ненормальный.</text>
+		<text>You're nuts.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_14">
-		<text>А между прочим, в шкафу, что в доме, кое-что лежит. И ждёт, пока его найдут.</text>
+		<text>By the way, there's something lying in the cupboard in the house. Waiting to be found.</text>
 	</string>
 	<string id="lw_mad_npc_dialog1_phrase_15">
-		<text>В каком доме?</text>
+		<text>What house?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_1">
-		<text>Наконец-то! Приветствую вас, товарищ по несчастью.</text>
+		<text>Finally! Greetings, my brother in misfortune.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_2">
-		<text>Здравствуйте... Вы заблудились?</text>
+		<text>Hello... Are you lost?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_3">
-		<text>Хуже. Этот психофаг крепко в меня вцепился!</text>
+		<text>Worse. That psychophage has got a firm grip on me!</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_4">
-		<text>Психо... кто?</text>
+		<text>Psycho... what?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_5">
-		<text>Психофаг. Это существо, которое питается пси-энергией других существ. Карлик, который заманил вас сюда. Вы же видели его мельком, да? Он очень хитрый и осторожный: если и показывается на глаза, то ненадолго.</text>
+		<text>Psychophage. It's a creature that feeds on the psy-energy of other creatures. The Dwarf who lured you here. You caught a glimpse of him, didn't you? He's very cunning and careful: if he does show himself, it's never for long.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_6">
-		<text>Питается пси-энергией? Как контролёр, что ли?</text>
+		<text>Feeds on psy-energy? Like a controller, you mean?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_7">
-		<text>Нет, контролёры питаются мясом, а это существо - паразит и не может жить без подпитки от психики других существ, желательно с высшей нервной деятельностью. То есть людей.</text>
+		<text>No, controllers feed on meat, but this creature is a parasite and can't live without feeding off the minds of other creatures, preferably ones with higher nervous activity. Meaning people.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_8">
-		<text>Стоп... Откуда вы это знаете? И что это за аномальная хрень вокруг нас?</text>
+		<text>Hold on... How do you know all this? And what's this anomalous crap all around us?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_9">
-		<text>Извините, я забыл представиться: профессор Каланча, специалист по физике твёрдого тела, нейролог.</text>
+		<text>Forgive me, I forgot to introduce myself: Professor Kalancha, solid-state physicist and neurologist.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_10">
-		<text>Я уже встречал вас, верно? Возле кладбища, у креста.</text>
+		<text>I've met you before, haven't I? Near the cemetery, by the cross.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_11">
-		<text>И я там нёс всякую чушь? Это психофаг, он управлял мною. Есть у него такая способность: он может говорить через кого-либо, но полностью под контроль взять не может - центр психостимуляции у него развит хуже, чем у контролёра. Зато интеллект куда выше!</text>
+		<text>And I was talking all sorts of nonsense there? That was the psychophage, he was controlling me. He has that ability: he can speak through someone, but he can't take full control - his psycho-stimulation center isn't as developed as a controller's. But his intellect is far higher!</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_12">
-		<text>Что вы вообще здесь делаете, профессор? Как попали в это захолустье?</text>
+		<text>What are you even doing here, Professor? How did you end up in this backwater?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_13">
-		<text>Знаете, я... Я с удовольствием расскажу вам свою историю, она довольно интересна, даже более того! Но сейчас неподходящий для этого момент. Эта "аномальная хрень" вокруг нас, о которой вы спрашивали, - локальное защитное поле, сгенерированное моим прибором. Я в нём прячусь от карлика-психофага уже который день. От выбросов он, кстати, тоже защищает... Сам карлик - существо мелкое, физически слабое, но его сила в хитрости. Выйти из этого поля я не могу, иначе он снова меня захватит. Помогите!</text>
+		<text>You know, I... I'd be glad to tell you my story, it's quite interesting, more than that, even! But now isn't the right moment. This "anomalous crap" around us you asked about is a local protective field generated by my device. I've been hiding in it from the psychophage dwarf for days now. It protects against emissions too, by the way... The dwarf himself is a small creature, physically weak, but his strength is his cunning. I can't leave this field, or he'll take me over again. Help me!</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_14">
-		<text>Как я могу это сделать?</text>
+		<text>How can I do that?</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_15">
-		<text>Обождите, профессор, у меня есть незавершенные дела.</text>
+		<text>Hold on, Professor, I've got some unfinished business.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_16">
-		<text>Чёрт, сколько можно терпеть? Этот психофаг рано или поздно найдёт меня.</text>
+		<text>Damn it, how much longer must I put up with this? Sooner or later that psychophage will find me.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_17">
-		<text>Для начала надо его найти. Понятия не имею, где он прячется, но у меня есть догадка. Я заметил, что на одежде у него часто видны грязь и тина - возможно, он обитает у какого-то водоёма. Проверьте окрестности, если найдёте его, то сразу же уничтожьте.</text>
+		<text>First we have to find him. I have no idea where he's hiding, but I have a hunch. I noticed he often has mud and slime on his clothes - maybe he lives by some body of water. Check the area, and if you find him, destroy him at once.</text>
 	</string>
 	<string id="lw_scientist_dialog1_phrase_18">
-		<text>Так и сделаю.</text>
+		<text>Will do.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_1">
-		<text>Профессор, скажите, а кто такой Армадеус?</text>
+		<text>Professor, tell me, who is Armadeus?</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_2">
-		<text>Что-то знакомое... Подождите, а где вы такое слышали?</text>
+		<text>That sounds familiar... Wait, where did you hear that?</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_3">
-		<text>Нашел часть дневника какого-то человека, жившего здесь до аварии. Вот, посмотрите: (показать дневник самоубийцы).</text>
+		<text>I found part of a diary belonging to someone who lived here before the disaster. Here, take a look: (show the suicide's diary).</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_4">
-		<text>Хм... Похоже, этот бедолага сошел с ума на почве пережитого. Но вот это имя, Армадеус. Где же я его слышал? Стоп, вспомнил! В деревне, что неподалёку отсюда, в одном из подвалов, где я прятался от выброса, на запертой двери было нацарапано это имя.</text>
+		<text>Hmm... Looks like the poor soul lost his mind from everything he went through. But this name, Armadeus. Where have I heard it? Wait, I remember! In the village not far from here, in one of the basements where I was hiding from an emission, that name was scratched on a locked door.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_5">
-		<text>Кстати, я недавно нашел ключ от какой-то двери. Это подозрительно, вам не кажется?</text>
+		<text>By the way, I recently found a key to some door. That's suspicious, don't you think?</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_6">
-		<text>Да, как-то странно... Возможно, это ловушка.</text>
+		<text>Yes, it's rather strange... It could be a trap.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_7">
-		<text>Что вы предлагаете?</text>
+		<text>What do you suggest?</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_8">
-		<text>Психофаг любит пить энергию из людей с развитым интеллектом. Но мы должны сами его одурачить. Он хочет, чтобы вы нашли дверь, которую этот ключ отпирает. Она находится где-то в деревне поблизости - там не так много строений, поиск не займёт много времени... Так вот, если найдёте дверь и откроете её, то попадёте внутрь мощной пси-аномалии, которая подавит вашу волю, а психофаг воспользуется этим, чтобы взять вас под контроль. Вы должны обладать хорошей защитой от пси-излучения, чтобы не позволить ему это сделать. У вас есть экранированный научный костюм или, быть может, артефакт с подобной защитой?</text>
+		<text>The psychophage loves to drain energy from people with a developed intellect. But we have to fool him ourselves. He wants you to find the door this key opens. It's somewhere in the village nearby - there aren't many buildings there, so the search won't take long... So, if you find the door and open it, you'll end up inside a powerful psy-anomaly that will crush your will, and the psychophage will use that to take control of you. You need good protection from psy-radiation to keep him from doing that. Do you have a shielded scientific suit, or maybe an artifact with that kind of protection?</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_9">
-		<text>У меня есть научный костюм (комбинезон "Сева").</text>
+		<text>I've got a scientific suit ("SEVA" bodysuit).</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_10">
-		<text>У меня есть мощный артефакт, он защитит меня (артефакт "Прелесть").</text>
+		<text>I've got a powerful artifact, it'll protect me ("Precious" artifact).</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_11">
-		<text>У меня есть неплохой артефакт, он защитит меня (артефакт "Лунный свет").</text>
+		<text>I've got a decent artifact, it'll protect me ("Moonlight" artifact).</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_12">
-		<text>У меня есть медикаменты, которые повысят мою пси-устойчивость (препарат "Пси-блокада").</text>
+		<text>I've got meds that will boost my psy-resistance ("Psy-block" drug).</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_13">
-		<text>Такого у меня нет.</text>
+		<text>I don't have anything like that.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_14">
-		<text>Надеюсь, это вам поможет. Как только вы очнётесь внутри пси-зоны, Карлик набросится на вас. Если вы дадите ему отпор, то он ничего вам не сделает и, скорее всего, пустится наутёк. Не дайте ему сбежать и добейте психофага! Помните - он разумен и очень хитёр.</text>
+		<text>I hope that will help you. As soon as you come to inside the psy-zone, the Dwarf will attack you. If you fight back, he won't be able to do anything to you and will most likely run for it. Don't let him get away, finish the psychophage off! Remember - he's intelligent and very cunning.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_15">
-		<text>Постараюсь.</text>
+		<text>I'll do my best.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_16">
-		<text>Если уничтожите его, то спасёте мою жизнь. Я знаком с основами медицины и смогу помочь вам, кроме того, в моём тайнике лежит хорошее снаряжение, которым я с удовольствием поделюсь. Желаю удачи!</text>
+		<text>If you destroy him, you'll save my life. I know the basics of medicine and can help you, and besides, I've got some good equipment in my stash that I'll gladly share. Good luck!</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_17">
-		<text>Договорились.</text>
+		<text>Deal.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_18">
-		<text>Плохо. Значит, придётся обзавестись чем-то подобным, иначе психофага вам не победить. Когда я ещё был свободным, то немного разведал эти окрестности и видел одно место, где военные оставили немного припасов. Возможно, там вы найдёте кое-какие медикаменты с защитой от пси-излучения. Проверьте вот здесь... Как только добудете нужное - ищите дверь. Как только откроете её и окажетесь внутри пси-зоны, Карлик набросится на вас. Если вы дадите ему отпор, то он ничего вам не сделает и, скорее всего, пустится наутёк. Не дайте ему сбежать и добейте психофага! Помните - он разумен и очень хитёр.</text>
+		<text>That's bad. Then you'll have to get hold of something like that, or you won't beat the psychophage. Back when I was still free, I scouted the area a bit and saw a place where the military left some supplies. Maybe you'll find some meds with psy-radiation protection there. Check right here... As soon as you get what you need - look for the door. As soon as you open it and end up inside the psy-zone, the Dwarf will attack you. If you fight back, he won't be able to do anything to you and will most likely run for it. Don't let him get away, finish the psychophage off! Remember - he's intelligent and very cunning.</text>
 	</string>
 	<string id="lw_scientist_dialog2_phrase_19">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="lw_scientist_dialog3_phrase_1">
-		<text>Хорошие новости, профессор: карлик убит.</text>
+		<text>Good news, Professor: the dwarf is dead.</text>
 	</string>
 	<string id="lw_scientist_dialog3_phrase_2">
-		<text>Победа! Вы - мой спаситель. А мне больше нет смысла сидеть под этим куполом, надо искать место получше.</text>
+		<text>Victory! You're my savior. And there's no point in me sitting under this dome anymore, I need to find a better place.</text>
 	</string>
 	<string id="lw_scientist_dialog3_phrase_3">
-		<text>У меня есть убежище неподалёку отсюда. Перебирайтесь ко мне.</text>
+		<text>I've got a shelter not far from here. Move in with me.</text>
 	</string>
 	<string id="lw_scientist_dialog3_phrase_4">
-		<text>С удовольствием. Сейчас я соберу свои пожитки, и мы отправимся в путь. На месте рассчитаюсь с вами и поведаю историю, как я попал сюда. Здесь, понимаете ли, небезопасно.</text>
+		<text>With pleasure. I'll just gather my belongings and we'll be on our way. I'll pay you once we're there and tell you the story of how I ended up here. It's not safe here, you see.</text>
 	</string>
 	<string id="lw_scientist_dialog3_phrase_5">
-		<text>Договорились.</text>
+		<text>Deal.</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_1">
-		<text>Профессор, что с вами?</text>
+		<text>Professor, what's wrong with you?</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_2">
-		<text>[замогильным голосом]: Я не профессор, я - Армадеус, хозяин здешних мест, тот, кто питается чистым разумом!</text>
+		<text>[in a sepulchral voice]: I am not the professor, I am Armadeus, master of these lands, the one who feeds on pure reason!</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_3">
-		<text>Чёрт, неужели этот карлик выжил? Я же убил его...</text>
+		<text>Damn, did that dwarf really survive? I killed him...</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_4">
-		<text>Нет, ты не смог убить меня, человек. Ты силён и умён, но я выше тебя.</text>
+		<text>No, you could not kill me, human. You are strong and clever, but I am above you.</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_5">
-		<text>Перестань мучить учёного, гад! Покажись мне на глаза и узнаешь, кто сильнее!</text>
+		<text>Stop tormenting the scientist, you bastard! Show yourself and you'll find out who's stronger!</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_6">
-		<text>Я отпущу этого человека, он мне надоел. А ты... ведь я мог убить тебя, просто мне нужно было испытать твоё мастерство выживания. Этот профессор обладает хорошим умом, но руки его слабы, оружием он пользуется плохо, Зона быстро его сожрёт без посторонней помощи. Ты же доказал, что не только умён, но и силён и можешь выжить в одиночку. Давай договоримся о сделке: если ты убьёшь эту ничтожную личность, то я дам тебе уникальный артефакт, которого ты не найдешь нигде. Соглашайся!</text>
+		<text>I shall release this man, I have grown tired of him. And you... I could have killed you, I simply needed to test your survival skills. This professor has a fine mind, but his hands are weak, he is poor with weapons, and the Zone will devour him quickly without help. But you have proven that you are not only clever, but strong, and can survive on your own. Let us make a deal: if you kill this worthless creature, I will give you a unique artifact that you will find nowhere else. Accept!</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_7">
-		<text>Убить ни в чём не виноватого человека?</text>
+		<text>Kill an innocent man?</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_8">
-		<text>А ты уверен в том, что он ни в чём не виновен? Я расскажу тебе его историю: когда-то он был членом правительственной организации, которая заметала следы экспериментов в Зоне, маскируясь под нейтральную группировку. "Чистое небо" - может, слышал? Он и ещё один учёный когда-то работали в секретной лаборатории под Припятью и занимались разработкой чудовищного пси-оружия. Из-за него и его подельников произошла вторая катастрофа и образовалась аномальная Зона. Этот человек породил зло, из которого ты не можешь выбраться, его жизнь не стоит и гроша. Убей его и забудь об этом.</text>
+		<text>And are you sure he is innocent? I shall tell you his story: once he was a member of a government organization that covered up the traces of experiments in the Zone, disguised as a neutral faction. "Clear Sky" - perhaps you have heard of it? He and another scientist once worked in a secret laboratory near Pripyat, developing a monstrous psy-weapon. It was because of him and his accomplices that the second disaster happened and the anomalous Zone was born. This man gave birth to the evil you cannot escape from, his life is not worth a dime. Kill him and forget about it.</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_9">
-		<text>Вот оно что... Из-за этих сволочей я мучаюсь. Пусть сдохнет!</text>
+		<text>So that's it... I'm suffering because of these bastards. Let him die!</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_10">
-		<text>Я не стану убивать его.</text>
+		<text>I won't kill him.</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_11">
-		<text>Тогда берегись. Я приду за тобой.</text>
+		<text>Then beware. I will come for you.</text>
 	</string>
 	<string id="lw_scientist_dialog4_phrase_12">
-		<text>Приходи. В этот раз я не промахнусь.</text>
+		<text>Bring it on. This time I won't miss.</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_1">
-		<text>Вы в порядке?</text>
+		<text>Are you all right?</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_2">
-		<text>Вроде да, а... что это было?</text>
+		<text>I think so, but... what was that?</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_3">
-		<text>Похоже, психофаг выжил. Я не добил его, а следовало бы.</text>
+		<text>Looks like the psychophage survived. I didn't finish him off, and I should have.</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_4">
-		<text>О, нет! Я уже не смогу спрятаться от него под "куполом", в приборе разрядился аккумулятор.</text>
+		<text>Oh, no! I can't hide from him under the "dome" anymore, the battery in my device is dead.</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_5">
-		<text>Ладно, будем как-то отбиваться. Он сказал, что ещё вернётся, значит, будем ждать нападения.</text>
+		<text>Fine, we'll fight him off somehow. He said he'd be back, so we'll be expecting an attack.</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_6">
-		<text>Да, надо воспользоваться этим и убить его наверняка.</text>
+		<text>Yes, we have to use that and make sure we kill him for good.</text>
 	</string>
 	<string id="lw_scientist_dialog5_phrase_7">
-		<text>Хорошо, а теперь продолжим путь.</text>
+		<text>Good, and now let's move on.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_1">
-		<text>Карлик убит. На этот раз уже точно.</text>
+		<text>The dwarf is dead. For real this time.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_2">
-		<text>Фу-у-ух, наконец-то! Спасибо вам огромное. Но я забыл спросить вас о том, кто вы и как здесь очутились.</text>
+		<text>Phew, finally! Thank you so much. But I forgot to ask who you are and how you ended up here.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_3">
-		<text>Я - военный инженер, мой вертолёт совершил вынужденную посадку недалеко отсюда, выжил только я.</text>
+		<text>I'm a military engineer, my chopper made an emergency landing not far from here, and I'm the only survivor.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_4">
-		<text>То есть вы сами очутились в западне? Сочувствую.</text>
+		<text>So you're trapped here yourself? I'm sorry.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_5">
-		<text>Профессор, как вы проникли сюда? Помните дорогу?</text>
+		<text>Professor, how did you get in here? Do you remember the way?</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_6">
-		<text>Увы, я просто заблудился. Если б знал, как отсюда выбраться, то не сидел бы здесь и сейчас перед вами. Я из группы по регулярному мониторингу Зоны отчуждения от НИИ "НаучПром". Мы проводили замеры у периметра, но нас атаковали неизвестные, меня похитили, видимо, с целью выкупа... Затем я сбежал и забрёл в эту глушь, где меня и захватил психофаг.</text>
+		<text>Alas, I simply got lost. If I knew how to get out of here, I wouldn't be sitting here in front of you right now. I'm from the NauchProm Research Institute's team for regular monitoring of the Exclusion Zone. We were taking measurements by the perimeter, but we were attacked by unknown men and I was kidnapped, apparently for ransom... Then I escaped and wandered into this godforsaken place, where the psychophage captured me.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_7">
-		<text>Хм... А психофаг рассказал мне свою версию вашего здесь появления.</text>
+		<text>Hmm... But the psychophage told me his own version of how you got here.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_8">
-		<text>Чушь собачья! Как вы можете верить этому мутанту? Он был коварным и жестоким существом, наше счастье, что он уничтожен.</text>
+		<text>Utter nonsense! How can you believe that mutant? He was a treacherous and cruel creature, it's our good fortune that he's been destroyed.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_9">
-		<text>Это точно.</text>
+		<text>That's for sure.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_10">
-		<text>Ох, что ж это я, совсем забыл! Вот, обещанное вознаграждение.</text>
+		<text>Oh, what am I thinking, I completely forgot! Here, the reward I promised.</text>
 	</string>
 	<string id="lw_scientist_dialog6_phrase_11">
-		<text>Благодарствую.</text>
+		<text>Much obliged.</text>
 	</string>
 	<string id="karlik_dialog1_phrase_1">
-		<text>[Мутант вопросительно смотрит на вас]</text>
+		<text>[The mutant looks at you questioningly]</text>
 	</string>
 	<string id="karlik_dialog1_phrase_2">
-		<text>Стой на месте.</text>
+		<text>Stay where you are.</text>
 	</string>
 	<string id="karlik_dialog1_phrase_3">
-		<text>Убирайся прочь.</text>
+		<text>Get lost.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_1">
-		<text>Профессор, есть вопрос.</text>
+		<text>Professor, I've got a question.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_2">
-		<text>Да, я вас слушаю.</text>
+		<text>Yes, I'm listening.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3">
-		<text>Этот дневник самоубийцы - что вы о нём скажете?</text>
+		<text>This suicide's diary - what do you make of it?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_1">
-		<text>Бред сумасшедшего, скорее всего, на почве алкоголизма. По официальным данным, первая авария произошла по другой причине.</text>
+		<text>The ravings of a madman, most likely brought on by alcoholism. According to official data, the first accident happened for a different reason.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_2">
-		<text>Как вы думаете, почему карлик подбрасывал мне эти записи?</text>
+		<text>Why do you think the dwarf kept planting these notes for me?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_3">
-		<text>Чтобы заморочить голову. Вы же не хотите сказать, что считаете его... автором этого дневника?</text>
+		<text>To mess with your head. You're not saying you think he's... the author of that diary?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_4">
-		<text>Конечно, нет, просто интересно.</text>
+		<text>Of course not, I'm just curious.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_5">
-		<text>Возможно.</text>
+		<text>Maybe.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_6">
-		<text>Послушайте, я учёный и верю в науку, а не во всякую мистику и прочую эзотерику! Кем бы ни было это существо в прошлом, сейчас оно мертво, а изучать подобные организмы - не моя специализация.</text>
+		<text>Listen, I'm a scientist and I believe in science, not in all that mysticism and esoteric nonsense! Whatever that creature was in the past, it's dead now, and studying organisms like that isn't my field.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_3_7">
-		<text>Что ж поделаешь.</text>
+		<text>Oh well.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4">
-		<text>Расскажите о себе.</text>
+		<text>Tell me about yourself.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_1">
-		<text>Как я уже говорил, я нейролог, то есть специалист, изучающий физиологию головного мозга человека.</text>
+		<text>As I said, I'm a neurologist, that is, a specialist who studies the physiology of the human brain.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_2">
-		<text>Необычная специализация для исследования Зоны.</text>
+		<text>Unusual specialty for studying the Zone.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_3">
-		<text>В Зоне есть аномалии, генерирующие так называемую пси-энергию, то есть излучение особого вида, влияющее на человеческий мозг. Я проводил исследования, чтобы выяснить, насколько опасны сейчас эти аномалии и как этому фактору можно противостоять.</text>
+		<text>There are anomalies in the Zone that generate so-called psy-energy, a special kind of radiation that affects the human brain. I was doing research to find out how dangerous these anomalies are now and how this factor can be countered.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_4">
-		<text>Пси-энергию могут излучать не только аномалии.</text>
+		<text>It's not just anomalies that can emit psy-energy.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_5">
-		<text>Да, и мутанты, конечно! Мы с вами убедились в этом на примере психофага. Есть и другие особи.</text>
+		<text>Yes, mutants too, of course! We saw that for ourselves with the psychophage. There are other specimens as well.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_6">
-		<text>А техногенные установки?</text>
+		<text>And man-made installations?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_7">
-		<text>Что вы имеете в виду?</text>
+		<text>What do you mean?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_8">
-		<text>Я слышал, что в Зоне проводились опыты по изобретению пси-оружия. Это так?</text>
+		<text>I heard there were experiments in the Zone to develop a psy-weapon. Is that true?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_9">
-		<text>Откуда мне знать? Я, как уже говорил, нейролог и работал в НИИ "НаучПром". Это не секретное предприятие, так что к подобным разработкам я отношения не имею.</text>
+		<text>How should I know? As I said, I'm a neurologist and I worked at the NauchProm Research Institute. It's not a classified facility, so I have nothing to do with developments like that.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_4_10">
-		<text>Понятно.</text>
+		<text>I see.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5">
-		<text>Чем могу вам помочь?</text>
+		<text>How can I help you?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_1">
-		<text>Вы и так мне помогли. Хотя... Я бы мог поспособствовать вам в плане сбора полезной информации.</text>
+		<text>You've helped me enough already. Although... I could help you out with gathering useful information.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_2">
-		<text>Например?</text>
+		<text>Like what?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_3">
-		<text>Здесь обитает много, скажем так... лиц с низким уровнем социальной ответственности, верно?</text>
+		<text>There are a lot of, let's say... individuals with a low sense of social responsibility around here, correct?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_4">
-		<text>Имеете в виду мародёров? Да, их хватает.</text>
+		<text>You mean marauders? Yeah, there's plenty of them.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_5">
-		<text>Я слышал, что у таких людей часто бывают схроны, где они прячут награбленное, а информацию о них шифруют. Если найдёте зашифрованные ПДА, то я, возможно, смог бы вытащить из них координаты парочки тайников. Я когда-то увлекался программированием.</text>
+		<text>I've heard that people like that often have stashes where they hide their loot, and they encrypt the info about them. If you find encrypted PDAs, I might be able to pull the coordinates of a couple of stashes out of them. I used to be into programming.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_6">
-		<text>Неплохая идея.</text>
+		<text>Not a bad idea.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_7">
-		<text>Спасибо, нет.</text>
+		<text>Thanks, but no.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_8">
-		<text>Но для этого мне нужен хотя бы какой-то компьютер. У вас, как я вижу, его нет.</text>
+		<text>But for that I need some kind of computer at least. And I see you don't have one.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_5_9">
-		<text>Возможно, в заброшенных строениях кое-что найдётся.</text>
+		<text>Maybe something will turn up in the abandoned buildings.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_6">
-		<text>Водку будете?</text>
+		<text>Want some vodka?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_6_1">
-		<text>Я не пью. И вам не советую! Свежий воздух, утренняя гимнастика и диета - залог успеха и долголетия.</text>
+		<text>I don't drink. And I don't recommend it to you either! Fresh air, morning exercise and a healthy diet are the keys to success and a long life.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_6_2">
-		<text>С такой программой вам надо было не в Зону переться, а куда-нибудь на телевидение.</text>
+		<text>With a program like that, you should've gone on TV, not dragged yourself into the Zone.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_7">
-		<text>Я собрал компьютер. Он в соседней комнате, можете пользоваться.</text>
+		<text>I put together a computer. It's in the next room, feel free to use it.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_7_1">
-		<text>Замечательно! Надеюсь, электричество здесь есть?</text>
+		<text>Wonderful! I hope there's electricity here?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_7_2">
-		<text>Да, конечно.</text>
+		<text>Yes, of course.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_7_3">
-		<text>Пока что нет, но я это улажу.</text>
+		<text>Not yet, but I'll take care of it.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_8">
-		<text>У меня есть ПДА мародёра, он заблокирован. Сможете вытащить из него полезную инфу?</text>
+		<text>I've got a marauder's PDA, it's locked. Can you pull some useful info out of it?</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_8_1">
-		<text>Почему бы и нет? Давайте его сюда... Моя программа подбора пароля работает безотказно. Вот, пожалуйста: координаты тайника на вашей карте.</text>
+		<text>Why not? Hand it over... My password-cracking program never fails. Here you go: the stash coordinates are on your map.</text>
 	</string>
 	<string id="lw_scientist_dialog_all_phrase_8_2">
-		<text>Спасибо, проверю.</text>
+		<text>Thanks, I'll check it out.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_1">
-		<text>Э-э-э! А ты что за хобот?</text>
+		<text>Whoa! And who the hell are you, dickhead?</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_2">
-		<text>Сам ты хобот.</text>
+		<text>Dickhead yourself.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_3">
-		<text>Какого хера припёрся? Я здесь человека жду.</text>
+		<text>What the fuck are you doin' here? I'm waitin' for somebody.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_4">
-		<text>Этого человека случайно не Сиплым кличут?</text>
+		<text>That somebody wouldn't happen to go by Raspy, would he?</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_5">
-		<text>Подожди, ты кто, блядь, такой, а? Колись, а то корешей свисну, и мы тебя на бутылку посадим.</text>
+		<text>Hold up, who the fuck are you, huh? Spill it, or I'll whistle for my boys and we'll shove a bottle up your ass.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_6">
-		<text>Я от Борзого.</text>
+		<text>Brash sent me.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_7">
-		<text>Просто мимо проходил, уже ухожу.</text>
+		<text>Just passing by, I'm already leaving.</text>
 	</string>
 	<string id="quest_sniper_maroder2_dialog1_phrase_8">
-		<text>Какой на хуй Борзой? Мы с Сиплым этого урода полгода тому назад слили и закопали! Говори, шлюха, кто тебя подослал!</text>
+		<text>What fuckin' Brash? Me and Raspy wasted that freak and buried him six months ago! Talk, bitch, who sent you!</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_1">
-		<text>О боже... Только не это... Я умираю...</text>
+		<text>Oh God... Not this... I'm dying...</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_2">
-		<text>Ты сильно ранен? Аптечка нужна?</text>
+		<text>Are you hurt bad? Need a medkit?</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_3">
-		<text>Не поможет... О, чёрт, кровь ручьем. Этот гад всадил в меня очередь...</text>
+		<text>It won't help... Oh, damn, I'm bleeding like a stuck pig. That bastard put a whole burst into me...</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_4">
-		<text>Чем же я могу помочь?</text>
+		<text>How can I help?</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_5">
-		<text>Просто выслушай... Я не хочу уносить с собой в могилу... Эти сволочи убили моего брата. Он был профессиональным военным, снайпером, служил в горячей точке. Затем его уволили, и он связался с плохой компанией... Попал в Зону, взял себе кличку Борзой. Здесь он работал на какого-то главаря, отстреливал людей по его приказу. За это получал много бабок... Ох, не могу...</text>
+		<text>Just listen... I don't want to take this to my grave... Those bastards killed my brother. He was a career soldier, a sniper, served in a hot spot. Then they discharged him, and he fell in with a bad crowd... Ended up in the Zone, took the nickname Brash. Here he worked for some boss, picking off people on his orders. He got a lot of cash for it... Oh, I can't...</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_6">
-		<text>Продолжай.</text>
+		<text>Go on.</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_7">
-		<text>Сиплый и Хмырь позавидовали ему, подкараулили и убили. Тело просто бросили в канаву... Я узнал об этом и поклялся... Поклялся отомстить. Писал им угрозы от имени брата, будто он выжил... Но вышло вот так...</text>
+		<text>Raspy and Creep got jealous of him, ambushed him and killed him. Just dumped the body in a ditch... I found out and swore... Swore revenge. I wrote them threats in my brother's name, like he'd survived... But this is how it turned out...</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_8">
-		<text>Хреново вышло на самом деле.</text>
+		<text>It turned out pretty damn bad, actually.</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_9">
-		<text>Прошу... Не бросай меня здесь! Я не хочу, как брат... Похорони по-человечески...</text>
+		<text>Please... Don't leave me here! I don't want to end up like my brother... Give me a proper burial...</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_10">
-		<text>Хорошо.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_11">
-		<text>Спасибо... А моё оружие... Старая, но точная винтовка с прицелом. Это подарок отца... Возьми себе. Вот место, где она спрятана.</text>
+		<text>Thanks... And my weapon... An old but accurate rifle with a scope. It was a gift from my father... Take it. Here's where it's hidden.</text>
 	</string>
 	<string id="quest_sniper_dialog1_phrase_12">
-		<text>Спасибо.</text>
+		<text>Thanks.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_1">
-		<text>А вот и наше мясцо! Уже не совсем свежее, зато подкопченное и обстрелянное.</text>
+		<text>Well, here's our fresh meat! Not so fresh anymore, but nicely smoked and battle-tested.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_2">
-		<text>Подожди... Какого чёрта? Мне же сказали, что если я сумею выжить, то мне заплатят и отпустят!</text>
+		<text>Wait... What the hell? They told me that if I managed to survive, they'd pay me and let me go!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_3">
-		<text>Милый мой, как я могу отпустить такое шустрое и живучее мясцо, как ты? Ведь ты прошел первый круг ада, значит, скорей всего, пройдешь и второй...</text>
+		<text>My dear fellow, how could I let go of such quick and hardy meat as you? You made it through the first circle of hell, so you'll most likely make it through the second...</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_4">
-		<text>Только не говори, что...</text>
+		<text>Don't tell me that...</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_5">
-		<text>Да-да, пройдёшь это соревнование ещё раз, куда ты денешься. Моей передаче нужен рейтинг, просмотры, понимаешь? Это же бабло.</text>
+		<text>Yes, yes, you'll go through the Contest one more time, where else are you gonna go? My show needs ratings, views, get it? That's money.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_6">
-		<text>Ты вербуешь бывших сталкеров, обманываешь их, стравливаешь между собой... Смотришь, как они истребляют друг друга, и думаешь только о просмотрах? Ты ведь сам - бывший сталкер, как ты можешь?!</text>
+		<text>You recruit ex-stalkers, con them, set them against each other... Watch them wipe each other out, and all you think about is views? You're an ex-stalker yourself, how can you do this?!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_7">
-		<text>А кто такой "сталкер", ты вообще понимаешь? Типа, "охотник за артефактами", да? Чушь собачья. У сталкера идеология одна: хабар - навар. Артефактов я натаскал в своё время достаточно, теперь я исключаю одну переменную из этой формулы, и получается просто "навар". С другой стороны, сталкеры ведь тоже люди, а на людях можно зарабатывать так же, как и на хабаре.</text>
+		<text>Do you even know what a "stalker" is? Like, an "artifact hunter", right? Bullshit. A stalker has one ideology: loot equals profit. I hauled out plenty of artifacts in my time, now I've dropped one variable from that formula, and what's left is just "profit". On the other hand, stalkers are people too, and you can make money off people just like off loot.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_8">
-		<text>Больная у тебя идеология. И погоняло соответствующее.</text>
+		<text>That's one sick ideology you've got. And a nickname to match.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_9">
-		<text>Короче, не гони порожняк. Если пройдешь ещё один круг, зрителям это понравится, рейтинг передачи повысится, и это будет то, что надо. Всё равно я тебя отсюда не выпущу, так что выбора нет.</text>
+		<text>Cut the crap already. If you make it through another round, the viewers will love it, the show's ratings will go up, and that's exactly what I need. I'm not letting you out of here anyway, so you've got no choice.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_10">
-		<text>Дай мне хотя бы зализать раны.</text>
+		<text>At least let me lick my wounds.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_11">
-		<text>Сколько угодно. В этом старом бункере есть медикаменты, пища, место для отдыха - я позаботился об этом. Удрать не получится, мои помощники глаз с тебя не спустят. На всё про всё у тебя не более суток, а затем - снова в бой! Ты понял, чувак? Кстати, как же тебя назвать?</text>
+		<text>As long as you like. This old bunker has meds, food, a place to rest - I took care of that. You won't be able to sneak off, my helpers won't take their eyes off you. You've got no more than a day for all of it, and then - back into the fight! Got it, dude? By the way, what should I call you?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_12">
-		<text>У меня есть имя вообще-то.</text>
+		<text>I do have a name, you know.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_13">
-		<text>Насрать на твоё имя, я дам тебе кличку... Погоди... Француз. Нет, Французик. Будешь Французиком!</text>
+		<text>Screw your name, I'll give you a nickname... Hang on... Frenchman. No, Frenchie. You'll be Frenchie!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_14">
-		<text>Я не иностранец.</text>
+		<text>I'm not a foreigner.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_15">
-		<text>Пофиг, мне главное, чтобы зрителям понравилось. Всё, свободен, как сопля в полёте.</text>
+		<text>Who cares, all that matters to me is that the viewers like it. That's it, now scram, you're as free as a booger in flight.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog1_phrase_16">
-		<text> [обматерить его мысленно и уйти] </text>
+		<text> [curse him in your head and leave] </text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_1">
-		<text>Эй, Волчара!</text>
+		<text>Hey, Wolfman!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_2">
-		<text>Чего тебе, Французик?</text>
+		<text>What do you want, Frenchie?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_3">
-		<text>Я готов пройти очередной этап Соревнования.</text>
+		<text>I'm ready for the next stage of the Contest.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_4">
-		<text>Ничего.</text>
+		<text>Nothing.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_5">
-		<text>Ты чё, офонарел? Выброс наверху, сиди и жди, пока не закончится. Водки попей или пожри чего, вон на столе лежит.</text>
+		<text>Have you lost your mind? There's an emission up top, sit tight and wait till it's over. Have some vodka or grab a bite, there's stuff on the table over there.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_6">
-		<text>Замечательно.</text>
+		<text>Wonderful.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_7">
-		<text>Мне нужен компьютер.</text>
+		<text>I need a computer.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_8">
-		<text>Это ещё зачем?</text>
+		<text>What the hell for?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_9">
-		<text>Хочу фото из дома посмотреть, вспомнить о приятном. Каждый раз выхожу отсюда, как в последний.</text>
+		<text>I want to look at photos from home, remember something nice. Every time I leave here, it's like it's my last time.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_10">
-		<text>Бля, ну ты штрих! У меня здесь не дом отдыха, а чисто перевалочная база: отдохнуть там, пожрать-посрать, прибухнуть после боя. Может, тебе сюда ещё и тёлку притаранить? Лучше бы к бою подготовился как следует... Короче, я когда места эти осматривал, чуть восточнее в одном доме видел чьи-то пожитки, вроде и комп там был. Что там за деревенский хакер обитал, я не знаю, но если уж так хочется, то как будешь на очередной вылазке - заглянешь.</text>
+		<text>Damn, you're a real piece of work! This ain't a resort, it's just a transit base: rest up, eat, take a dump, have a drink after a fight. Want me to bring you a chick in here too, maybe? You'd better get ready for the fight properly... Anyway, when I was checking these parts out, I saw somebody's stuff in a house a bit to the east, and there seemed to be a computer there too. What kind of village hacker lived there, I don't know, but if you want it that bad, drop by on your next outing.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_11">
-		<text>Окей.</text>
+		<text>Okay.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_12">
-		<text>Стопэ, чувак! Слышишь треск? Нет? А я слышу.</text>
+		<text>Hold up, dude! Hear that crackling? No? Well, I do.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_13">
-		<text>Какой ещё треск?</text>
+		<text>What crackling?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_14">
-		<text>Треск счётчика Гейгера, который у меня в кармане лежит. Ты, небось, полную пазуху бирюлек-артефактов в Зоне нагрёб? Мне этого не надо, я в своё время их столько перетаскал, что от облучения все волосы вылезли. Видишь, какая плешь? Так что скидывай лишние артефакты в ящик, и тогда поговорим. Больше чем с одним камушком ко мне не подходи!</text>
+		<text>The crackling of the Geiger counter in my pocket. Bet you stuffed your shirt full of artifact trinkets out in the Zone, huh? I don't need that, I hauled so many of them in my day that all my hair fell out from the radiation. See this bald spot? So dump your extra artifacts in the box, and then we'll talk. Don't come near me with more than one rock on you!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_15">
-		<text>Как скажешь.</text>
+		<text>Whatever you say.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_16">
-		<text>Кличка "Миха Северный" тебе о чём-то говорит?</text>
+		<text>Does the name "Mikha Severny" mean anything to you?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_17">
-		<text>Ну, допустим.</text>
+		<text>Well, let's say it does.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_18">
-		<text>Я нашел то, что от него осталось, неподалёку от Чёрного оврага. Похоже, мутанты постарались.</text>
+		<text>I found what was left of him near the Black Ravine. Looks like mutants did him in.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_19">
-		<text>Да ты что?.. Лады, помяну его свеженьким, как будет время. Ты это... ничего при нём не находил-то?</text>
+		<text>No way?.. Okay, I'll drink to his memory when I get the chance. Say... you didn't find anything on him, did you?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_20">
-		<text>Его ПДА. Однако он перед смертью почти всё удалил, остался только намёк на его личный схрон. Может, знаешь, где он?</text>
+		<text>His PDA. But he deleted almost everything before he died, all that's left is a hint about his personal stash. Maybe you know where it is?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_21">
-		<text>Эт хорошо, что удалил-то, хе-хе. Нычка, говоришь? А нахрена она тебе, Французик? Я всех, и тебя в том числе, неплохо снабжаю. Надо только успеть забрать, ха-ха-ха!</text>
+		<text>Good thing he deleted it, heh-heh. A stash, you say? And what the hell do you need it for, Frenchie? I keep everybody well supplied, you included. You just gotta grab it in time, ha-ha-ha!</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_22">
-		<text>В таких условиях лишний хабар не помешает.</text>
+		<text>In conditions like these, extra loot never hurts.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_23">
-		<text>Знаю только приблизительно. Вот здесь где-то... Или здесь? Короче, проверишь эти точки, в одной из них точняк надыбаешь.</text>
+		<text>I only know roughly. Somewhere around here... Or here? Anyway, check these spots, you're bound to dig it up in one of them.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_24">
-		<text>Понял. Спасибо говорить не буду.</text>
+		<text>Got it. I'm not gonna say thanks.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_25">
-		<text>Послушай, я тут во время последней вылазки нашел кое-что интересное.</text>
+		<text>Listen, I found something interesting on my last outing.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_26">
-		<text>Что там за ботва, Французик?</text>
+		<text>What kind of crap you got there, Frenchie?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_27">
-		<text>Тот самый курьер. Похоже, он был не так прост, как мы думали.</text>
+		<text>That courier. Looks like he wasn't as simple as we thought.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_28">
-		<text>В смысле?</text>
+		<text>Meaning what?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_29">
-		<text>Я покопался в его ПДА, используя тот компьютер, и выудил кое-что интересное (ложь). Похоже, он на самом деле был человеком компании, на которую ты работаешь, прикинь?</text>
+		<text>I dug around in his PDA using that computer and fished out something interesting (lie). Looks like he was actually a man from the company you work for, can you believe it?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_30">
-		<text>Ну-ка, покажи... Вот жеж блин, вот это подстава! Какого хрена им нужно? Я тут на них день и ночь вкалываю, как папа Карло, а они ещё и шпионов присылают. Совсем офонарели. Ты, Французик, это, спасибо за инфу, конечно, удружил. А чего ещё там раскопал?</text>
+		<text>Come on, show me... Well, I'll be damned, what a setup! What the hell do they want? I bust my ass for them day and night, and on top of that they send spies. They've totally lost it. Thanks for the info, Frenchie, you really did me a solid. What else did you dig up in there?</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_31">
-		<text>Там много зашифрованных сообщений, но вроде бы есть инфа о том, что задача у курьера была найти некий схрон с ценным артефактом (ложь).</text>
+		<text>There are lots of encrypted messages, but there seems to be info that the courier's job was to find some stash with a valuable artifact (lie).</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_32">
-		<text>Хм, вон какая шняга, а я-то думал. Дык у меня с компанией чёткая договорённость: если брюлики какие надыбаю в Зоне - всё моё, без приколов. Чего они вдруг так забурели? Надо послать своего человека, чтобы он разобрался с этим делом... Лады, Французик, ты молоток, что не слил инфу эту, а мне припёр. Гуляй.</text>
+		<text>Hmm, so that's the deal, and here I was thinking... But I've got a clear arrangement with the company: if I dig up any shiny stuff in the Zone - it's all mine, no funny business. Why'd they suddenly get so greedy? I gotta send my guy to sort this out... Okay, Frenchie, nice job not leaking that info and bringing it to me instead. Now get lost.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_33">
-		<text>Мог бы хоть полезное что-то дать для выживания в следующем рейде.</text>
+		<text>You could at least give me something useful for surviving the next raid.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_34">
-		<text>Запрещено правилами "Соревнования"! Кроме того, я дам - а ты гробанёшься. Какой толк? Иди уже.</text>
+		<text>Against the rules of the "Contest"! Besides, I give you something - and you croak anyway. What's the point? Get going already.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_35">
-		<text>Всё ясно с тобой.</text>
+		<text>I've got your number.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_36">
-		<text>Мне нужен научный костюм.</text>
+		<text>I need a scientific suit.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_37">
-		<text>Французик, ты что, совсем охренел? Я тебя и других участников плохо снабжаю? Прошвырнись по схронам как следует.</text>
+		<text>Frenchie, have you lost your damn mind? You think I don't supply you and the other contestants well enough? Go through the stashes properly.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_38">
-		<text>В схронах твоих одно барахло. А меня радиация уже заколебала. Ты ведь на своей шкуре знаешь, что это за дрянь.</text>
+		<text>There's nothing but junk in your stashes. And I'm sick to death of the radiation. You know firsthand what crap that is.</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_39">
-		<text>Эт да, уже все волосы повылезли, антирад пачками жру... Лады, вот комбезик, прямо со склада:</text>
+		<text>Yeah, true, all my hair's fallen out, I eat anti-rads by the pack... Okay, here's a suit, straight from the warehouse:</text>
 	</string>
 	<string id="mg_kpp_boss_dialog2_phrase_40">
-		<text>Так бы и сразу.</text>
+		<text>Should've done that right away.</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_1">
-		<text>Аптечку, пожалуйста! Я ранен...</text>
+		<text>A medkit, please! I'm wounded...</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_2">
-		<text>[дать обычную аптечку]</text>
+		<text>[give a regular medkit]</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_3">
-		<text>[дать армейскую аптечку]</text>
+		<text>[give an army medkit]</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_4">
-		<text>[дать научную аптечку]</text>
+		<text>[give a scientific medkit]</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_5">
-		<text>Ничем не могу помочь.</text>
+		<text>I can't help you.</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_6">
-		<text>Благодарю! Я попал сюда случайно, искал артефакты, отбился от своих. Что за фигня происходит вокруг этой деревни? И кто ты?</text>
+		<text>Thank you! I ended up here by accident, I was looking for artifacts and got separated from my group. What the hell is going on around this village? And who are you?</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_7">
-		<text>Военный, пытаюсь выжить под присмотром одного урода. Вон он, на вертушке кружит. Здесь как бы снимают реалити-шоу.</text>
+		<text>A soldier, trying to survive under the eye of one sick bastard. There he is, circling in the chopper. They're kind of shooting a reality show here.</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_8">
-		<text>Значит, это правда, что какие-то деляги выкупили этот район Зоны... Вот жеж блин, и что делать?</text>
+		<text>So it's true that some hustlers bought up this part of the Zone... Well, damn, so what do we do?</text>
 	</string>
 	<string id="mg_companion1_dialog1_phrase_9">
-		<text>Давай пробиваться вместе!</text>
+		<text>Let's fight our way out together!</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_1">
-		<text>Аптечку, пожалуйста! Я ранен...</text>
+		<text>A medkit, please! I'm wounded...</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_2">
-		<text>[дать обычную аптечку]</text>
+		<text>[give a regular medkit]</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_3">
-		<text>[дать армейскую аптечку]</text>
+		<text>[give an army medkit]</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_4">
-		<text>[дать научную аптечку]</text>
+		<text>[give a scientific medkit]</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_5">
-		<text>Ничем не могу помочь.</text>
+		<text>I can't help you.</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_6">
-		<text>Благодарю! Я - сталкер, попал сюда случайно, искал артефакты. Что за фигня происходит вокруг этой деревни? И кто ты?</text>
+		<text>Thank you! I'm a stalker, I ended up here by accident while looking for artifacts. What the hell is going on around this village? And who are you?</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_7">
-		<text>Военный, пытаюсь выжить под присмотром одного урода. Вон он, на вертушке кружит. Здесь как бы снимают реалити-шоу.</text>
+		<text>A soldier, trying to survive under the eye of one sick bastard. There he is, circling in the chopper. They're kind of shooting a reality show here.</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_8">
-		<text>Значит, это правда, что какие-то деляги выкупили этот район Зоны... Вот жеж блин, и что делать?</text>
+		<text>So it's true that some hustlers bought up this part of the Zone... Well, damn, so what do we do?</text>
 	</string>
 	<string id="mg_legend_npc_dialog1_phrase_9">
-		<text>Давай пробиваться вместе!</text>
+		<text>Let's fight our way out together!</text>
 	</string>
 	<string id="hide_from_surge_message">
 		<text>Attention! Emission starts in:</text>
