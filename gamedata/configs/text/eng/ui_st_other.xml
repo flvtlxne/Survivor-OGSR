@@ -1822,7 +1822,7 @@
 		<text>Repair requires: Tourist kit, Rubberized fabric.</text>
 	</string>
 	<string id="ui_inv_repair_outf3">
-		<text>Repair requires: Synthetic lining, Rubberized fabric.</text>
+		<text>Repair requires: Synthetic layer, Rubberized fabric.</text>
 	</string>
 	<string id="ui_inv_repair_outf4">
 		<text>Repair requires: Armor padding, Armor plates.</text>

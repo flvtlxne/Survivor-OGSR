@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="neutral_assault_outfit_name">
-		<text>Бронекостюм "Штурм"</text>
+		<text>"Shturm" body armor suit</text>
 	</string>
 	<string id="neutral_assault_outfit_description">
-		<text>Облегчённый вариант экзоскелета. При изготовлении использовались его броневые элементы. Гидравлическая система отсутствует. Бронежилет хорошо защищает от стрелкового оружия, а встроенный противогаз и комбинезон из прорезиненной ткани обеспечивают хорошую защиту от аномальных воздействий. Снабжён встроенным контейнером для артефактов.</text>
+		<text>A lightweight version of the exoskeleton, built using its armor elements. No hydraulic system. The body armor protects well against small arms, and the built-in gas mask and rubberized fabric coveralls give good protection from anomalous effects. Has a built-in artifact container.</text>
 	</string>
 	<string id="monolith_outfit_description">
-		<text>По сути - обычный комбез со средней боевой и противоаномальной защитой, однако фанатикам из группировки "Монолит" каким-то образом удалось встроить в него электронную систему подавления пси-излучения. Она, конечно, не дотягивает до уровня научных комбинезонов, но противодействовать ауре контролёра или слабой пси-зоне может.</text>
+		<text>Basically a regular suit with average combat and anomaly protection, but the fanatics of the Monolith faction somehow managed to build an electronic psy-radiation suppression system into it. It's nowhere near as good as scientific suits, of course, but it can hold up against a controller's aura or a weak psy-field.</text>
 	</string>
 	<string id="monolith_outfit_name">
-		<text>Костюм группировки "Монолит"</text>
+		<text>Monolith suit</text>
 	</string>
 	<string id="csky_heavy_outfit_name">
 		<text>CS-3a body armor</text>
@@ -40,10 +40,10 @@
 		<text>Military armored suit</text>
 	</string>
 	<string id="novice_outfit_description">
-		<text>Простая кожаная куртка, в каких ходят новички и бродяги Зоны. Заметной защиты носителю не обеспечивает, разве что согреет ночью и ослабит укус слепого пса.</text>
+		<text>A simple leather jacket, the kind rookies and drifters in the Zone wear. Gives no real protection, except maybe keeping you warm at night and softening a blind dog's bite.</text>
 	</string>
 	<string id="novice_outfit_name">
-		<text>Куртка новичка</text>
+		<text>Rookie jacket</text>
 	</string>
 	<string id="scientific_outfit_name">
 		<text>SEVA bodysuit</text>

@@ -1,52 +1,52 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="wpn_addon_scope_susat_x3.0_name">
-		<text>Прицел SUSAT 4х</text>
+		<text>SUSAT 4x scope</text>
 	</string>
 	<string id="wpn_addon_scope_susat_x3.0_descr">
-		<text>Дальномерный прицел повышенной кратности (4х). Устанавливается на планку Пикатинни.</text>
+		<text>A higher-magnification (4x) rangefinder scope. Mounts on a Picatinny rail.</text>
 	</string>
 	<string id="st_wpn_groza">
-		<text>ОЦ-14 «Гроза»</text>
+		<text>OTs-14 "Groza"</text>
 	</string>
 	<string id="st_wpn_groza_descr">
-		<text>\n%c[255,1,255,255]•%c[default] прицел ПО4х34\n \nАвтоматно-гранатометный комплекс, на 70% унифицированный с автоматами типа АК-74 (основные отличия - калибр 9х39 мм, компоновочная схема булл-пап и более широкие возможности для модернизации). Разработан для вооружения подразделений быстрого реагирования. Очень ценим военными и сталкерами за способность надёжно поражать противника в бронежилете и за укрытием.</text>
+		<text>\n%c[255,1,255,255]•%c[default] PO 4x34 scope\n \nAn assault rifle and grenade launcher combo, 70% parts-compatible with AK-74 type rifles (the main differences are the 9x39mm caliber, the bullpup layout and more room for upgrades). Developed for rapid response units. Highly valued by soldiers and stalkers for reliably taking down enemies in body armor and behind cover.</text>
 	</string>
 	<string id="st_wpn_vityaz">
-		<text>ПП "Витязь"</text>
+		<text>PP "Vityaz"</text>
 	</string>
 	<string id="st_wpn_vityaz_descr">
-		<text>Вариант ПП-19 с 30-зарядным секторным магазином под патрон 9x19 мм, разработан в 2004 году. Применяется для вооружения патрульно-постовых служб, ГИБДД, внутриведомственной охраны и подразделений МВД РФ.</text>
+		<text>A variant of the PP-19 with a 30-round box magazine chambered in 9x19mm, developed in 2004. Issued to patrol services, traffic police, internal security and units of the Russian Interior Ministry.</text>
 	</string>
 	<string id="st_wpn_fort500">
-		<text>Форт-500</text>
+		<text>Fort-500</text>
 	</string>
 	<string id="st_wpn_fort500_descr">
-		<text>Гладкоствольное ружьё Форт-500 было разработано в НПО "Форт" МВД Украины в конце 1990-х годов и предназначалось для вооружения сотрудников МВД и служб безопасности Украины. В настоящее время ружьё Форт-500 в ограниченных количествах состоит на вооружении спецподразделений МВД Украины, а также продаётся гражданам этой страны в охотничьем варианте.</text>
+		<text>The Fort-500 smoothbore shotgun was developed by the Fort research and production association of the Ukrainian Interior Ministry in the late 1990s for Interior Ministry and security service personnel. Today the Fort-500 is in limited service with Interior Ministry special units and is also sold to Ukrainian citizens as a hunting gun.</text>
 	</string>
 	<string id="st_wpn_m1891">
-		<text>Винтовка Мосина</text>
+		<text>Mosin rifle</text>
 	</string>
 	<string id="st_wpn_m1891_descr">
-		<text>7,62-мм (3-линейная) винтовка образца 1891 года - магазинная винтовка, принятая на вооружение Русской императорской армии в 1891 году. Имела другие названия - винтовка Мосина, трёхлинейка, «Мосинка» и так далее. Активно использовалась с 1891 года до конца Второй мировой войны и за это время многократно модернизировалась.</text>
+		<text>The 7.62mm (three-line) rifle, model 1891, is a bolt-action rifle adopted by the Russian Imperial Army in 1891. It went by other names: the Mosin rifle, the three-liner, the "Mosinka" and so on. It saw heavy use from 1891 until the end of World War II and was upgraded many times over that period.</text>
 	</string>
 	<string id="st_addon_scope_pu">
-		<text>Прицел ПУ</text>
+		<text>PU scope</text>
 	</string>
 	<string id="st_addon_scope_pu_descr">
-		<text>ПУ (от «прицел укороченный») - советский оптический прицел, изначально созданный в 1940 году.</text>
+		<text>The PU (short for "shortened scope") is a Soviet optical scope first made in 1940.</text>
 	</string>
 	<string id="st_wpn_bizon">
-		<text>ПП "Бизон"</text>
+		<text>PP "Bizon"</text>
 	</string>
 	<string id="st_wpn_bizon_descr">
-		<text>Отечественный пистолет-пулемёт, сконструированный в начале девяностых для вооружения экипажей бронетехники и расчётов ПВО. На деле оказался не особо надёжным из-за сложной конструкции магазина и прочих мелочей. Интересен схожей с серией АК конструкцией ствольной коробки, рассчитанной на стрельбу пистолетным патроном 9х18. Пользуется популярностью у местных мародёров из-за большого объема магазина и дешевизны на чёрном рынке.</text>
+		<text>A domestic submachine gun designed in the early nineties for armored vehicle crews and air defense teams. In practice it turned out to be not too reliable because of its complicated magazine and other little things. Interesting for its AK-style receiver, built to fire 9x18 pistol rounds. Popular with the local marauders for its big magazine and low black market price.</text>
 	</string>
 	<string id="st_wpn_saiga">
-		<text>Сайга-12К</text>
+		<text>Saiga-12K</text>
 	</string>
 	<string id="st_wpn_saiga_descr">
-		<text>Укороченное самозарядное ружьё - «гладкоствольный карабин». Приклад и пистолетная рукоятка (а в некоторых исполнениях и цевьё) позаимствованы у автомата Калашникова. В конструкцию введён механизм блокировки, который не позволяет снять оружие с предохранителя до тех пор, пока не будет откинут приклад.</text>
+		<text>A short self-loading shotgun, a "smoothbore carbine". The stock and pistol grip (and in some versions the forend) are borrowed from the Kalashnikov rifle. The design includes a lock that won't let you take the weapon off safe until the stock is unfolded.</text>
 	</string>
 	<string id="ammo-11.43x23-fmj">
 		<text>.45 ACP rounds</text>
@@ -199,7 +199,7 @@
 		<text>M203 grenade</text>
 	</string>
 	<string id="ammo-m209_descr">
-		<text>40 mm grenade for the M203 underbarrel grenade launcher. This round has a 5 meter kill zone. Also suitable for use in the FT-200M integrated grenade launcher.</text>
+		<text>40 mm grenade for the M203 underbarrel grenade launcher. This round has a 5 meter kill zone. Also suitable for use in the FN F2000 integrated grenade launcher.</text>
 	</string>
 	<string id="ammo-m209_s">
 		<text>M203</text>
@@ -208,7 +208,7 @@
 		<text>OG-7V warhead</text>
 	</string>
 	<string id="ammo-og-7b_descr">
-		<text>Осколочно-фугасная противопехотная граната. При помощи пусковой установки РПГ-7 позволяет поражать укрывшегося противника на расстоянии, превышающем дальность броска ручной гранаты.</text>
+		<text>A high-explosive fragmentation anti-personnel grenade. Fired from an RPG-7 launcher, it lets you hit enemies in cover beyond hand grenade range.</text>
 	</string>
 	<string id="ammo-og-7b_s">
 		<text>OG-7V</text>
@@ -217,16 +217,16 @@
 		<text>VOG-25 grenade</text>
 	</string>
 	<string id="ammo-vog-25_descr">
-		<text>Regular fragmentation grenade for the GP-25 Koster underbarrel grenade launcher. This round has a 5 meter kill zone. The VOG-25 grenade is also used in the Tunder S14 complex and Bulldog 6 revolver-type grenade launcher.</text>
+		<text>Regular fragmentation grenade for the GP-25 "Koster" underbarrel grenade launcher. This round has a 5 meter kill zone. The VOG-25 grenade is also used in the OTs-14 "Groza" complex and the RG-6 revolver-type grenade launcher.</text>
 	</string>
 	<string id="ammo-vog-25_s">
 		<text>VOG-25</text>
 	</string>
 	<string id="st_addon_scope">
-		<text>Прицел ПСО-1М 4x</text>
+		<text>PSO-1M 4x scope</text>
 	</string>
 	<string id="st_addon_scope_descr">
-		<text>Широко распространённый оптический прицел советского производства фиксированной кратности (4x). Оснащён шкалой для определения дальности до цели. Для установки на оружие используется стандартное в странах - участницах Варшавского договора крепление типа «ласточкин хвост».</text>
+		<text>A widespread Soviet-made fixed-magnification (4x) optical scope. Has a range scale for estimating distance to the target. Mounts on weapons using the dovetail mount standard in Warsaw Pact countries.</text>
 	</string>
 	<string id="st_addon_scope_detector">
 		<text>PSS-2x scope</text>
@@ -241,13 +241,13 @@
 		<text>An image intensifier night vision 5.0x fixed zoom scope for combat in darkness. Attached to weapons by means of a dovetail mount.</text>
 	</string>
 	<string id="st_addon_scope_susat">
-		<text>Прицел SUSAT 4x</text>
+		<text>SUSAT 4x scope</text>
 	</string>
 	<string id="st_addon_scope_susat_custom_descr">
 		<text>An adjustable long-range 1.6-4x zoom scope that can use automatic adjustment to provide greater fire effectiveness. Attached to weapons by means of the NATO-standard Picatinny rail.</text>
 	</string>
 	<string id="st_addon_scope_susat_descr">
-		<text>Оптический прицел фиксированной кратности (4x). Чаще всего используется для ведения прицельного огня из лёгкого стрелкового оружия на средние и большие дистанции. Устанавливается на планку Пикатинни. </text>
+		<text>A fixed-magnification (4x) optical scope. Most often used for aimed fire from light small arms at medium to long range. Mounts on a Picatinny rail. </text>
 	</string>
 	<string id="st_addon_scope_susat_dusk">
 		<text>SUSAT Twilight x1.6 scope</text>
@@ -277,7 +277,7 @@
 		<text>Silencer</text>
 	</string>
 	<string id="st_addon_silencer_descr">
-		<text>Эффективный прибор бесшумной стрельбы с возможностью быстрого модифицирования. Ствол оружия внутри корпуса глушителя окружён рулоном мелкой латунной сетки; в передней части прибора расположен набор металлических диафрагм с отверстиями для прохода пули. В комплекте - набор переходников и уплотнителей под распространённые калибры. Предназначен для снижения шума и маскировки пламени при выстреле. %c[100,50,250,50]Повышенный урон при внезапной атаке.%c[default]</text>
+		<text>An effective, quickly adjustable suppressor. The barrel inside the suppressor body is wrapped in a roll of fine brass mesh, and the front holds a set of metal baffles with holes for the bullet to pass through. Comes with adapters and seals for common calibers. Designed to reduce noise and hide muzzle flash. %c[100,50,250,50]Extra damage on a surprise attack.%c[default]</text>
 	</string>
 	<string id="st_grenade_f1">
 		<text>F1 grenade</text>
@@ -286,13 +286,13 @@
 		<text>A defensive hand grenade, with fragments capable of piercing medium level body armor. The grenade has a 7 meter kill radius. Stalkers get F1 grenades from trading with the military, who write them off as having been used for fighting mutants.</text>
 	</string>
 	<string id="st_grenade_launcher">
-		<text>Гранатомёт ГП-25 «Костёр»</text>
+		<text>GP-25 "Koster" grenade launcher</text>
 	</string>
 	<string id="st_grenade_launcher_descr">
 		<text>A single shot, front loaded, rifled underbarrel grenade launcher for assault rifles made in Warsaw Pact countries. The firing mechanism is self-cocking, with a manual safety catch and automatic shot prevention if incorrectly installed onto a rifle. Uses VOG-25 grenades.</text>
 	</string>
 	<string id="st_grenade_launcher_m203">
-		<text>Гранатомёт M203</text>
+		<text>M203 grenade launcher</text>
 	</string>
 	<string id="st_grenade_launcher_m203_descr">
 		<text>A modified M203 grenade launcher that has been shortened by three inches, attached to weapons by means of a Picatinny Rail. Thanks to a changed mount, this grenade launcher is widely used around the world.</text>
@@ -316,16 +316,16 @@
 		<text>AC-96/2</text>
 	</string>
 	<string id="st_wpn_ak74">
-		<text>АК-74</text>
+		<text>AK-74</text>
 	</string>
 	<string id="st_wpn_ak74u">
-		<text>АКС-74У</text>
+		<text>AKS-74U</text>
 	</string>
 	<string id="st_wpn_beretta">
 		<text>Martha</text>
 	</string>
 	<string id="st_wpn_bm16">
-		<text>Обрез БМ-16</text>
+		<text>BM-16 Sawed-off</text>
 	</string>
 	<string id="st_wpn_bm16_descr">
 		<text>A sawed-off hunting shotgun with two side-by-side barrels, making it lighter and more compact than a full shotgun. One of the most popular weapons among bandits due to its combination of ease of concealment and extreme effectiveness in close combat.</text>
@@ -346,7 +346,7 @@
 		<text>FT-200M</text>
 	</string>
 	<string id="st_wpn_fort">
-		<text>Форт-12</text>
+		<text>Fort-12</text>
 	</string>
 	<string id="st_wpn_g36">
 		<text>HK G36</text>
@@ -355,16 +355,16 @@
 		<text>Gauss rifle</text>
 	</string>
 	<string id="st_wpn_groza">
-		<text>Tunder S14</text>
+		<text>OTs-14 "Groza"</text>
 	</string>
 	<string id="st_wpn_groza_descr">
-		<text>This assault rifle combined with a grenade launcher, which is similar to the AKM series, was specially developed for rapid response units. The main differences are its 9x39 caliber ammunition, bullpup layout and extensive configuration options. This weapon is highly valued by military stalkers due to its ability to kill enemies wearing body armor behind improvised cover at a distance during urban combat, as well as its excellent stopping power.</text>
+		<text>\n%c[255,1,255,255]•%c[default] PO 4x34 scope\n \nAn assault rifle and grenade launcher combo, 70% parts-compatible with AK-74 type rifles (the main differences are the 9x39mm caliber, the bullpup layout and more room for upgrades). Developed for rapid response units. Highly valued by soldiers and stalkers for reliably taking down enemies in body armor and behind cover.</text>
 	</string>
 	<string id="st_wpn_groza_nimble">
 		<text>Storm</text>
 	</string>
 	<string id="st_wpn_groza_nimble_descr">
-		<text>An experimental version of an assault rifle and grenade launcher system, a Russian modification of the standard Tunder S14, this weapon was specially designed for units operating in the Zone. Notable for its increased magazine capacity.</text>
+		<text>An experimental version of an assault rifle and grenade launcher system, a Russian modification of the standard OTs-14 "Groza", this weapon was specially designed for units operating in the Zone. Notable for its increased magazine capacity.</text>
 	</string>
 	<string id="st_wpn_hpsa">
 		<text>HPSS-1m</text>
@@ -382,16 +382,16 @@
 		<text>HK MP5</text>
 	</string>
 	<string id="st_wpn_mp5_descr">
-		<text>This submachine gun has gained popularity around the world thanks to its reliability, ease of use and accuracy. Over the last few decades the Viper 5 was in service with special armed forces and police units worldwide. Not surprisingly, having flooded the global black markets, it eventually made its way to the Zone.</text>
+		<text>This submachine gun has gained popularity around the world thanks to its reliability, ease of use and accuracy. Over the last few decades the HK MP5 was in service with special armed forces and police units worldwide. Not surprisingly, having flooded the global black markets, it eventually made its way to the Zone.</text>
 	</string>
 	<string id="st_wpn_mp5_nimble">
 		<text>Frasier</text>
 	</string>
 	<string id="st_wpn_mp5_nimble_descr">
-		<text>A submachine gun prototype based on the excellent Viper 5 model. Designed as a next generation close quarter combat weapon, it benefits from a higher caliber, rate of fire and accuracy.</text>
+		<text>A submachine gun prototype based on the excellent HK MP5 model. Designed as a next generation close quarter combat weapon, it benefits from a higher caliber, rate of fire and accuracy.</text>
 	</string>
 	<string id="st_wpn_pb">
-		<text>АПБ</text>
+		<text>APB</text>
 	</string>
 	<string id="st_wpn_pkm_zulus">
 		<text>Zulu's RP-74</text>
@@ -400,13 +400,13 @@
 		<text>This weapon was previously owned by Zulu. Its special features include an enlarged ammo box and a particularly reliable retracting mechanism design. The modifications meant an increase in the weapon's weight, but that wasn't a problem for the last owner.</text>
 	</string>
 	<string id="st_wpn_pm">
-		<text>ПМ</text>
+		<text>PM</text>
 	</string>
 	<string id="st_wpn_pm_actor">
-		<text>Наградной ПМ</text>
+		<text>Award PM</text>
 	</string>
 	<string id="st_wpn_pm_actor_descr">
-		<text>Именной ПМ, который Дегтярёв получил в награду. Гравировка гласит: «За успешное выполнение особо опасных поручений и проявленные при этом доблесть и мужество».</text>
+		<text>A personalized PM that Degtyarev received as an award. The engraving reads: "For the successful completion of especially dangerous assignments and the valor and courage shown in doing so".</text>
 	</string>
 	<string id="st_wpn_protecta">
 		<text>Eliminator</text>
@@ -424,7 +424,7 @@
 		<text>This belt-fed machine gun is a portable modification with a complex two-stage feeding system. Despite its weight and low precision, this LMG has found admirers in the Zone. Used primarily to fight off outnumbering enemy forces during faction conflicts and clear out mutant lairs.</text>
 	</string>
 	<string id="st_wpn_rpg7">
-		<text>РПГ-7</text>
+		<text>RPG-7</text>
 	</string>
 	<string id="st_wpn_sig220">
 		<text>SIP-t M200</text>
@@ -484,7 +484,7 @@
 		<text>This shortened sniper rifle with an increase rate of fire is the next step in the evolution of the SVUmk-2 sniper rifle. This weapon used to belong to Max, the legendary guardian of Freedom.</text>
 	</string>
 	<string id="st_wpn_toz34">
-		<text>ТОЗ-34</text>
+		<text>TOZ-34</text>
 	</string>
 	<string id="st_wpn_toz34_descr">
 		<text>This extremely common over-and-under hunting shotgun can offer better protection against mutants than a pistol, thanks to its accuracy and stopping power. Used mostly by rookies on the outskirts of the Zone.</text>
@@ -508,19 +508,19 @@
 		<text>A compact, large caliber pistol with short bolt movement and lightweight bolt assembly. Used to belong to a mercenary called Wolfhound. Appears to be a modified UDP Compact pistol.</text>
 	</string>
 	<string id="st_wpn_val">
-		<text>АС «Вал»</text>
+		<text>AS "Val"</text>
 	</string>
 	<string id="st_wpn_vintorez">
-		<text>ВСС «Винторез»</text>
+		<text>VSS "Vintorez"</text>
 	</string>
 	<string id="st_wpn_vintorez_descr">
-		<text>«Винтовка войсковая специальная» предназначена для бесшумной и беспламенной снайперской стрельбы при проведении спецопераций, когда необходимо сохранить в тайне позицию стрелка. Её боеприпас обеспечивает высокие бронебойное и останавливающее действия; кроме того, данное оружие снабжено интегрированным глушителем и оптикой. Несмотря на магазин небольшой ёмкости, очень ценится сталкерами. %c[100,50,250,50]Повышенный урон при внезапной атаке.%c[default]</text>
+		<text>The "special military rifle" is designed for silent, flashless sniping during special operations where the shooter's position has to stay secret. Its ammo gives high armor-piercing and stopping power, and the weapon comes with an integrated suppressor and optics. Highly valued by stalkers despite its small magazine. %c[100,50,250,50]Extra damage on a surprise attack.%c[default]</text>
 	</string>
 	<string id="st_wpn_vintorez_nimble">
 		<text>Tide</text>
 	</string>
 	<string id="st_wpn_vintorez_nimble_descr">
-		<text>A weapon made for military units on the basis of the silent sniper rifle. The rifle has higher stopping power than the Vintar BC, its predecessor, at the expense of its rate of fire, which allows the shooter to eliminate enemy forces one by one without revealing his position.</text>
+		<text>A weapon made for military units on the basis of the silent sniper rifle. The rifle has higher stopping power than the VSS "Vintorez", its predecessor, at the expense of its rate of fire, which allows the shooter to eliminate enemy forces one by one without revealing his position.</text>
 	</string>
 	<string id="st_wpn_walther">
 		<text>Walker P9m</text>
@@ -547,10 +547,10 @@
 		<text>A modern assault rifle developed as a replacement for the ageing AKM 74/2. The main difference is its high speed 2-round burst firing mode, which allows two bullets to be fired at exactly the same spot on a target up to 100 meters away. This significantly increases the likelihood of hitting the target in comparison to the 1 round firing mode, which considerably improves kill potential, stopping power and armor piercing capability.</text>
 	</string>
 	<string id="st_wpn_ak74_descr">
-		<text>This weapon, designed in 1974, signaled the adoption of small caliber and low impulse rounds by Warsaw Pact countries. A descendant of the most popular assault rifle in the world, the AKM-74/2 has an even bigger muzzle brake, resulting in a reduction of what was already manageable recoil. This facilitates better accuracy and groupings, especially when fired in fast single shots or bursts. As before, the rifle is very simple and reliable.</text>
+		<text>This weapon, designed in 1974, signaled the adoption of small caliber and low impulse rounds by Warsaw Pact countries. A descendant of the most popular assault rifle in the world, the AK-74 has an even bigger muzzle brake, resulting in a reduction of what was already manageable recoil. This facilitates better accuracy and groupings, especially when fired in fast single shots or bursts. As before, the rifle is very simple and reliable.</text>
 	</string>
 	<string id="st_wpn_ak74u_descr">
-		<text>По своим габаритам и массе близок к пистолетам-пулеметам, однако устройство механизма почти полностью идентично АК-74. Малые габариты оружия позволяют успешно использовать его в условиях городской застройки и в стесненных условиях, а пробивающее действие пули довольно велико. Среди недостатков - малая прицельная дальность и склонность к быстрому перегреву.</text>
+		<text>Close to submachine guns in size and weight, but its mechanism is almost identical to the AK-74. Its compact size makes it great in urban areas and tight spaces, and the bullet's penetration is pretty high. Drawbacks: short effective range and a tendency to overheat quickly.</text>
 	</string>
 	<string id="st_wpn_colt1911_descr">
 		<text>An improved version of a classic automatic pistol, which passed all the major armed conflicts of the 20th century with flying colors and entered the new millennium with confidence. Produced by dozens if not hundreds of arms manufacturers around the world in both standard and modified configurations. The weapon’s only drawback, its mediocre magazine capacity, is largely compensated by the hard-hitting ammo it uses.</text>
@@ -562,7 +562,7 @@
 		<text>This futuristic-looking weapon with a bullpup layout is actually a mass produced modular system, comprising a rifle & grenade complex with a computerized fire control system and a 40-mm grenade launcher. Despite its bulky appearance, the weapon is highly ergonomic, easy to use and benefits from good technical characteristics.</text>
 	</string>
 	<string id="st_wpn_fort_descr">
-		<text>A Ukrainian-made pistol predominantly used by law enforcement organizations. Provides higher accuracy, better ergonomics and has a larger magazine than the PMm.  These pistols make it into the Zone in large numbers thanks to the sale of defective weapons, which suffer from technical miscalculations in early design models. Despite this, the pistol is in demand among stalkers thanks to its good combat characteristics.</text>
+		<text>A Ukrainian-made pistol predominantly used by law enforcement organizations. Provides higher accuracy, better ergonomics and has a larger magazine than the PM.  These pistols make it into the Zone in large numbers thanks to the sale of defective weapons, which suffer from technical miscalculations in early design models. Despite this, the pistol is in demand among stalkers thanks to its good combat characteristics.</text>
 	</string>
 	<string id="st_wpn_g36_descr">
 		<text>A new addition to the Western-made assault rifle family, which differs significantly from previous models in the series built on an automatic foundation with a semi-open bolt assembly, this weapon is more like American automatic gas-operated assault rifles with a short-stroke gas piston system. These changes ensure that the rifle is a first-rate example of a modern weapon - lightweight, reliable and ergonomic.</text>
@@ -574,10 +574,10 @@
 		<text>A new step in the development of this famous weapon family. The changes were made to the upper half of the steel construction comprising the barrel, gas tube and bolt assembly, reducing the weapon’s weight, improving ergonomics and its gas system. The weapon is highly accurate, although its propensity to catch dirt makes it a poor choice for the Zone’s difficult conditions.</text>
 	</string>
 	<string id="st_wpn_pb_descr">
-		<text>Бесшумный вариант автоматического пистолета Стечкина с интегрированным глушителем, когда-то состоявший на вооружении советского спецназа. Морально устарел, но в умелых руках по-прежнему весьма эффективен. %c[100,50,250,50]Повышенный урон при внезапной атаке.%c[default]</text>
+		<text>A silent version of the Stechkin automatic pistol with an integrated suppressor, once issued to Soviet special forces. Outdated, but still very effective in skilled hands. %c[100,50,250,50]Extra damage on a surprise attack.%c[default]</text>
 	</string>
 	<string id="st_wpn_pm_descr">
-		<text>Наиболее распространённый в зоне пистолет, наследие советской эпохи, ПМ - один из лучших представителей класса компактного оружия самообороны. Он отличается небольшими размерами, исключительно надёжен, прост в использовании и обслуживании. Среди недостатков - малая дальность и точность стрельбы, невысокая эффективность пули и - в сравнении с современными пистолетами того же класса - довольно большая масса при недостаточной ёмкости магазина.</text>
+		<text>The most common pistol in the Zone, a legacy of the Soviet era, the PM is one of the best compact self-defense handguns. It's small, extremely reliable, easy to use and maintain. Drawbacks: short range and poor accuracy, weak bullet, and compared to modern pistols of the same class, fairly heavy for its small magazine.</text>
 	</string>
 	<string id="st_wpn_protecta_descr">
 		<text>A smoothbore combat revolver-type shotgun intended to provide extreme firepower for militarized units. The weapon benefits from a large magazine and a high effective rate of fire, but its bulkiness and considerable weight, combined with a long reload time, are the price to be paid for these advantages. Rare in the Zone and is used primarily to clear closed spaces of mutants.</text>
@@ -595,7 +595,7 @@
 		<text>A modernized version of the SVDm-2 sniper rifle in a compact bullpup design made on the order of rapid response forces. It allows faster precision fire and is considerably lighter, while its single shot firing accuracy at short and medium range is similar to that of its predecessor. These qualities have earned it the admiration of countless stalkers.</text>
 	</string>
 	<string id="st_wpn_val_descr">
-		<text>Это оружие было создано на основе специальной снайперской винтовки «Винторез» в качестве бесшумного оружия для войск специального назначения. Оно позволяет стрелку вести эффективный огонь по защищённому бронежилетом противнику, при этом не демаскируя своей позиции. Одна из главных особенностей - использование интегрированного глушителя и патронов калибра 9х39 мм с тяжёлой пулей.</text>
+		<text>This weapon was built on the basis of the "Vintorez" special sniper rifle as a silent weapon for special forces. It lets the shooter put effective fire on enemies in body armor without giving away his position. Its key features are the integrated suppressor and 9x39mm rounds with a heavy bullet.</text>
 	</string>
 	<string id="st_wpn_gauss_descr">
 		<text>A super-accurate hi-tech weapon known as item 62, this rifle was developed in secret laboratories located inside the Zone. The weapon operates by accelerating bullets to extremely high speeds using a system of electromagnets, which provides incredible stopping power with virtually no recoil.  The weapon is powered by using capsulated artifact fragments in the batteries.</text>
