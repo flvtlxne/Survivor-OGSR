@@ -505,7 +505,7 @@
 		<text>"Evacuator" coveralls</text>
 	</string>
 	<string id="upgr_item_exo_outf3_descr">
-		<text>A domestic design that appeared after the Chernobyl disaster. Used in exoskeletons to protect the electronics. \n%c[100,195,100,50]Can be used to upgrade armor. %c[default]</text>
+		<text>A domestic design that appeared after the Chornobyl disaster. Used in exoskeletons to protect the electronics. \n%c[100,195,100,50]Can be used to upgrade armor. %c[default]</text>
 	</string>
 	<string id="upgr_item_exo_outf4_name">
 		<text>Servomotors</text>

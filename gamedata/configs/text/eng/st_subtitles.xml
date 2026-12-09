@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="zat_a1_cutscene_phrase_1">
-		<text>On the morning of April 26, 1986, the reactor of power block 4 of Chernobyl NPP is destroyed following a massive thermal explosion. The resulting radioactive dust carried by the wind descends on the USSR, also scattering pockets of radiation across Europe, and even reaching America.</text>
+		<text>On the morning of April 26, 1986, the reactor of power block 4 of Chornobyl NPP is destroyed following a massive thermal explosion. The resulting radioactive dust carried by the wind descends on the USSR, also scattering pockets of radiation across Europe, and even reaching America.</text>
 	</string>
 	<string id="zat_a1_cutscene_phrase_2">
 		<text>The ramifications of the disaster are so serious that the Government of the Soviet Union is forced to urgently evacuate the residents of nearby towns and villages.</text>
@@ -142,10 +142,10 @@
 		<text>Having overcome his alcoholism, Cardan left the Skadovsk. Stalkers said that he went to look for his missing friends. Several days later he returned, wounded and suffering from radiation poisoning. As soon as his wounds healed, he left the Zone forever.</text>
 	</string>
 	<string id="pri_a28_outro_phrase_19_a">
-		<text>Strelok passed on the information he obtained at the Chernobyl NPP to the USS commanders. This prompted the Government to create a Scientific Institute for Research of the Chernobyl Anomalous Area. Strelok took up the position of Chief Scientific Consultant to the Institute.</text>
+		<text>Strelok passed on the information he obtained at the Chornobyl NPP to the USS commanders. This prompted the Government to create a Scientific Institute for Research of the Chornobyl Anomalous Area. Strelok took up the position of Chief Scientific Consultant to the Institute.</text>
 	</string>
 	<string id="pri_a28_outro_phrase_19_b">
-		<text>Strelok’s knowledge was lost with him. The information he found at the Chernobyl NPP, which could have been used to solve the Zone’s riddles, never reached the outside world. It seems the Zone knows how to keep its secrets.</text>
+		<text>Strelok’s knowledge was lost with him. The information he found at the Chornobyl NPP, which could have been used to solve the Zone’s riddles, never reached the outside world. It seems the Zone knows how to keep its secrets.</text>
 	</string>
 	<string id="pri_a28_outro_phrase_20_a">
 		<text>When Colonel Kovalsky, commander of the Stingray group, returned from the Zone, he reported to his commanders on the reasons for the failure of Operation Fairway. Following a dragged-out investigation and the brass’ failed attempts to pin the blame on him, the Colonel was finally given an honorable discharge.</text>

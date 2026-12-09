@@ -7,7 +7,7 @@
 		<text>Survivor: Escape from the Zone</text>
 	</string>
 	<string id="survival_mod_intro_text1">
-		<text>June 11, 2012. A transport helicopter took off from a military base near Chernigov.</text>
+		<text>June 11, 2012. A transport helicopter took off from a military base near Chernihiv.</text>
 	</string>
 	<string id="survival_mod_intro_text2">
 		<text>Its crew's job was to deliver materials for repairing the research base on Lake Yantar, which had been hit by a renegade raid.</text>
@@ -1027,7 +1027,7 @@
 		<text>The mutant dwarf I saw by the tree got away. I should check the spot where I last saw him.</text>
 	</string>
 	<string id="addtask_suicider_desc7">
-		<text>The next part of the suicide's diary revealed his motive: it seems he was somehow involved in the Chernobyl NPP disaster. There's also info about another place, a group of stones in the middle of a field. I should check it.</text>
+		<text>The next part of the suicide's diary revealed his motive: it seems he was somehow involved in the Chornobyl NPP disaster. There's also info about another place, a group of stones in the middle of a field. I should check it.</text>
 	</string>
 	<string id="addtask_suicider_desc8">
 		<text>Judging by the scientist's observations, the dwarf may be hiding somewhere near the water. Need to search the area by the pond for a possible hideout or signs of the psychophage.</text>

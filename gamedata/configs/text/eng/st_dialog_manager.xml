@@ -10,7 +10,7 @@
 		<text>Ash Heap is at the old graveyard near Kopachy. There's lots of heat anomalies and some zombies from time to time. People try to avoid the place, but they do find artifacts there.</text>
 	</string>
 	<string id="dm_anomalies_13">
-		<text>They say artifacts have been found in the parking lot. Still got vehicles from the first Chernobyl disaster - those babies give the rad counter heartburn. In addition, the lot is full of electrical anomalies as well.</text>
+		<text>They say artifacts have been found in the parking lot. Still got vehicles from the first Chornobyl disaster - those babies give the rad counter heartburn. In addition, the lot is full of electrical anomalies as well.</text>
 	</string>
 	<string id="dm_anomalies_14">
 		<text>In the Putrid Grove, where trees are all warped from acid. People who've been there say it's full of gas anomalies. There's so much gas in the air that you can't see straight but with enough experience you can find the artifacts you're looking for.</text>
@@ -199,7 +199,7 @@
 		<text>Did you hear about Topol? He found some new shithole for his guys to wander into, and of course, they happily went for it. Their escapades ended up with a controller ironing their brains out. They would be pissing all over themselves in hospital bunks if it weren't for this one stalker that was with them. When Topol came to his senses from that zombification crap, that stalker was squatting down right next to the controller, cutting its ears off.</text>
 	</string>
 	<string id="dm_information_16">
-		<text>Did you hear about the Kopachy village? When the original disaster hit the Chernobyl NPP, that area got it so bad that they decided to bury the whole village. Nothing but small radioactive mounds there now, in place of houses. They say it was an eerie place even before the disaster; I shudder to think what one might find there nowadays. Everyone's too scared to check it out. But what if they're wrong - it could be an artifact goldmine for all we know!</text>
+		<text>Did you hear about the Kopachy village? When the original disaster hit the Chornobyl NPP, that area got it so bad that they decided to bury the whole village. Nothing but small radioactive mounds there now, in place of houses. They say it was an eerie place even before the disaster; I shudder to think what one might find there nowadays. Everyone's too scared to check it out. But what if they're wrong - it could be an artifact goldmine for all we know!</text>
 	</string>
 	<string id="dm_information_17">
 		<text>You know, there are only two stalkers at Yanov who can feel an emission approaching. Bonesetter, our medic, and Zulu, an ex Duty member. The 'ex' prefix is a recent development... When Duty came to Yanov station, Freedom fighters were already there. As could be expected, things got ugly quickly. Both factions suffered heavy losses, even a few free stalkers were hit by stray bullets. That's when Zulu told them an emission was coming. Left with no choice, Duty and Freedom called a truce and dug in at the station. When it was all over, Zulu quit Duty and settled down at the tower near the station.</text>
@@ -313,7 +313,7 @@
 		<text>OK, here's a funny story. This one fella was talking about a UFO flying over Yanov. The Zone can really drive people crazy, can't it? Poltergeists and controllers ain't enough for them, no, they simply can't do without the good ol' UFO stories. Well, at least we haven't got any psychic loonies exorcizing the evil spirits out of vodka. Imagine one of them going: "Aw Lawd, cast out the evil spirits! Keep the raw spirits!"... Ha-ha.</text>
 	</string>
 	<string id="dm_information_51">
-		<text>Did you hear about the Kopachy village? When the original disaster hit the Chernobyl NPP, that area got it so bad that they decided to bury the whole village. Nothing but small radioactive mounds there now, in place of houses.  They say it was an eerie place even before the disaster; I shudder to think what one might find there nowadays. Everyone's too scared to check it out .</text>
+		<text>Did you hear about the Kopachy village? When the original disaster hit the Chornobyl NPP, that area got it so bad that they decided to bury the whole village. Nothing but small radioactive mounds there now, in place of houses.  They say it was an eerie place even before the disaster; I shudder to think what one might find there nowadays. Everyone's too scared to check it out .</text>
 	</string>
 	<string id="dm_information_52">
 		<text>This isn't news, but maybe you haven't heard it. We didn't jump in bed with Freedom 'cause we like to snuggle. We owe it to circumstance. When we came here, Freedom pounced on us out of nowhere... Losses were great on both sides, though we were slowly but surely gaining an edge over the anarchists... But as the fight was in full swing, Zulu sensed an emission approaching. He's never wrong, you know... We had no choice but to put the fighting on hold. What I don't get is why Zulu left Duty after that incident...</text>

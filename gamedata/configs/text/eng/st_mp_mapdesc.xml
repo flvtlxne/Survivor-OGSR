@@ -40,10 +40,10 @@
 		<text>This dreary desolate factory is the resting place of countless stalkers.</text>
 	</string>
 	<string id="ui_map_desc_mp_firestation_large">
-		<text>The fire station whose entire forces were thrown to salvage the Chernobyl NPP in 1986. The tower is an excellent vantage point, overseeing the surroundings near and far.  Very few visit the upper floors of buildings and basements, though that may all be for the better. For some time now the Zone's factions have been at each others' throats in this area - fighting for this strategic position.</text>
+		<text>The fire station whose entire forces were thrown to salvage the Chornobyl NPP in 1986. The tower is an excellent vantage point, overseeing the surroundings near and far.  Very few visit the upper floors of buildings and basements, though that may all be for the better. For some time now the Zone's factions have been at each others' throats in this area - fighting for this strategic position.</text>
 	</string>
 	<string id="ui_map_desc_mp_firestation_short">
-		<text>The fire station whose entire forces were thrown to salvage the Chernobyl NPP in 1986. The station is an excellent tactical position.</text>
+		<text>The fire station whose entire forces were thrown to salvage the Chornobyl NPP in 1986. The station is an excellent tactical position.</text>
 	</string>
 	<string id="ui_map_desc_mp_garbage_large">
 		<text>Part of a huge junkyard, where heaps of radioactive refuse were dumped after the 1986 disaster, full of decrepit cranes and various equipment. Other local attractions include old dilapidated buildings and a huge hangar. Proximity to the Cordon and a relative abundance of artifacts draws in stalkers that prefer easy pickings.</text>
@@ -88,7 +88,7 @@
 		<text>A small railway station near the Rostok factory, full of rusted rail cars and locomotives, forever stopped in their tracks. An abundance of artifacts draws in fearless stalkers from all corners of the Zone.</text>
 	</string>
 	<string id="ui_map_desc_mp_rembasa_large">
-		<text>A repair base in the vicinity of a small village. All the vehicles that were in order got lifted to deal with the aftermath of Chernobyl. Over time, the rest of the equipment has been ransacked for spare parts. The area is full of dangers, such as treacherous swamps and contaminated reeds, in which, if you're lucky, you might find something truly valuable.</text>
+		<text>A repair base in the vicinity of a small village. All the vehicles that were in order got lifted to deal with the aftermath of Chornobyl. Over time, the rest of the equipment has been ransacked for spare parts. The area is full of dangers, such as treacherous swamps and contaminated reeds, in which, if you're lucky, you might find something truly valuable.</text>
 	</string>
 	<string id="ui_map_desc_mp_rembasa_short">
 		<text>A repair base in the vicinity of a small village. The area is full of dangers, such as treacherous swamps and contaminated reeds.</text>
