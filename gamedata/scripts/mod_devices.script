@@ -6,6 +6,13 @@
 
 -- Чит-менюшка: -----------------------------------------------
 
+-- note text inside a scroll view: long notes no longer run into the buttons
+-- when the font is relatively large (low resolutions)
+-- (the engine builds the text item from the <text> child of the scroll node itself)
+function init_note_text(xml, wnd)
+	return xml:InitScrollView("text1", wnd)
+end
+
 class "secret_interface" (CUIScriptWnd)
 function secret_interface:__init(owner) super()
 	self.dlg = self
@@ -701,7 +708,7 @@ function deadman_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -767,7 +774,7 @@ function deadman_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -833,7 +840,7 @@ function deadman_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -899,7 +906,7 @@ function deadman_note4:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -965,7 +972,7 @@ function deadman_note5:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1030,7 +1037,7 @@ function deadman_note6:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1084,7 +1091,7 @@ function lostsold_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1151,7 +1158,7 @@ function lostsold_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1217,7 +1224,7 @@ function lostsold_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1283,7 +1290,7 @@ function lostsold_note4:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1339,7 +1346,7 @@ function likvidator_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1404,7 +1411,7 @@ function likvidator_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1469,7 +1476,7 @@ function likvidator_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1523,7 +1530,7 @@ function personal_dog_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1589,7 +1596,7 @@ function personal_dog_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1656,7 +1663,7 @@ function narkoman_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1723,7 +1730,7 @@ function narkoman_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1790,7 +1797,7 @@ function narkoman_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1857,7 +1864,7 @@ function narkoman_note4:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1910,7 +1917,7 @@ function zavhoz_note:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -1962,7 +1969,7 @@ function arthunter_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2028,7 +2035,7 @@ function arthunter_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2093,7 +2100,7 @@ function arthunter_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2146,7 +2153,7 @@ function actors_note_info1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2213,7 +2220,7 @@ function actors_note_diary0:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2288,7 +2295,7 @@ function actors_note_diary1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2363,7 +2370,7 @@ function actors_note_diary2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2438,7 +2445,7 @@ function actors_note_diary3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2513,7 +2520,7 @@ function actors_note_diary4:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2588,7 +2595,7 @@ function actors_note_diary5:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -2663,7 +2670,7 @@ function actors_note_diary6:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5109,7 +5116,7 @@ function suicider_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5176,7 +5183,7 @@ function suicider_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5242,7 +5249,7 @@ function suicider_note3:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5309,7 +5316,7 @@ function suicider_note4:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5361,7 +5368,7 @@ function sniper_note1:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
@@ -5428,7 +5435,7 @@ function sniper_note2:InitControls()
 
 	xml:InitFrame("table", self)
 	xml:InitStatic("name", self)
-	xml:InitStatic("text1", self)
+	mod_devices.init_note_text(xml, self)
 
 	-- кнопки
 	self.btn_1 = xml:Init3tButton("btn_1", self)
