@@ -1,865 +1,865 @@
 <?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="derevnya">
-		<text>Окрестности деревни Грачи</text>
+		<text>Околиці села Грачі</text>
 	</string>
 	<string id="actor_survival_logo_title_text">
-		<text>Выживший. Побег из Зоны</text>
+		<text>Вижилий. Втеча із Зони</text>
 	</string>
 	<string id="survival_mod_intro_text1">
-		<text>11 июня 2012 года. С военной базы близ Чернигова вылетел транспортный вертолёт.</text>
+		<text>11 червня 2012 року. З військової бази поблизу Чернігова вилетів транспортний вертоліт.</text>
 	</string>
 	<string id="survival_mod_intro_text2">
-		<text>Перед его экипажем стояла задача доставить материалы для ремонта научной базы на озере Янтарь, пострадавшей от нашествия ренегатов.</text>
+		<text>Його екіпаж мав завдання доставити матеріали для ремонту наукової бази на озері Янтар, яка постраждала від навали ренегатів.</text>
 	</string>
 	<string id="survival_mod_intro_text3">
-		<text>Через 4 часа после вылета экипаж перестал выходить на связь.</text>
+		<text>Через 4 години після вильоту екіпаж перестав виходити на зв'язок.</text>
 	</string>
 	<string id="survival_mod_intro_text4">
-		<text>Спустя некоторое время всех, находившихся на борту, официально признали погибшими...</text>
+		<text>Згодом усіх, хто був на борту, офіційно визнали загиблими...</text>
 	</string>
 	<string id="survival_mod_intro_text5">
-		<text>Однако погибли не все. Нескольким военным чудом удалось выжить.</text>
+		<text>Проте загинули не всі. Кільком військовим дивом вдалося вижити.</text>
 	</string>
 	<string id="survival_mod_intro_text6">
-		<text>Перед ними непростая задача: выбраться из Зоны отчуждения во что бы то ни стало...</text>
+		<text>Перед ними непросте завдання: будь-що вибратися із Зони відчуження...</text>
 	</string>
 	<string id="survival_mod_intro_text7">
-		<text>Опасности подстерегают их на каждом шагу.</text>
+		<text>Небезпеки чатують на них на кожному кроці.</text>
 	</string>
 	<string id="survival_mod_fake_outro_text1">
-		<text>Попытавшись покинуть Зону отчуждения самостоятельно, наш герой пропал без вести...</text>
+		<text>Спробувавши самотужки покинути Зону відчуження, наш герой зник безвісти...</text>
 	</string>
 	<string id="survival_endgame_sbu_text1">
-		<text>После того, как выживший вместе с агентами СБУ покинул Зону, его настигли неприятности.</text>
+		<text>Після того як вижилий разом з агентами СБУ покинув Зону, на нього чекали неприємності.</text>
 	</string>
 	<string id="survival_endgame_sbu_text2">
-		<text>Военное командование обвинило его в сотрудничестве с иностранными спецслужбами.</text>
+		<text>Військове командування звинуватило його у співпраці з іноземними спецслужбами.</text>
 	</string>
 	<string id="survival_endgame_sbu_text3">
-		<text>Свидетельство теперь уже майора Дегтярёва спасло нашего героя от тюрьмы, но со службы он был уволен и воинского звания лишен. </text>
+		<text>Свідчення вже майора Дегтярьова врятувало нашого героя від в'язниці, але зі служби його звільнили й позбавили військового звання. </text>
 	</string>
 	<string id="survival_endgame_sbu_text4">
-		<text>Спустя некоторое время он начал пить и в конце концов очутился на улице. </text>
+		<text>Згодом він почав пити й зрештою опинився на вулиці. </text>
 	</string>
 	<string id="survival_endgame_sbu_text5">
-		<text>После этого его стало тянуть обратно - в Зону...</text>
+		<text>Після цього його почало тягнути назад - у Зону...</text>
 	</string>
 	<string id="survival_endgame_sbu_text6">
-		<text>Возвращайся, друг!</text>
+		<text>Повертайся, друже!</text>
 	</string>
 	<string id="survival_endgame_mercs_text1">
-		<text>После того, как выживший вместе с наёмниками покинул Зону, ему улыбнулась удача.</text>
+		<text>Після того як вижилий разом з найманцями покинув Зону, йому всміхнулася удача.</text>
 	</string>
 	<string id="survival_endgame_mercs_text2">
-		<text>Кондор помог ему с документами и выездом за границу...</text>
+		<text>Кондор допоміг йому з документами та виїздом за кордон...</text>
 	</string>
 	<string id="survival_endgame_mercs_text3">
-		<text>...а щедрый гонорар от неизвестных лиц обеспечил безбедное существование в одной из западных стран. </text>
+		<text>...а щедрий гонорар від невідомих осіб забезпечив безбідне життя в одній із західних країн. </text>
 	</string>
 	<string id="survival_endgame_mercs_text4">
-		<text>Вскоре после этого на международной арене вспыхнул скандал, связанный с обнаружением данных со спутника-шпиона. </text>
+		<text>Невдовзі на міжнародній арені спалахнув скандал, пов'язаний із виявленням даних зі супутника-шпигуна. </text>
 	</string>
 	<string id="survival_endgame_mercs_text5">
-		<text>Ещё через год в родной стране нашего героя началась гражданская война...</text>
+		<text>Ще за рік у рідній країні нашого героя почалася громадянська війна...</text>
 	</string>
 	<string id="survival_mod_master_intro_text1">
-		<text>В недалёком будущем международные корпорации достигли больших успехов в сфере развлекательного бизнеса. Одна из них, AD-Pro Entertainment, специализировалась на экстремальных реалити-шоу.</text>
+		<text>У недалекому майбутньому міжнародні корпорації досягли великих успіхів у сфері розважального бізнесу. Одна з них, AD-Pro Entertainment, спеціалізувалася на екстремальних реаліті-шоу.</text>
 	</string>
 	<string id="survival_mod_master_intro_text2">
-		<text>Забрасывая добровольцев и приговорённых к смерти преступников в радиоактивную Зону отчуждения, она транслировала их отчаянные попытки выжить.</text>
+		<text>Закидаючи добровольців і засуджених до страти злочинців у радіоактивну Зону відчуження, вона транслювала їхні відчайдушні спроби вижити.</text>
 	</string>
 	<string id="survival_mod_master_intro_text3">
-		<text>Разыскивая снаряжение, они истребляли друг друга на фоне надвигающегося выброса.</text>
+		<text>Шукаючи спорядження, вони винищували одне одного на тлі наближення викиду.</text>
 	</string>
 	<string id="survival_mod_master_intro_text4">
-		<text>В результате жестокой борьбы в живых оставался только один резидент.</text>
+		<text>Унаслідок жорстокої боротьби живим лишався тільки один учасник.</text>
 	</string>
 	<string id="survival_mod_master_intro_text5">
-		<text>Теперь его судьба в ваших руках.</text>
+		<text>Тепер його доля у ваших руках.</text>
 	</string>
 	<string id="survival_mod_mg_outro_text1">
-		<text>Нашему герою удалось вырваться из лап корпорации. Воспользовавшись помощью Зоны, он перенесся в безопасное место.</text>
+		<text>Нашому героєві вдалося вирватися з лап корпорації. Скориставшись допомогою Зони, він перенісся в безпечне місце.</text>
 	</string>
 	<string id="survival_mod_mg_outro_text2">
-		<text>...однако ещё долго он вздрагивал, заслышав звук вертолёта над головой.</text>
+		<text>...проте ще довго здригався, почувши звук вертольота над головою.</text>
 	</string>
 	<string id="survival_mod_mg_outro_text3">
-		<text>Чудовищное "Соревнование" сделало из него машину для убийства. Своё место за периметром он уже вряд ли найдёт.</text>
+		<text>Жахливе "Змагання" зробило з нього машину для вбивства. Своє місце за периметром він навряд чи знайде.</text>
 	</string>
 	<string id="lost_willage_game_start">
-		<text>Выживший. Начало игры</text>
+		<text>Вижилий. Початок гри</text>
 	</string>
 	<string id="lost_willage_stranger_talk2">
-		<text>Выживший. Работа на незнакомца</text>
+		<text>Вижилий. Робота на незнайомця</text>
 	</string>
 	<string id="safe_zone_autosave">
-		<text>Выживший. Выход из безопасной зоны</text>
+		<text>Вижилий. Вихід із безпечної зони</text>
 	</string>
 	<string id="sleep_autosave">
-		<text>Выживший. После сна</text>
+		<text>Вижилий. Після сну</text>
 	</string>
 	<string id="lost_willage_stranger_talk3">
-		<text>Выживший. Спасение отмычки</text>
+		<text>Вижилий. Порятунок відмички</text>
 	</string>
 	<string id="kill_marodr_lider1">
-		<text>Выживший. Убить Деда</text>
+		<text>Вижилий. Убити Діда</text>
 	</string>
 	<string id="kill_marodr_lider2">
-		<text>Выживший. Убить Хирурга</text>
+		<text>Вижилий. Убити Хірурга</text>
 	</string>
 	<string id="kill_marodr_liders3_4">
-		<text>Выживший. Убить Башку и Дерзкого</text>
+		<text>Вижилий. Убити Макітру й Зухвалого</text>
 	</string>
 	<string id="maroders_ambush">
-		<text>Выживший. В плену у мародёров</text>
+		<text>Вижилий. У полоні в мародерів</text>
 	</string>
 	<string id="memory_block_finded">
-		<text>Выживший. Найден блок памяти</text>
+		<text>Вижилий. Знайдено блок пам'яті</text>
 	</string>
 	<string id="kpp_mercs_randevu">
-		<text>Выживший. Встреча с наёмниками</text>
+		<text>Вижилий. Зустріч із найманцями</text>
 	</string>
 	<string id="kpp_sbu_mercs_choise">
-		<text>Выживший. Сделать выбор</text>
+		<text>Вижилий. Зробити вибір</text>
 	</string>
 	<string id="scenario_save_master1">
-		<text>СОРЕВНОВАНИЕ. Начало.</text>
+		<text>ЗМАГАННЯ. Початок.</text>
 	</string>
 	<string id="master_difficulty_abort_think_text">
-		<text>Прохождение основного сюжета недоступно на этом уровне сложности! Измените сложность в настройках на более низкую и попробуйте ещё раз.</text>
+		<text>Проходження основного сюжету недоступне на цьому рівні складності! Змініть складність у налаштуваннях на нижчу й спробуйте ще раз.</text>
 	</string>
 	<string id="master_difficulty_abort_think2_text">
-		<text>Режим "Соревнование" недоступен на этом уровне сложности! Измените сложность в настройках на более низкую и попробуйте ещё раз.</text>
+		<text>Режим "Змагання" недоступний на цьому рівні складності! Змініть складність у налаштуваннях на нижчу й спробуйте ще раз.</text>
 	</string>
 	<string id="mg_autosave1">
-		<text>СОРЕВНОВАНИЕ. Первый круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Перше коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave2">
-		<text>СОРЕВНОВАНИЕ. Второй круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Друге коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave3">
-		<text>СОРЕВНОВАНИЕ. Третий круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Третє коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave4">
-		<text>СОРЕВНОВАНИЕ. Четвёртый круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Четверте коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave5">
-		<text>СОРЕВНОВАНИЕ. Пятый круг ада пройден.</text>
+		<text>ЗМАГАННЯ. П'яте коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave6">
-		<text>СОРЕВНОВАНИЕ. Шестой круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Шосте коло пекла пройдено.</text>
 	</string>
 	<string id="mg_autosave7">
-		<text>СОРЕВНОВАНИЕ. Седьмой круг ада пройден.</text>
+		<text>ЗМАГАННЯ. Сьоме коло пекла пройдено.</text>
 	</string>
 	<string id="save_game_incorrect_tip">
-		<text>%c[255,255,118,118]Сохранение недействительно! Вернитесь в безопасную зону и попробуйте ещё раз.%c[default]</text>
+		<text>%c[255,255,118,118]Збереження недійсне! Поверніться в безпечну зону й спробуйте ще раз.%c[default]</text>
 	</string>
 	<string id="save_game_incorrect_tip2">
-		<text>%c[255,255,118,118]В режиме "Соревнование" сохранения не работают.%c[default]</text>
+		<text>%c[255,255,118,118]У режимі "Змагання" збереження не працюють.%c[default]</text>
 	</string>
 	<string id="save_game_correct_tip">
-		<text>%c[100,50,250,50]Игра сохранена.%c[default]</text>
+		<text>%c[100,50,250,50]Гру збережено.%c[default]</text>
 	</string>
 	<string id="invulnerability_off">
-		<text>%c[255,255,118,118]Неуязвимость отключена%c[default]</text>
+		<text>%c[255,255,118,118]Невразливість вимкнено%c[default]</text>
 	</string>
 	<string id="invulnerability_on">
-		<text>%c[100,50,250,50]Неуязвимость включена%c[default]</text>
+		<text>%c[100,50,250,50]Невразливість увімкнено%c[default]</text>
 	</string>
 	<string id="personal_treasure_finded_tip">
-		<text>%c[100,50,250,50]Получены координаты личного схрона.%c[default]</text>
+		<text>%c[100,50,250,50]Отримано координати особистої схованки.%c[default]</text>
 	</string>
 	<string id="random_treasure_finded_tip">
-		<text>%c[100,50,250,50]Обнаружен тайник.%c[default]</text>
+		<text>%c[100,50,250,50]Виявлено схованку.%c[default]</text>
 	</string>
 	<string id="rnd_tasks_recharge_timer_tip">
-		<text>%c[100,50,250,50]Чтобы получить следующую порцию случайных заданий, поспите в убежище.%c[default]</text>
+		<text>%c[100,50,250,50]Щоб отримати наступну порцію випадкових завдань, поспіть у сховищі.%c[default]</text>
 	</string>
 	<string id="wpn_cant_be_destroyed_tip">
-		<text>%c[255,255,118,118]Невозможно разобрать оружие, находящееся в слоте.%c[default]</text>
+		<text>%c[255,255,118,118]Неможливо розібрати зброю, що перебуває в слоті.%c[default]</text>
 	</string>
 	<string id="kpp_sbu_command_tip">
-		<text>%c[255,255,118,118]Говорит офицер Службы безопасности. Все, находящиеся на блокпосту, арестованы! Предлагаю сложить оружие и не оказывать сопротивления.%c[default]</text>
+		<text>%c[255,255,118,118]Говорить офіцер Служби безпеки. Усіх, хто перебуває на блокпосту, заарештовано! Пропоную скласти зброю та не чинити опору.%c[default]</text>
 	</string>
 	<string id="st_take_apart_all_caption">
-		<text>Мастерская</text>
+		<text>Майстерня</text>
 	</string>
 	<string id="st_take_apart_all_text">
-		<text>Разобрано оружия: %d. Получено наборов деталей: %d.</text>
+		<text>Розібрано зброї: %d. Отримано наборів деталей: %d.</text>
 	</string>
 	<string id="balon_timer_tip">
-		<text>Газа хватит на 12 часов</text>
+		<text>Газу вистачить на 12 годин</text>
 	</string>
 	<string id="helicrash_box_use">
-		<text>Ящик с припасами\n(заперт)</text>
+		<text>Ящик із припасами\n(замкнений)</text>
 	</string>
 	<string id="lonl_house_store_obj_tip1">
-		<text>Мастерская\n(обесточено)</text>
+		<text>Майстерня\n(знеструмлено)</text>
 	</string>
 	<string id="lonl_house_store_obj_tip2">
-		<text>Мастерская</text>
+		<text>Майстерня</text>
 	</string>
 	<string id="mechanical_npc_dialog_phrase">
-		<text>Для того, чтобы чинить и усовершенствовать оружие или броню, необходимы расходные материалы. Для починки/апгрейда брони используется один вид расходников, для оружия - другой. Найти эти материалы можно, исследуя ключевые места на локации или обыскивая трупы врагов.</text>
+		<text>Щоб ремонтувати й удосконалювати зброю чи броню, потрібні витратні матеріали. Для ремонту/апгрейду броні використовується один вид витратників, для зброї - інший. Знайти ці матеріали можна, досліджуючи ключові місця на локації або обшукуючи трупи ворогів.</text>
 	</string>
 	<string id="upgrade_material_needed">
-		<text>Необходим расходный материал</text>
+		<text>Потрібен витратний матеріал</text>
 	</string>
 	<string id="hunger_effect_hud_mesg1_text">
-		<text>Страдаю от голода</text>
+		<text>Страждаю від голоду</text>
 	</string>
 	<string id="hunger_effect_hud_mesg2_text">
-		<text>Умираю от голода</text>
+		<text>Помираю від голоду</text>
 	</string>
 	<string id="after_surge_think_text">
-		<text>Выброс закончился</text>
+		<text>Викид закінчився</text>
 	</string>
 	<string id="actor_freeplay_think_text">
-		<text>Можно покинуть Зону в любой момент, уйдя за периметр</text>
+		<text>Можна покинути Зону будь-коли, вийшовши за периметр</text>
 	</string>
 	<string id="lonl_house_script_zone_leave_think_text">
-		<text>Я ещё очень слаб</text>
+		<text>Я ще дуже слабкий</text>
 	</string>
 	<string id="helicrash_survivals_think_text">
-		<text>Где остальные члены экипажа?</text>
+		<text>Де решта членів екіпажу?</text>
 	</string>
 	<string id="lonl_house_sceleton_tip">
-		<text>Останки</text>
+		<text>Рештки</text>
 	</string>
 	<string id="lonl_house_knife_tip">
-		<text>Нож\n(поднять)</text>
+		<text>Ніж\n(підняти)</text>
 	</string>
 	<string id="lonl_house_sceleton_tip">
-		<text>Останки</text>
+		<text>Рештки</text>
 	</string>
 	<string id="lonl_house_store_think_text">
-		<text>Среди костей виден нож...</text>
+		<text>Серед кісток видно ніж...</text>
 	</string>
 	<string id="lonl_house_table1_think_text">
-		<text>ПДА с картой местности! Пригодится.</text>
+		<text>КПК з мапою місцевості! Знадобиться.</text>
 	</string>
 	<string id="lonl_house_table2_think_text">
-		<text>Кто-то здесь "химичил"...</text>
+		<text>Хтось тут "хімічив"...</text>
 	</string>
 	<string id="lonl_house_well_think_text">
-		<text>Колодец - источник воды.</text>
+		<text>Криниця - джерело води.</text>
 	</string>
 	<string id="axe_place_think_text">
-		<text>А вот и дровишки</text>
+		<text>А ось і дрова</text>
 	</string>
 	<string id="lonl_house_car_think_text">
-		<text>Это корыто можно отремонтировать.</text>
+		<text>Це корито можна відремонтувати.</text>
 	</string>
 	<string id="lonl_house_divan_think_text">
-		<text>Да пошло оно всё к чёрту!</text>
+		<text>Та під три чорти все!</text>
 	</string>
 	<string id="forest_camp_fireplace_use">
-		<text>Костёр\n(осмотреть)</text>
+		<text>Багаття\n(оглянути)</text>
 	</string>
 	<string id="forest_camp_search_think_text">
-		<text>Здесь сожгли чьи-то вещи... Документы, ПДА, дневник.</text>
+		<text>Тут спалили чиїсь речі... Документи, КПК, щоденник.</text>
 	</string>
 	<string id="lonl_house_grave_think_text">
-		<text>Покойся с миром, бывший хозяин...</text>
+		<text>Спочивай з миром, колишній господарю...</text>
 	</string>
 	<string id="wounded_dog_meet_think_text">
-		<text>Эта сука ранена. Помочь или добить?</text>
+		<text>Ця сука поранена. Допомогти чи добити?</text>
 	</string>
 	<string id="location_exit_zone_mark">
 		<text>Дорога за периметр</text>
 	</string>
 	<string id="kpp_mercs_radio_use">
-		<text>Выйти на связь</text>
+		<text>Вийти на зв'язок</text>
 	</string>
 	<string id="lonl_house_pogreb_scelet_tip">
-		<text>Похоронить останки</text>
+		<text>Поховати рештки</text>
 	</string>
 	<string id="lonl_house_wind_generator_base_use">
-		<text>Стойка ветрогенератора\n(для установки нужны: лопасти, редуктор, литол, проводка)</text>
+		<text>Стійка вітрогенератора\n(для встановлення потрібні: лопаті, редуктор, літол, проводка)</text>
 	</string>
 	<string id="map_finded_tip">
-		<text>Ключевые места: метки на карте</text>
+		<text>Ключові місця: позначки на мапі</text>
 	</string>
 	<string id="knife_finded_tip">
-		<text>Получен предмет: нож</text>
+		<text>Отримано предмет: ніж</text>
 	</string>
 	<string id="lonl_house_car_use">
-		<text>Автомобиль\n(для осмотра нужен ремнабор)</text>
+		<text>Автомобіль\n(для огляду потрібен ремнабір)</text>
 	</string>
 	<string id="generator_timer_tip">
-		<text>Топлива хватит на 12 часов работы.</text>
+		<text>Пального вистачить на 12 годин роботи.</text>
 	</string>
 	<string id="lonl_house_artefact_box_use1">
-		<text>Специальный контейнер</text>
+		<text>Спеціальний контейнер</text>
 	</string>
 	<string id="lonl_house_artefact_box_use2">
-		<text>Специальный контейнер\n(заперт)</text>
+		<text>Спеціальний контейнер\n(замкнений)</text>
 	</string>
 	<string id="lonl_house_weel_place_use">
-		<text>Набрать воды\n(необходимо ведро)</text>
+		<text>Набрати води\n(потрібне відро)</text>
 	</string>
 	<string id="lonl_house_logs_place_use">
-		<text>Взять полено</text>
+		<text>Узяти поліно</text>
 	</string>
 	<string id="wood_log_name">
-		<text>Полено</text>
+		<text>Поліно</text>
 	</string>
 	<string id="wood_log_descr">
-		<text>Можно расколоть на дрова с помощью топора.</text>
+		<text>Можна розколоти на дрова сокирою.</text>
 	</string>
 	<string id="lonl_house_scaner_use">
-		<text>Просканировать окрестности на наличие артефактов</text>
+		<text>Просканувати околиці на наявність артефактів</text>
 	</string>
 	<string id="lonl_house_samogon_aparat_use1">
-		<text>Самогонный аппарат\n(необходимо: вода, брага, газ) </text>
+		<text>Самогонний апарат\n(потрібно: вода, брага, газ) </text>
 	</string>
 	<string id="lonl_house_samogon_aparat_use2">
-		<text>Самогонный аппарат\n(в процессе...)</text>
+		<text>Самогонний апарат\n(у процесі...)</text>
 	</string>
 	<string id="lonl_house_samogon_aparat_use3">
-		<text>Самогонный аппарат\n(собрать урожай)</text>
+		<text>Самогонний апарат\n(зібрати врожай)</text>
 	</string>
 	<string id="kpp_script_zone_tip1">
-		<text>Блокпост: мародёры удалены</text>
+		<text>Блокпост: мародерів прибрано</text>
 	</string>
 	<string id="kpp_script_zone_tip2">
-		<text>Блокпост: мутанты удалены</text>
+		<text>Блокпост: мутантів прибрано</text>
 	</string>
 	<string id="kpp_script_zone_tip3">
-		<text>Блокпост: артефакт засчитан</text>
+		<text>Блокпост: артефакт зараховано</text>
 	</string>
 	<string id="kpp_script_zone_tip4">
-		<text>Блокпост: артефакт и аномалии удалены</text>
+		<text>Блокпост: артефакт і аномалії прибрано</text>
 	</string>
 	<string id="kpp_script_zone_tip5">
-		<text>Блокпост: ценный груз и мародёры удалены</text>
+		<text>Блокпост: цінний вантаж і мародерів прибрано</text>
 	</string>
 	<string id="lonl_house_map_tip">
-		<text>ПДА с картой</text>
+		<text>КПК з мапою</text>
 	</string>
 	<string id="lonl_house_flare_tip">
 		<text>Ліхтарик</text>
 	</string>
 	<string id="lonl_house_lab_obj_tip">
-		<text>Лаборатория</text>
+		<text>Лабораторія</text>
 	</string>
 	<string id="lonl_house_stove_use">
-		<text>Печка</text>
+		<text>Пічка</text>
 	</string>
 	<string id="lonl_house_room_divan_tip">
-		<text>Отдохнуть и расслабиться\n(нужна водка)</text>
+		<text>Відпочити й розслабитися\n(потрібна горілка)</text>
 	</string>
 	<string id="lonl_house_room_radio_tip0">
-		<text>Радиоприёмник\n(обесточен)</text>
+		<text>Радіоприймач\n(знеструмлено)</text>
 	</string>
 	<string id="lonl_house_room_radio_tip1">
-		<text>Радиоприёмник\n(настроить волну)</text>
+		<text>Радіоприймач\n(налаштувати хвилю)</text>
 	</string>
 	<string id="lonl_house_room_radio_tip2">
-		<text>Радиоприёмник\n(выключить)</text>
+		<text>Радіоприймач\n(вимкнути)</text>
 	</string>
 	<string id="lonl_house_stanok_use1">
-		<text>Токарный станок\n(обесточен)</text>
+		<text>Токарний верстат\n(знеструмлено)</text>
 	</string>
 	<string id="lonl_house_stanok_use2">
-		<text>Токарный станок</text>
+		<text>Токарний верстат</text>
 	</string>
 	<string id="lonl_house_generator_off_tip">
-		<text>Генератор: топливо закончилось</text>
+		<text>Генератор: пальне скінчилося</text>
 	</string>
 	<string id="lonl_house_chair_use">
-		<text>Присесть и сыграть\n(нужна гитара)</text>
+		<text>Присісти й зіграти\n(потрібна гітара)</text>
 	</string>
 	<string id="lonl_house_guitar_use">
 		<text>Гітара</text>
 	</string>
 	<string id="locked_door_need_key_tip">
-		<text>Заперто\n(нужен ключ)</text>
+		<text>Замкнено\n(потрібен ключ)</text>
 	</string>
 	<string id="lonl_house_bolts_box_use">
 		<text>Коробка</text>
 	</string>
 	<string id="lonl_house_axe_place_use">
-		<text>Нарубить дров</text>
+		<text>Нарубати дров</text>
 	</string>
 	<string id="lonl_house_matches_use">
-		<text>Растопить печку\n(нужны дрова)</text>
+		<text>Розпалити пічку\n(потрібні дрова)</text>
 	</string>
 	<string id="lonl_house_generator_tip1">
-		<text>Завести генератор\n(необходимо топливо)</text>
+		<text>Завести генератор\n(потрібне пальне)</text>
 	</string>
 	<string id="lonl_house_generator_tip2">
-		<text>Заглушить генератор</text>
+		<text>Заглушити генератор</text>
 	</string>
 	<string id="lonl_house_generator_tip3">
 		<text>Завести генератор</text>
 	</string>
 	<string id="lonl_house_barrel_tip">
-		<text>Набрать солярки\n(нужна канистра)</text>
+		<text>Набрати солярки\n(потрібна каністра)</text>
 	</string>
 	<string id="lonl_house_kanistra_tip">
-		<text>Пустая канистра</text>
+		<text>Порожня каністра</text>
 	</string>
 	<string id="lonl_house_vedro_tip">
-		<text>Пустое ведро</text>
+		<text>Порожнє відро</text>
 	</string>
 	<string id="lonl_house_balon_tip">
-		<text>Зарядить газ\n(нужен баллон)</text>
+		<text>Заправити газ\n(потрібен балон)</text>
 	</string>
 	<string id="lonl_house_balon_tip2">
-		<text>Портативный газовый баллон</text>
+		<text>Портативний газовий балон</text>
 	</string>
 	<string id="lonl_house_generator_fuel_tip">
-		<text>Генератор работает\nТоплива: %d из 25</text>
+		<text>Генератор працює\nПального: %d із 25</text>
 	</string>
 	<string id="lonl_house_balon_gas_tip">
-		<text>Газ в баллоне: %d из 25</text>
+		<text>Газу в балоні: %d із 25</text>
 	</string>
 	<string id="lonl_house_balon_big_tip">
-		<text>Подключён большой газовый баллон\nГаза хватит навсегда</text>
+		<text>Під'єднано великий газовий балон\nГазу вистачить назавжди</text>
 	</string>
 	<string id="lonl_house_deadman_box_use">
-		<text>Нычка за печкой</text>
+		<text>Схованка за пічкою</text>
 	</string>
 	<string id="village_secr_place_obj_use">
-		<text>Ящик с барахлом\n(чтобы сдвинуть, необходим домкрат)</text>
+		<text>Ящик із мотлохом\n(щоб зсунути, потрібен домкрат)</text>
 	</string>
 	<string id="lonl_house_tube_tip">
-		<text>Установить сканер</text>
+		<text>Встановити сканер</text>
 	</string>
 	<string id="village_proval_zone_think_text">
-		<text>Здесь не пройти без научного костюма</text>
+		<text>Тут не пройти без наукового костюма</text>
 	</string>
 	<string id="workshop_komp_monitor_use">
-		<text>Монитор</text>
+		<text>Монітор</text>
 	</string>
 	<string id="village_komp_block_use">
-		<text>Системный блок</text>
+		<text>Системний блок</text>
 	</string>
 	<string id="village_komp_klava_use">
-		<text>Клавиатура</text>
+		<text>Клавіатура</text>
 	</string>
 	<string id="lonl_house_komp_place_use">
-		<text>Установить ПК</text>
+		<text>Встановити ПК</text>
 	</string>
 	<string id="artefact_spawn_zone_mark">
-		<text>Район поиска артефакта</text>
+		<text>Район пошуку артефакту</text>
 	</string>
 	<string id="kpp_heli_mark">
 		<text>Вертоліт</text>
 	</string>
 	<string id="kpp_radio_talking1_text">
-		<text>Приём... Я слушаю.</text>
+		<text>Прийом... Я слухаю.</text>
 	</string>
 	<string id="kpp_radio_talking2_text">
-		<text>Приём, мы на подходе. Никуда не уходите. Нужно поговорить.</text>
+		<text>Прийом, ми на підході. Нікуди не йдіть. Треба поговорити.</text>
 	</string>
 	<string id="artefact_scaner_tip1">
-		<text>%c[255,255,118,118]Сканер: обнаружены артефакты. Метки на карте обновлены.%c[default]</text>
+		<text>%c[255,255,118,118]Сканер: виявлено артефакти. Позначки на мапі оновлено.%c[default]</text>
 	</string>
 	<string id="artefact_scaner_tip2">
-		<text>%c[255,255,118,118]Сканер: перезарядка завершена.%c[default]</text>
+		<text>%c[255,255,118,118]Сканер: перезаряджання завершено.%c[default]</text>
 	</string>
 	<string id="satellite_part_tip">
-		<text>Неизвестный аппарат</text>
+		<text>Невідомий апарат</text>
 	</string>
 	<string id="lonl_house_suicide_think_text">
-		<text>Моя прелесть, я иду к тебе...</text>
+		<text>Моя прелесть, я йду до тебе...</text>
 	</string>
 	<string id="script_zone_lonl_house_mark">
-		<text>Дом отшельника</text>
+		<text>Дім відлюдника</text>
 	</string>
 	<string id="script_zone_blokpost_mark">
-		<text>Военный блокпост</text>
+		<text>Військовий блокпост</text>
 	</string>
 	<string id="script_zone_forest_camp_mark">
-		<text>Лагерь в лесу</text>
+		<text>Табір у лісі</text>
 	</string>
 	<string id="script_zone_graveyard_mark">
-		<text>Кладбище</text>
+		<text>Цвинтар</text>
 	</string>
 	<string id="script_zone_ground_anomaly_mark">
-		<text>Чёрный овраг</text>
+		<text>Чорний яр</text>
 	</string>
 	<string id="script_zone_helicrash_mark">
-		<text>Разбившийся вертолёт</text>
+		<text>Розбитий вертоліт</text>
 	</string>
 	<string id="script_zone_island_mark">
-		<text>Островок</text>
+		<text>Острівець</text>
 	</string>
 	<string id="script_zone_rad_hill_mark">
-		<text>Очаг радиации</text>
+		<text>Осередок радіації</text>
 	</string>
 	<string id="script_zone_willage_mark">
-		<text>Деревня Грачи</text>
+		<text>Село Грачі</text>
 	</string>
 	<string id="script_zone_workshop_mark">
 		<text>Рембаза</text>
 	</string>
 	<string id="script_zone_forest_mark">
-		<text>Роща на холме</text>
+		<text>Гай на пагорбі</text>
 	</string>
 	<string id="helicr_box_open_think_text">
-		<text>Передатчика здесь нет.</text>
+		<text>Передавача тут немає.</text>
 	</string>
 	<string id="critical_health_think_text">
-		<text>Критическое ранение. Потеря сознания.</text>
+		<text>Критичне поранення. Втрата свідомості.</text>
 	</string>
 	<string id="lw_stranger_critical_health_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Поздравляю, я снова спас твою задницу! Когда я тебя нашел, то какой-то мародёр уже покопался в твоём рюкзаке, так что не горюй... и больше так не подставляйся.%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Вітаю, я знову врятував твою дупу! Коли я тебе знайшов, якийсь мародер уже покопирсався в твоєму рюкзаку, тож не журися... і більше так не підставляйся.%c[default]</text>
 	</string>
 	<string id="lw_newbie_critical_health_tip">
-		<text>%c[100,50,250,50]Колян-отмычка: %c[default]\n%c[255,255,118,118]Я нашел вас полуживым и притащил сюда. Не благодарите, я и так вам обязан жизнью. Увы, имущество ваше кто-то уже спёр...%c[default]</text>
+		<text>%c[100,50,250,50]Колян-відмичка: %c[default]\n%c[255,255,118,118]Я знайшов вас ледь живим і притягнув сюди. Не дякуйте, я й так вам завдячую життям. На жаль, ваше майно хтось уже поцупив...%c[default]</text>
 	</string>
 	<string id="lw_stranger_reward_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Я тебе небольшую награду в сейфе оставил - пожрать там, пострелять... Не вешай нос, вояка, скоро будешь дома!%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Я тобі невеличку нагороду в сейфі лишив - пожерти там, постріляти... Не вішай носа, вояко, скоро будеш удома!%c[default]</text>
 	</string>
 	<string id="lw_newbie_reward_tip">
-		<text>%c[100,50,250,50]Колян: %c[default]\n%c[255,255,118,118]Пока вас не было, я тут кой-чего надыбал и сложил в наш сейф. Приятного аппетита!%c[default]</text>
+		<text>%c[100,50,250,50]Колян: %c[default]\n%c[255,255,118,118]Поки вас не було, я тут дещо нарив і склав у наш сейф. Смачного!%c[default]</text>
 	</string>
 	<string id="lw_stranger_tasks_not_completed_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Вижу, ты не спешишь выполнять задания, которые я тебе дал. Этим ты можешь создать для себя большие неудобства...%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Бачу, ти не поспішаєш виконувати завдання, які я тобі дав. Цим ти можеш створити собі великі незручності...%c[default]</text>
 	</string>
 	<string id="lw_stranger_after_newbie_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Молодец, что спас отмычку. Жду тебя в условленном месте для дальнейших указаний.%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Молодець, що врятував відмичку. Чекаю тебе в умовленому місці для подальших вказівок.%c[default]</text>
 	</string>
 	<string id="lw_stranger_maroders_alarm_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Тебя заметили! Вали главного, а то убежит!%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Тебе помітили! Вали головного, бо втече!%c[default]</text>
 	</string>
 	<string id="lw_stranger_after_lake_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Поздравляю с ликвидацией очередного урода. Теперь двигай ко мне, намечается очередная фаза нашего дела.%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Вітаю з ліквідацією чергового покидька. Тепер рушай до мене, починається наступна фаза нашої справи.%c[default]</text>
 	</string>
 	<string id="lw_stranger_after_workshop_tip">
-		<text>%c[100,50,250,50]Незнакомец: %c[default]\n%c[255,255,118,118]Молодец, военный! С нетерпением жду тебя в условленном месте, вот координаты. Тебя ждёт вознаграждение за все труды и страдания.%c[default]</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default]\n%c[255,255,118,118]Молодець, військовий! З нетерпінням чекаю тебе в умовленому місці, ось координати. На тебе чекає винагорода за всі труди й страждання.%c[default]</text>
 	</string>
 	<string id="marouder_lider_3pda_tip">
-		<text>%c[100,50,250,50]Гоги: %c[default]\n%c[255,255,118,118]Этат штрих палучил свой бабло и свалил, хатя абещал, что атпразнует вмести с нами. Хитрый, аднака! Я би на его месте так жи паступил бы, ха-ха-ха! Но маи джигиты заметили, что он свалил в туннель на краю деревни. Что он там забыл? Ладно, хер с ним...%c[default]</text>
+		<text>%c[100,50,250,50]Гогі: %c[default]\n%c[255,255,118,118]Цей штрих атримав свої бабло і звалив, хоча абіцяв, що атсвяткує разом з нами. Хітрий, аднака! Я б на його місці так само зробив би, ха-ха-ха! Але маї джигіти памітили, що він звалив у тунель на краю села. Що він там забув? Ладно, хрєн з ним...%c[default]</text>
 	</string>
 	<string id="maroders_ambush_tip1">
-		<text>%c[100,50,250,50]Гоги: %c[default] Вах, дарагой! Какой хароший ты мне падарок на день раждения сдэлал! Я за это золотом осыплю, мамой клинусь. Что тибэ падарить, выбирай сам!</text>
+		<text>%c[100,50,250,50]Гогі: %c[default] Вах, дарагой! Який харошій ти мені падарунак на дєнь народження зробив! Я тебе за це золотом обсиплю, мамою клянусь. Що тобі падарувати, вибирай сам!</text>
 	</string>
 	<string id="maroders_ambush_tip2">
-		<text>%c[100,50,250,50]Незнакомец: %c[default] Не беспокойся, Гоги, мне нужна всего одна вещь - та, о которой я тебе говорил.</text>
+		<text>%c[100,50,250,50]Незнайомець: %c[default] Не хвилюйся, Гогі, мені потрібна лише одна річ - та, про яку я тобі казав.</text>
 	</string>
 	<string id="maroders_ambush_tip3">
-		<text>%c[100,50,250,50]Гоги: %c[default] Э-э-э, какиэ вапросы? Всё палучишь, генацвале.</text>
+		<text>%c[100,50,250,50]Гогі: %c[default] Е-е-е, які питаня? Усе атримаєш, генацвале.</text>
 	</string>
 	<string id="lw_stranger_pda_tip">
-		<text>%c[255,255,118,118]Координаты схрона.%c[default]</text>
+		<text>%c[255,255,118,118]Координати схованки.%c[default]</text>
 	</string>
 	<string id="shron_merc_lider_pda_tip">
-		<text>%c[255,255,118,118]Коршун: координаты места встречи с главным.%c[default]</text>
+		<text>%c[255,255,118,118]Шуліка: координати місця зустрічі з головним.%c[default]</text>
 	</string>
 	<string id="scaner_maroder1_pda_tip">
-		<text>%c[100,50,250,50]Борзый: %c[default]\n%c[255,255,118,118]Кароче, надо эту фигню сначала повыше поднять, а то фурычить не будет. Мы с пацанами решили её на опору ЛЭП запиндюрить, чтоб наверняк. Потом надо подрубить к ней ПДА через провод, просканировать малёхо и всё будет тип-топ.%c[default]</text>
+		<text>%c[100,50,250,50]Борзий: %c[default]\n%c[255,255,118,118]Коротше, цю фігню треба спершу вище підняти, бо фурикати не буде. Ми з пацанами вирішили її на опору ЛЕП заліпити, шоб напевняк. Потім треба під'єднати до неї КПК через провід, просканувати трохи і всьо буде тіп-топ.%c[default]</text>
 	</string>
 	<string id="maroder_hostage_surrend_tip">
-		<text>%c[100,50,250,50]Не стреляй, братэлло!%c[default]</text>
+		<text>%c[100,50,250,50]Не стріляй, братело!%c[default]</text>
 	</string>
 	<string id="kpp_mercs_ambush_tip">
-		<text>%c[100,50,250,50]Военный, встань на нашу сторону! Напади врасплох на СБУшников, и мы выведем тебя из Зоны. Наша компания тебе щедро заплатит за сотрудничество, будешь жить за границей. Соглашайся!%c[default]</text>
+		<text>%c[100,50,250,50]Військовий, стань на наш бік! Нападь зненацька на есбеушників, і ми виведемо тебе із Зони. Наша компанія щедро заплатить тобі за співпрацю, житимеш за кордоном. Погоджуйся!%c[default]</text>
 	</string>
 	<string id="kpp_heli_on_place_tip">
-		<text>%c[100,50,250,50]Ми-24 на подходе.%c[default]</text>
+		<text>%c[100,50,250,50]Мі-24 на підході.%c[default]</text>
 	</string>
 	<string id="sbu_lider_wounded_tip">
-		<text>%c[100,50,250,50]Я ранен...%c[default]</text>
+		<text>%c[100,50,250,50]Я поранений...%c[default]</text>
 	</string>
 	<string id="kpp_merck_kill_heli_tip">
-		<text>%c[100,50,250,50]Военный вертолёт... Сбейте его!!%c[default]</text>
+		<text>%c[100,50,250,50]Військовий вертоліт... Збийте його!!%c[default]</text>
 	</string>
 	<string id="weapon_details_communicate_tip">
-		<text>%c[100,50,250,50]Запчасти удалены; %c[default]\n%c[255,255,118,118]Ремкомплект для оружия собран.%c[default]</text>
+		<text>%c[100,50,250,50]Запчастини прибрано; %c[default]\n%c[255,255,118,118]Ремкомплект для зброї зібрано.%c[default]</text>
 	</string>
 	<string id="obj_hit_with_silencer">
-		<text>%c[100,50,250,50]Критический урон!%c[default]</text>
+		<text>%c[100,50,250,50]Критична шкода!%c[default]</text>
 	</string>
 	<string id="obj_hit_with_jekan">
-		<text>%c[255,255,118,118]Цель контужена!%c[default]</text>
+		<text>%c[255,255,118,118]Ціль контужено!%c[default]</text>
 	</string>
 	<string id="maroder_lider_critical_hit">
-		<text>%c[255,255,118,118]Критический урон по главарю!%c[default]</text>
+		<text>%c[255,255,118,118]Критична шкода ватажкові!%c[default]</text>
 	</string>
 	<string id="actor_on_mine_blow_think_text">
-		<text>Растяжка!</text>
+		<text>Розтяжка!</text>
 	</string>
 	<string id="actor_on_mine_blow_think2_text">
-		<text>Подстава...</text>
+		<text>Підстава...</text>
 	</string>
 	<string id="village_ambush_knife_tip">
-		<text>Спрятанный нож</text>
+		<text>Захований ніж</text>
 	</string>
 	<string id="scenar_maroder_lider1_habar_mark">
-		<text>Личный схрон Деда</text>
+		<text>Особиста схованка Діда</text>
 	</string>
 	<string id="scenar_maroder_lider2_habar_mark">
-		<text>Личный схрон Хирурга</text>
+		<text>Особиста схованка Хірурга</text>
 	</string>
 	<string id="scenar_maroder_lider3_habar_mark">
-		<text>Личный схрон Башки</text>
+		<text>Особиста схованка Макітри</text>
 	</string>
 	<string id="scenar_maroder_lider4_habar_mark">
-		<text>Личный схрон Дерзкого</text>
+		<text>Особиста схованка Зухвалого</text>
 	</string>
 	<string id="scenar_maroder_lider5_habar_mark">
-		<text>Личный схрон Гоги</text>
+		<text>Особиста схованка Гогі</text>
 	</string>
 	<string id="village_polter_door_tip">
-		<text>Полтергейст блокирует дверь</text>
+		<text>Полтергейст блокує двері</text>
 	</string>
 	<string id="personal_dog_commands_hint0_text">
-		<text>Раненый мутант: H - помощь (нужен бинт)</text>
+		<text>Поранений мутант: H - допомога (потрібен бинт)</text>
 	</string>
 	<string id="personal_dog_commands_hint1_text">
-		<text>Команда собаке: H - сидеть, J - домой, K - лечение (корм)</text>
+		<text>Команда собаці: H - сидіти, J - додому, K - лікування (корм)</text>
 	</string>
 	<string id="personal_dog_commands_hint2_text">
-		<text>Команда собаке: H - за мной</text>
+		<text>Команда собаці: H - за мною</text>
 	</string>
 	<string id="personal_dog_mark_text">
 		<text>Сука</text>
 	</string>
 	<string id="workshop_house_think_text">
-		<text>Здесь кто-то недавно готовил пищу...</text>
+		<text>Тут хтось нещодавно готував їжу...</text>
 	</string>
 	<string id="lost_sold_personal_shron_mark">
-		<text>Схрон лейтенанта Михеева</text>
+		<text>Схованка лейтенанта Міхеєва</text>
 	</string>
 	<string id="usefull_place_mark">
-		<text>Сюда не помешало бы наведаться</text>
+		<text>Сюди не завадило б навідатися</text>
 	</string>
 	<string id="village_likvidator_item1_use">
-		<text>Ржавая лопата (прикоснуться)</text>
+		<text>Іржава лопата (торкнутися)</text>
 	</string>
 	<string id="village_likvidator_item2_use">
-		<text>Ржавый молот (прикоснуться)</text>
+		<text>Іржавий молот (торкнутися)</text>
 	</string>
 	<string id="village_likvidator_item3_use">
-		<text>Ржавый топор (прикоснуться)</text>
+		<text>Іржава сокира (торкнутися)</text>
 	</string>
 	<string id="likvidator_house_actor_think_text">
-		<text>Здесь какая-то аномалия...</text>
+		<text>Тут якась аномалія...</text>
 	</string>
 	<string id="maroder_box_robbery_tip">
-		<text>%c[255,255,118,118]Мародёры ограбили ваш схрон.%c[default]</text>
+		<text>%c[255,255,118,118]Мародери пограбували вашу схованку.%c[default]</text>
 	</string>
 	<string id="workshop_likvidator_box_use">
-		<text>Раструб забит застывшим цементом</text>
+		<text>Розтруб забитий застиглим цементом</text>
 	</string>
 	<string id="workshop_vintil_use1">
-		<text>Ржавый вентиль\n(нужен состав WD-40)</text>
+		<text>Іржавий вентиль\n(потрібен засіб WD-40)</text>
 	</string>
 	<string id="village_tunnel_anomaly_door_think_text">
-		<text>Заперто. Нужно осмотреться.</text>
+		<text>Замкнено. Треба роззирнутися.</text>
 	</string>
 	<string id="workshop_napilnik_use">
-		<text>Напильник</text>
+		<text>Напилок</text>
 	</string>
 	<string id="village_anomaly_tunnel_tip1">
-		<text>%c[100,50,250,50]Мародёр: %c[default]\n%c[255,255,118,118]Чё-то ссыкотно мне, Васян...%c[default]</text>
+		<text>%c[100,50,250,50]Мародер: %c[default]\n%c[255,255,118,118]Шось мені стрьомно, Васяне...%c[default]</text>
 	</string>
 	<string id="village_anomaly_tunnel_tip2">
-		<text>%c[100,50,250,50]Васян: %c[default]\n%c[255,255,118,118]Да не бзди, всё будет чих-пых. Я сам видел, как тот хмырь в неё запрыгивал. Смелее!%c[default]</text>
+		<text>%c[100,50,250,50]Васян: %c[default]\n%c[255,255,118,118]Та не бзди, всьо буде чих-пих. Я сам бачив, як той хмир у неї стрибав. Сміливіше!%c[default]</text>
 	</string>
 	<string id="tunnel_anomaly_maroders_think_text">
-		<text>Похоже, меня опередили...</text>
+		<text>Схоже, мене випередили...</text>
 	</string>
 	<string id="anomaly_maroder1_pda_tip">
-		<text>%c[100,50,250,50]Васян: %c[default]\n%c[255,255,118,118]Зырил недавно, что какой-то хмырь в этот туннель пролезть хотел. Там аномалия какая-то стрёмная, чего ему там делать? Я там прикинул малёхо и решил засаду ему сделать. На следующий день он снова припёрся, уже с лопатой. Подкопался под решетку, влез в туннель и - тишина. Я туда за ним сунулся, чтобы заценить, а этого хмыря уже и след простыл, вот жеж гнида! Только собака бешеная там паслась, ну да и хрен с ней.%c[default]</text>
+		<text>%c[100,50,250,50]Васян: %c[default]\n%c[255,255,118,118]Зирив недавно, шо якийсь хмир у цей тунель пролізти хотів. Там аномалія якась стрьомна, шо йому там робити? Я там прикинув трохи і вирішив йому засідку влаштувати. Наступного дня він знову приперся, вже з лопатою. Підкопався під решітку, вліз у тунель - і тиша. Я туди за ним сунувся, шоб заціняти, а того хмиря вже й слід прохолов, от же ж гнида! Тільки собака скажена там паслася, ну та й хрін з нею.%c[default]</text>
 	</string>
 	<string id="anomal_mushrom_use">
-		<text>Аномальный гриб</text>
+		<text>Аномальний гриб</text>
 	</string>
 	<string id="anom_mushrom_think_text">
-		<text>Странный гриб на дереве...</text>
+		<text>Дивний гриб на дереві...</text>
 	</string>
 	<string id="village_scient_pribor_use">
-		<text>Преобразователь М-272\n(нужна инструкция)</text>
+		<text>Перетворювач М-272\n(потрібна інструкція)</text>
 	</string>
 	<string id="village_scient_box_use">
-		<text>Герметичный контейнер</text>
+		<text>Герметичний контейнер</text>
 	</string>
 	<string id="village_scient_box_use2">
-		<text>Герметичный контейнер\n(забрать содержимое)</text>
+		<text>Герметичний контейнер\n(забрати вміст)</text>
 	</string>
 	<string id="village_scient_pribor2_use">
-		<text>Сломанный научный прибор</text>
+		<text>Зламаний науковий прилад</text>
 	</string>
 	<string id="village_scientist_seif_tip">
-		<text>Сейф заперт на кодовый замок</text>
+		<text>Сейф замкнено на кодовий замок</text>
 	</string>
 	<string id="village_mushrm_pribor_think_text">
-		<text>Похоже, здесь он исследовал те самые грибы.</text>
+		<text>Схоже, тут він досліджував ті самі гриби.</text>
 	</string>
 	<string id="anomal_mushrom_hit_think_text">
-		<text>Возможно, я выбрал неудачное время.</text>
+		<text>Можливо, я вибрав невдалий час.</text>
 	</string>
 	<string id="maroder_chimera_think_text">
-		<text>Полузажившие раны... Следы крови приведут меня в логово.</text>
+		<text>Напівзагоєні рани... Сліди крові приведуть мене до лігва.</text>
 	</string>
 	<string id="forest_secret_teleport_zone_obj_use">
-		<text>Выключить магнитофон</text>
+		<text>Вимкнути магнітофон</text>
 	</string>
 	<string id="death_maroder_think_text">
-		<text>Убит выстрелом в затылок...</text>
+		<text>Убитий пострілом у потилицю...</text>
 	</string>
 	<string id="maroders_dead_crow_use1">
-		<text>Дохлая ворона</text>
+		<text>Здохла ворона</text>
 	</string>
 	<string id="maroders_dead_crow_use2">
-		<text>Дохлая ворона. Или просто спит?</text>
+		<text>Здохла ворона. Чи просто спить?</text>
 	</string>
 	<string id="maroders_dead_crow_use3">
-		<text>Дохлая ворона. А может, сорока?</text>
+		<text>Здохла ворона. А може, сорока?</text>
 	</string>
 	<string id="maroders_dead_crow_use4">
-		<text>А может, это сорока? Нет, всё же ворона.</text>
+		<text>А може, це сорока? Ні, таки ворона.</text>
 	</string>
 	<string id="maroders_dead_crow_use5">
-		<text>А не такая уж и дохлая эта... ворона? Нет, сорока.</text>
+		<text>А чи така вже здохла ця... ворона? Ні, сорока.</text>
 	</string>
 	<string id="village_power_box_use1">
-		<text>Силовой щиток\n(открыть крышку)</text>
+		<text>Силовий щиток\n(відкрити кришку)</text>
 	</string>
 	<string id="village_power_box_use2">
-		<text>Силовой щиток\n(включить рубильник)</text>
+		<text>Силовий щиток\n(увімкнути рубильник)</text>
 	</string>
 	<string id="achivement1_tip">
-		<text>%c[100,50,250,50]Получено достижение "Ищейка"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Нишпорка"%c[default]</text>
 	</string>
 	<string id="lw_achiev_treasures_hint">
-		<text>За нахождение 20 необозначенных тайников в окрестностях деревни Грачи.</text>
+		<text>За знаходження 20 непозначених схованок в околицях села Грачі.</text>
 	</string>
 	<string id="lw_achiev_treasures_name">
-		<text>Ищейка</text>
+		<text>Нишпорка</text>
 	</string>
 	<string id="lw_achiev_treasures_descr">
-		<text>Нюх как у собаки: то, что другие проходят мимо, само просится в руки.\n%c[100,50,250,50]Бонус: в тайниках иногда находится ещё кое-что.%c[default]</text>
+		<text>Нюх як у собаки: те, повз що інші проходять, саме проситься до рук.\n%c[100,50,250,50]Бонус: у схованках іноді знаходиться ще дещо.%c[default]</text>
 	</string>
 	<string id="achivement2_tip">
-		<text>%c[100,50,250,50]Получено достижение "Душегуб"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Душогуб"%c[default]</text>
 	</string>
 	<string id="lw_achiev_maroders_hint">
-		<text>За убийство 50 мародёров.</text>
+		<text>За вбивство 50 мародерів.</text>
 	</string>
 	<string id="lw_achiev_maroders_name">
-		<text>Душегуб</text>
+		<text>Душогуб</text>
 	</string>
 	<string id="lw_achiev_maroders_descr">
-		<text>Мародёры приходят в эти места за лёгкой наживой. Полсотни из них нашли здесь только пулю.\n%c[100,50,250,50]Бонус: +33% урона по людям.%c[default]</text>
+		<text>Мародери приходять у ці місця за легкою наживою. Півсотні з них знайшли тут тільки кулю.\n%c[100,50,250,50]Бонус: +33% шкоди людям.%c[default]</text>
 	</string>
 	<string id="achivement3_tip">
-		<text>%c[100,50,250,50]Получено достижение "Живодёр"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Живодер"%c[default]</text>
 	</string>
 	<string id="lw_achiev_mutants_hint">
-		<text>За убийство 50 мутантов.</text>
+		<text>За вбивство 50 мутантів.</text>
 	</string>
 	<string id="lw_achiev_mutants_name">
-		<text>Живодёр</text>
+		<text>Живодер</text>
 	</string>
 	<string id="lw_achiev_mutants_descr">
-		<text>Поначалу местные твари видели во мне обед. Полсотни из них успели понять, что ошиблись.\n%c[100,50,250,50]Бонус: +33% урона по мутантам.%c[default]</text>
+		<text>Спершу місцеві тварюки бачили в мені обід. Півсотні з них встигли зрозуміти, що помилилися.\n%c[100,50,250,50]Бонус: +33% шкоди мутантам.%c[default]</text>
 	</string>
 	<string id="achivement4_tip">
-		<text>%c[100,50,250,50]Получено достижение "Конструктор"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Конструктор"%c[default]</text>
 	</string>
 	<string id="lw_achiev_weapons_hint">
-		<text>За сборку из запчастей всех доступных видов стрелкового вооружения.</text>
+		<text>За складання з запчастин усіх доступних видів стрілецької зброї.</text>
 	</string>
 	<string id="lw_achiev_weapons_name">
 		<text>Конструктор</text>
 	</string>
 	<string id="lw_achiev_weapons_descr">
-		<text>Торговцев здесь нет, так что стрелять приходится из того, что сам нашел и собрал.\n%c[100,50,250,50]Бонус: вдвое больше деталей при разборке оружия.%c[default]</text>
+		<text>Торговців тут немає, тож стріляти доводиться з того, що сам знайшов і зібрав.\n%c[100,50,250,50]Бонус: удвічі більше деталей під час розбирання зброї.%c[default]</text>
 	</string>
 	<string id="achivement5_tip">
-		<text>%c[100,50,250,50]Получено достижение "Любопытный"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Цікавий"%c[default]</text>
 	</string>
 	<string id="lw_achiev_tasks_hint">
-		<text>За прохождение всех дополнительных заданий.</text>
+		<text>За проходження всіх додаткових завдань.</text>
 	</string>
 	<string id="lw_achiev_tasks_name">
-		<text>Любопытный</text>
+		<text>Цікавий</text>
 	</string>
 	<string id="lw_achiev_tasks_descr">
-		<text>Всюду лазил и совал свой нос, в результате вытащил на свет божий такое, чего лучше было и не знать.\n%c[100,50,250,50]Бонус: двойная награда за случайные задания.%c[default]</text>
+		<text>Скрізь лазив і пхав свого носа, і врешті витяг на світ Божий таке, чого краще було й не знати.\n%c[100,50,250,50]Бонус: подвійна нагорода за випадкові завдання.%c[default]</text>
 	</string>
 	<string id="achivement6_tip">
-		<text>%c[100,50,250,50]Получено достижение "Слабак"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Слабак"%c[default]</text>
 	</string>
 	<string id="lw_achiev_noob_hint">
-		<text>За потерю сознания и снаряжения более 10 раз.</text>
+		<text>За втрату свідомості й спорядження понад 10 разів.</text>
 	</string>
 	<string id="lw_achiev_noob_name">
 		<text>Слабак</text>
 	</string>
 	<string id="lw_achiev_noob_descr">
-		<text>Достала эта Зона! То мутанты за пятки цапают, то мародёры отметелить пытаются. Измотали до невозможности, просто с ног падаю.\n%c[100,50,250,50]Бонус: здоровье понемногу восстанавливается само.%c[default]</text>
+		<text>Дістала ця Зона! То мутанти за п'яти хапають, то мародери відгамселити намагаються. Вимотали до краю, просто з ніг падаю.\n%c[100,50,250,50]Бонус: здоров'я потроху відновлюється само.%c[default]</text>
 	</string>
 	<string id="achivement7_tip">
-		<text>%c[100,50,250,50]Получено достижение "Алкаш"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Алкаш"%c[default]</text>
 	</string>
 	<string id="lw_achiev_alco_hint">
-		<text>Дойти до состояния алкогольного бреда 5 раз.</text>
+		<text>Дійти до стану алкогольного марення 5 разів.</text>
 	</string>
 	<string id="lw_achiev_alco_name">
 		<text>Алкаш</text>
 	</string>
 	<string id="lw_achiev_alco_descr">
-		<text>Это ж надо так нажраться! Мало того, что валялся без сознания полдня, так ещё такое почудилось, что лучше не вспоминать.\n%c[100,50,250,50]Бонус: водка снимает вдвое больше стресса и подлечивает.%c[default]</text>
+		<text>Це ж треба так нажертися! Мало того, що пів дня валявся без тями, то ще й таке привиділося, що краще не згадувати.\n%c[100,50,250,50]Бонус: горілка знімає вдвічі більше стресу й трохи лікує.%c[default]</text>
 	</string>
 	<string id="achivement8_tip">
-		<text>%c[100,50,250,50]Получено достижение "Головорез"%c[default]</text>
+		<text>%c[100,50,250,50]Отримано досягнення "Головоріз"%c[default]</text>
 	</string>
 	<string id="lw_achiev_knife_hint">
-		<text>Убить главаря Хирурга с помощью ножа.</text>
+		<text>Убити ватажка Хірурга ножем.</text>
 	</string>
 	<string id="lw_achiev_knife_name">
-		<text>Головорез</text>
+		<text>Головоріз</text>
 	</string>
 	<string id="lw_achiev_knife_descr">
-		<text>Этот ваш хвалёный Хирург, видимо, имел липовый диплом.\n%c[100,50,250,50]Бонус: урон ножом в два раза выше.%c[default]</text>
+		<text>Цей ваш хвалений Хірург, мабуть, мав липовий диплом.\n%c[100,50,250,50]Бонус: шкода від ножа вдвічі вища.%c[default]</text>
 	</string>
 	<string id="st_achievement_got">
-		<text>Достижение получено:</text>
+		<text>Досягнення отримано:</text>
 	</string>
 	<string id="st_achievement_progress">
-		<text>Прогресс:</text>
+		<text>Прогрес:</text>
 	</string>
 	<string id="lw_achiev_treasures_bonus">
-		<text>В тайниках иногда находится ещё кое-что</text>
+		<text>У схованках іноді знаходиться ще дещо</text>
 	</string>
 	<string id="lw_achiev_treasures_bonus_tip">
-		<text>%c[100,50,250,50]Ищейка: в тайнике нашлось ещё кое-что.%c[default]</text>
+		<text>%c[100,50,250,50]Нишпорка: у схованці знайшлося ще дещо.%c[default]</text>
 	</string>
 	<string id="lw_achiev_maroders_bonus">
-		<text>+33% урона по людям</text>
+		<text>+33% шкоди людям</text>
 	</string>
 	<string id="lw_achiev_mutants_bonus">
-		<text>+33% урона по мутантам</text>
+		<text>+33% шкоди мутантам</text>
 	</string>
 	<string id="lw_achiev_weapons_bonus">
-		<text>Вдвое больше деталей при разборке оружия</text>
+		<text>Удвічі більше деталей під час розбирання зброї</text>
 	</string>
 	<string id="lw_achiev_tasks_bonus">
-		<text>Двойная награда за случайные задания</text>
+		<text>Подвійна нагорода за випадкові завдання</text>
 	</string>
 	<string id="lw_achiev_noob_bonus">
-		<text>Здоровье понемногу восстанавливается само</text>
+		<text>Здоров'я потроху відновлюється само</text>
 	</string>
 	<string id="lw_achiev_alco_bonus">
-		<text>Водка снимает вдвое больше стресса и подлечивает</text>
+		<text>Горілка знімає вдвічі більше стресу й трохи лікує</text>
 	</string>
 	<string id="lw_achiev_knife_bonus">
-		<text>Урон ножом в два раза выше</text>
+		<text>Шкода від ножа вдвічі вища</text>
 	</string>
 	<string id="actor_vodka_overdose_think_text">
-		<text>Перебрал...</text>
+		<text>Перебрав...</text>
 	</string>
 	<string id="actor_maroder_think_text">
-		<text>Убить инженера!</text>
+		<text>Убити інженера!</text>
 	</string>
 	<string id="random_treasure_mark">
 		<text>Схованка</text>
@@ -868,454 +868,454 @@
 		<text>Торговець</text>
 	</string>
 	<string id="workshop_house_radio_use1">
-		<text>Радиола\n(включить)</text>
+		<text>Радіола\n(увімкнути)</text>
 	</string>
 	<string id="workshop_house_radio_use2">
-		<text>Радиола\n(выключить)</text>
+		<text>Радіола\n(вимкнути)</text>
 	</string>
 	<string id="btr_maroder_pda_tip">
-		<text>%c[100,50,250,50]Мародёр-разведчик: %c[default]\n%c[255,255,118,118]Вояки пёрли куда-то на БТРе и гробанулись. После них остался ящичек запертый, что же в нём такое? Бля буду, там чё-то прикольное, надо только его открыть. Позову Медвежатника с инструментами, он сделает своё дело.%c[default]</text>
+		<text>%c[100,50,250,50]Мародер-розвідник: %c[default]\n%c[255,255,118,118]Вояки перли кудись на БТРі й гробанулися. Після них лишився ящичок замкнений, шо ж у ньому таке? Падлою буду, там шось прикольне, треба тільки його відкрити. Покличу Ведмежатника з інструментами, він зробить своє діло.%c[default]</text>
 	</string>
 	<string id="wrecked_btr_box_use">
-		<text>Сейф военных\n(заперт)</text>
+		<text>Сейф військових\n(замкнений)</text>
 	</string>
 	<string id="forest_btr_think_text">
-		<text>Рюкзак с антирадами... Куда они собрались лезть?</text>
+		<text>Рюкзак з антирадами... Куди вони зібралися лізти?</text>
 	</string>
 	<string id="village_roof_maroder_pda_tip">
-		<text>%c[100,50,250,50]Мародёр-падальщик: %c[default]\n%c[255,255,118,118]Ещё пару лохов оберу - и можно валить из Зоны на хрен! Только что-то никто не спешит копыта отбрасывать... Помочь, что ли? Заберусь на крышу и посмотрю на окрестности, заодно бухну чуток.%c[default]</text>
+		<text>%c[100,50,250,50]Мародер-падальник: %c[default]\n%c[255,255,118,118]Ще парочку лохів оберу - і можна валити із Зони к бісу! Тільки шось ніхто не поспішає копита відкидати... Допомогти, чи шо? Залізу на дах і подивлюся на околиці, заодно бухну трохи.%c[default]</text>
 	</string>
 	<string id="village_roof_maroder_shron_habar_mark">
-		<text>Нычка Падальщика</text>
+		<text>Ничка Падальника</text>
 	</string>
 	<string id="actors_note_info_text_1">
-		<text>Топливо для генератора можно найти в колонке на рембазе; \n Каждая операция в мастерской тратит единицу топлива, полной канистры хватает на 25 операций; \n Нормальное оружие собирается из запчастей, которые можно найти в ящиках мародёров; \n Бронекостюмами и комбинезонами владеют только лидеры мародёров; \n Стресс понижается с помощью водки; \n Газ для лаборатории можно найти у мародёров; \n Каждый рецепт в лаборатории тратит единицу газа: баллона хватает на 25 рецептов, большого на 500; \n Компоненты для создания медпрепаратов, а также запчасти для починки авто можно найти на трупах мародёров, а можно и купить у кого-то из них; \n Пищу можно получить за случайные задания, награда приходит через несколько часов после выполнения; \n Оружие с глушителем наносит дополнительный урон, если поразить цель скрытно; \n Набор для ремонта оружия собирается в мастерской (Прочее) из трех расходников от разборки оружия; \n Набор для ремонта брони собирается там же из трех любых расходников для брони.</text>
+		<text>Пальне для генератора можна знайти в колонці на рембазі; \n Кожна операція в майстерні витрачає одиницю пального, повної каністри вистачає на 25 операцій; \n Нормальна зброя збирається із запчастин, які можна знайти в ящиках мародерів; \n Бронекостюми й комбінезони мають тільки ватажки мародерів; \n Стрес знижується горілкою; \n Газ для лабораторії можна знайти в мародерів; \n Кожен рецепт у лабораторії витрачає одиницю газу: балона вистачає на 25 рецептів, великого - на 500; \n Компоненти для створення медпрепаратів, а також запчастини для ремонту авто можна знайти на трупах мародерів або купити в когось із них; \n Їжу можна отримати за випадкові завдання, нагорода приходить за кілька годин після виконання; \n Зброя з глушником завдає додаткової шкоди, якщо вразити ціль непомітно; \n Набір для ремонту зброї збирається в майстерні (Інше) з трьох витратників від розбирання зброї; \n Набір для ремонту броні збирається там само з трьох будь-яких витратників для броні.</text>
 	</string>
 	<string id="lonl_house_komp_tip">
-		<text>Компьютер</text>
+		<text>Комп'ютер</text>
 	</string>
 	<string id="lonl_house_komp_tip2_1">
-		<text>Компьютер обесточен\n(нужно завести генератор во дворе)</text>
+		<text>Комп'ютер знеструмлено\n(треба завести генератор у дворі)</text>
 	</string>
 	<string id="lonl_house_komp_tip2">
-		<text>Подключить ПДА с помощью кабеля.</text>
+		<text>Під'єднати КПК кабелем.</text>
 	</string>
 	<string id="personal_dog_dead">
 		<text>%c[255,255,118,118]Сука мертва.%c[default]</text>
 	</string>
 	<string id="anomal_claw_name">
-		<text>Чёрный коготь</text>
+		<text>Чорний кіготь</text>
 	</string>
 	<string id="anomal_claw_descr">
-		<text>Коготь, принадлежавший уникальному чёрному кровососу. Имеет странное свойство: подвешенный на верёвочке, всё время указывает остриём в одном и том же направлении, подобно стрелке компаса. Интересно, на что именно?</text>
+		<text>Кіготь, що належав унікальному чорному кровососу. Має дивну властивість: підвішений на мотузочці, весь час указує вістрям в одному й тому самому напрямку, наче стрілка компаса. Цікаво, на що саме?</text>
 	</string>
 	<string id="rnd_task_kill_courier_name1">
-		<text>Перехватить курьера</text>
+		<text>Перехопити кур'єра</text>
 	</string>
 	<string id="rnd_task_kill_courier_desc1">
-		<text>Неподалёку был замечен мародёр-курьер, доставляющий ценный груз. Нужно уничтожить его и завладеть этим грузом.</text>
+		<text>Неподалік помітили мародера-кур'єра, що доставляє цінний вантаж. Треба знищити його й заволодіти цим вантажем.</text>
 	</string>
 	<string id="rnd_task_kill_courier_name2">
-		<text>Доставить посылку на базу</text>
+		<text>Доставити посилку на базу</text>
 	</string>
 	<string id="rnd_task_kill_courier_desc2">
-		<text>Завладев грузом курьера, нужно доставить его в убежище, где можно будет вскрыть его и завладеть содержимым. Для этого следует использовать мастерскую.</text>
+		<text>Заволодівши вантажем кур'єра, треба доставити його в сховище, де його можна буде розкрити й забрати вміст. Для цього слід скористатися майстернею.</text>
 	</string>
 	<string id="maroder_courier_alarm_tip">
-		<text>%c[255,255,118,118]Курьер засёк вас.%c[default]</text>
+		<text>%c[255,255,118,118]Кур'єр помітив вас.%c[default]</text>
 	</string>
 	<string id="maroder_killer_alarm_tip">
-		<text>%c[255,255,118,118]Убийца засёк вас.%c[default]</text>
+		<text>%c[255,255,118,118]Убивця помітив вас.%c[default]</text>
 	</string>
 	<string id="suicider_cross_use">
-		<text>Старый крест\n(осмотреть)</text>
+		<text>Старий хрест\n(оглянути)</text>
 	</string>
 	<string id="willage_suicider_diary_name">
-		<text>Часть дневника самоубийцы</text>
+		<text>Частина щоденника самогубця</text>
 	</string>
 	<string id="willage_suicider_diary_descr">
-		<text>Страница из дневника человека, некогда обитавшего в деревне Грачи и покончившего жизнь самоубийством.</text>
+		<text>Сторінка зі щоденника людини, що колись жила в селі Грачі й наклала на себе руки.</text>
 	</string>
 	<string id="suicider_key_name">
 		<text>Ключ-артефакт</text>
 	</string>
 	<string id="suicider_key_descr">
-		<text>Ключ самоубийцы, превратившийся в артефакт. Какую дверь он открывает? Явно не простую.</text>
+		<text>Ключ самогубця, що перетворився на артефакт. Які двері він відмикає? Явно не прості.</text>
 	</string>
 	<string id="graveyard_cross_think_text">
-		<text>Какие-то цифры...</text>
+		<text>Якісь цифри...</text>
 	</string>
 	<string id="field_tree_think_text">
-		<text>Кто это сюда притащил? Мародёры? Не думаю.</text>
+		<text>Хто це сюди притягнув? Мародери? Не думаю.</text>
 	</string>
 	<string id="village_undegr_door_use1">
-		<text>Запертая дверь</text>
+		<text>Замкнені двері</text>
 	</string>
 	<string id="village_undegr_door_use2">
-		<text>Запертая дверь\n(открыть ключом самоубийцы)</text>
+		<text>Замкнені двері\n(відімкнути ключем самогубця)</text>
 	</string>
 	<string id="addtask_suicider_name1">
-		<text>Расплата за грехи: осмотреть дом в деревне</text>
+		<text>Розплата за гріхи: оглянути будинок у селі</text>
 	</string>
 	<string id="addtask_suicider_name2">
-		<text>Расплата за грехи: осмотреть магазин</text>
+		<text>Розплата за гріхи: оглянути магазин</text>
 	</string>
 	<string id="addtask_suicider_name3">
-		<text>Расплата за грехи: догнать мутанта</text>
+		<text>Розплата за гріхи: наздогнати мутанта</text>
 	</string>
 	<string id="addtask_suicider_name4">
-		<text>Расплата за грехи: обыскать холм у деревни</text>
+		<text>Розплата за гріхи: обшукати пагорб біля села</text>
 	</string>
 	<string id="addtask_suicider_name5">
-		<text>Расплата за грехи: проверить место отдыха</text>
+		<text>Розплата за гріхи: перевірити місце відпочинку</text>
 	</string>
 	<string id="addtask_suicider_name6">
-		<text>Расплата за грехи: догнать карлика</text>
+		<text>Розплата за гріхи: наздогнати карлика</text>
 	</string>
 	<string id="addtask_suicider_name7">
-		<text>Расплата за грехи: осмотреть место в поле</text>
+		<text>Розплата за гріхи: оглянути місце в полі</text>
 	</string>
 	<string id="addtask_suicider_name8">
-		<text>Расплата за грехи: осмотреть местность у водоёма</text>
+		<text>Розплата за гріхи: оглянути місцевість біля водойми</text>
 	</string>
 	<string id="addtask_suicider_name9">
-		<text>Расплата за грехи: поговорить с учёным</text>
+		<text>Розплата за гріхи: поговорити з ученим</text>
 	</string>
 	<string id="addtask_suicider_name10">
-		<text>Расплата за грехи: раздобыть защиту от пси-излучения</text>
+		<text>Розплата за гріхи: роздобути захист від псі-випромінювання</text>
 	</string>
 	<string id="addtask_suicider_name11">
-		<text>Расплата за грехи: войти в пси-аномалию</text>
+		<text>Розплата за гріхи: увійти в псі-аномалію</text>
 	</string>
 	<string id="addtask_suicider_name12">
-		<text>Расплата за грехи: убить карлика</text>
+		<text>Розплата за гріхи: убити карлика</text>
 	</string>
 	<string id="addtask_suicider_name13">
-		<text>Расплата за грехи: поговорить с учёным</text>
+		<text>Розплата за гріхи: поговорити з ученим</text>
 	</string>
 	<string id="addtask_suicider_name14">
-		<text>Расплата за грехи: сопроводить учёного</text>
+		<text>Розплата за гріхи: супроводити вченого</text>
 	</string>
 	<string id="addtask_suicider_name15">
-		<text>Расплата за грехи: убить учёного</text>
+		<text>Розплата за гріхи: убити вченого</text>
 	</string>
 	<string id="addtask_suicider_name16">
-		<text>Расплата за грехи: встретиться с карликом</text>
+		<text>Розплата за гріхи: зустрітися з карликом</text>
 	</string>
 	<string id="addtask_suicider_name17">
-		<text>Расплата за грехи: защитить учёного</text>
+		<text>Розплата за гріхи: захистити вченого</text>
 	</string>
 	<string id="addtask_suicider_name18">
-		<text>Расплата за грехи: поговорить с учёным</text>
+		<text>Розплата за гріхи: поговорити з ученим</text>
 	</string>
 	<string id="addtask_suicider_desc1">
-		<text>Встретив сумасшедшего мародёра у старого кладбища, я узнал от него, что в одном из домов в деревне хранится нечто ценное. Не помешало бы осмотреть это место.</text>
+		<text>Зустрівши божевільного мародера біля старого цвинтаря, я дізнався від нього, що в одному з будинків у селі зберігається щось цінне. Не завадило б оглянути це місце.</text>
 	</string>
 	<string id="addtask_suicider_desc2">
-		<text>Если верить в то, что за оградой кладбищ обычно хоронили самоубийц, то страница из дневника, найденного в старом шкафу, принадлежала одному из них. Однако, судя по дате, этим записям более 30 лет. Как с этим связаны последние события? Отправлюсь в место, упомянутое там, и выясню это.</text>
+		<text>Якщо вірити, що за огорожею цвинтарів зазвичай ховали самогубців, то сторінка зі щоденника, знайденого в старій шафі, належала одному з них. Проте, судячи з дати, цим записам понад 30 років. Як із цим пов'язані останні події? Вирушу в місце, згадане там, і з'ясую це.</text>
 	</string>
 	<string id="addtask_suicider_desc3">
-		<text>Из окна магазина я увидел мутанта-карлика, который копошился на холме. Нужно посмотреть, что он там делал.</text>
+		<text>З вікна магазину я побачив мутанта-карлика, який порпався на пагорбі. Треба подивитися, що він там робив.</text>
 	</string>
 	<string id="addtask_suicider_desc4">
-		<text>Мутант-карлик, замеченный мной у магазина, скрылся. Желательно осмотреть то место, где я видел его в последний раз.</text>
+		<text>Мутант-карлик, якого я помітив біля магазину, зник. Бажано оглянути місце, де я бачив його востаннє.</text>
 	</string>
 	<string id="addtask_suicider_desc5">
-		<text>Во второй части дневника самоубийцы обнаружилась информация о его любимом месте отдыха за деревней у рощи. Есть смысл проверить эту точку.</text>
+		<text>У другій частині щоденника самогубця знайшлася інформація про його улюблене місце відпочинку за селом біля гаю. Є сенс перевірити цю точку.</text>
 	</string>
 	<string id="addtask_suicider_desc6">
-		<text>Мутант-карлик, замеченный мной у дерева, скрылся. Желательно осмотреть то место, где я видел его в последний раз.</text>
+		<text>Мутант-карлик, якого я помітив біля дерева, зник. Бажано оглянути місце, де я бачив його востаннє.</text>
 	</string>
 	<string id="addtask_suicider_desc7">
-		<text>В очередной части дневника самоубийцы раскрылся его мотив: по-видимому, он был как-то причастен к аварии на Чернобыльской АЭС. Кроме того, нашлась информация о ещё одном месте - группе камней среди поля. Желательно проверить его.</text>
+		<text>У черговій частині щоденника самогубця розкрився його мотив: схоже, він був якось причетний до аварії на Чорнобильській АЕС. Крім того, знайшлася інформація ще про одне місце - групу каменів серед поля. Бажано перевірити його.</text>
 	</string>
 	<string id="addtask_suicider_desc8">
-		<text>Судя по наблюдениям учёного, карлик может прятаться где-то у воды. Надо осмотреть место у водоёма и поискать возможное убежище или следы обитания психофага.</text>
+		<text>Судячи зі спостережень ученого, карлик може ховатися десь біля води. Треба оглянути місце біля водойми й пошукати можливий сховок чи сліди перебування психофага.</text>
 	</string>
 	<string id="addtask_suicider_desc9">
-		<text>Вместо мутанта я нашел очередную часть дневника самоубийцы, в которой снова упоминается некий Армадеус. Надо обсудить это с профессором.</text>
+		<text>Замість мутанта я знайшов чергову частину щоденника самогубця, де знову згадується якийсь Армадеус. Треба обговорити це з професором.</text>
 	</string>
 	<string id="addtask_suicider_desc10">
-		<text>Хитрый карлик-психофаг хочет заманить меня в пси-аномалию, чтобы захватить моё сознание. Следует подкрепить свою пси-устойчивость с помощью подручных средств (костюма, артефакта или медикаментов) и дать отпор мутанту.</text>
+		<text>Хитрий карлик-психофаг хоче заманити мене в псі-аномалію, щоб захопити мою свідомість. Слід посилити свою псі-стійкість підручними засобами (костюмом, артефактом чи медикаментами) і дати відсіч мутантові.</text>
 	</string>
 	<string id="addtask_suicider_desc11">
-		<text>Судя по всему, карлик спрятался внутри пси-аномалии. Чтобы не пострадать от неё, нужно обзавестись любыми средствами от пси-излучения (костюм, препараты, артефакт). Кое-что должно лежать в тайнике военных.</text>
+		<text>Судячи з усього, карлик сховався всередині псі-аномалії. Щоб не постраждати від неї, треба роздобути будь-які засоби від псі-випромінювання (костюм, препарати, артефакт). Дещо має лежати в схованці військових.</text>
 	</string>
 	<string id="addtask_suicider_desc12">
-		<text>Нужно убить карлика-психофага, прячущегося в пси-аномалии.</text>
+		<text>Треба вбити карлика-психофага, що ховається в псі-аномалії.</text>
 	</string>
 	<string id="addtask_suicider_desc13">
-		<text>Мутант-психофаг уничтожен. Нужно рассказать об этом профессору Каланче.</text>
+		<text>Мутанта-психофага знищено. Треба розповісти про це професорові Каланчі.</text>
 	</string>
 	<string id="addtask_suicider_desc14">
-		<text>Нужно сопроводить профессора Каланчу в убежище, где он сможет жить.</text>
+		<text>Треба супроводити професора Каланчу до сховища, де він зможе жити.</text>
 	</string>
 	<string id="addtask_suicider_desc15">
-		<text>Карлик выжил и рассказал нам свою версию: оказывается, профессор Каланча причастен к эксперименту, в результате которого образовалась Зона. Если убить его, то можно получить награду от психофага.</text>
+		<text>Карлик вижив і розповів нам свою версію: виявляється, професор Каланча причетний до експерименту, внаслідок якого утворилася Зона. Якщо вбити його, можна отримати нагороду від психофага.</text>
 	</string>
 	<string id="addtask_suicider_desc16">
-		<text>Теперь разумный мутант - мой союзник. Необходимо встретить его и получить заслуженную награду.</text>
+		<text>Тепер розумний мутант - мій союзник. Треба зустрітися з ним і отримати заслужену нагороду.</text>
 	</string>
 	<string id="addtask_suicider_desc17">
-		<text>Коварный карлик будет пытаться отомстить мне, нападая на учёного, которого я спас. Нужно защитить Каланчу и окончательно расправиться с мутантом.</text>
+		<text>Підступний карлик намагатиметься помститися мені, нападаючи на вченого, якого я врятував. Треба захистити Каланчу й остаточно розправитися з мутантом.</text>
 	</string>
 	<string id="addtask_suicider_desc18">
-		<text>На этот раз карлик-психофаг действительно уничтожен. Профессор Каланча с удовольствием выдаст за это награду.</text>
+		<text>Цього разу карлика-психофага справді знищено. Професор Каланча охоче видасть за це нагороду.</text>
 	</string>
 	<string id="willage_suicider_box_use">
-		<text>Старый шкаф</text>
+		<text>Стара шафа</text>
 	</string>
 	<string id="karlik_quest_plita_use">
-		<text>Старая плита\n(осмотреть)</text>
+		<text>Стара плита\n(оглянути)</text>
 	</string>
 	<string id="karlik_quest_freezer_use1">
-		<text>Старый холодильник\n(открыть)</text>
+		<text>Старий холодильник\n(відчинити)</text>
 	</string>
 	<string id="karlik_quest_freezer_use2">
-		<text>Старый холодильник\n(закрыть)</text>
+		<text>Старий холодильник\n(зачинити)</text>
 	</string>
 	<string id="karlik_quest_plita_btn1_use1">
-		<text>Конфорка 1\n(выключено)</text>
+		<text>Конфорка 1\n(вимкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn1_use2">
-		<text>Конфорка 1\n(включено)</text>
+		<text>Конфорка 1\n(увімкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn2_use1">
-		<text>Конфорка 2\n(выключено)</text>
+		<text>Конфорка 2\n(вимкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn2_use2">
-		<text>Конфорка 2\n(включено)</text>
+		<text>Конфорка 2\n(увімкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn3_use1">
-		<text>Конфорка 3\n(выключено)</text>
+		<text>Конфорка 3\n(вимкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn3_use2">
-		<text>Конфорка 3\n(включено)</text>
+		<text>Конфорка 3\n(увімкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn4_use1">
-		<text>Конфорка 4\n(выключено)</text>
+		<text>Конфорка 4\n(вимкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn4_use2">
-		<text>Конфорка 4\n(включено)</text>
+		<text>Конфорка 4\n(увімкнено)</text>
 	</string>
 	<string id="karlik_quest_plita_btn5_use1">
-		<text>%c[255,255,118,118]Духовка\n(выключено)%c[default]</text>
+		<text>%c[255,255,118,118]Духовка\n(вимкнено)%c[default]</text>
 	</string>
 	<string id="karlik_quest_plita_btn5_use2">
-		<text>%c[255,255,118,118]Духовка\n(включено)%c[default]</text>
+		<text>%c[255,255,118,118]Духовка\n(увімкнено)%c[default]</text>
 	</string>
 	<string id="karlik_quest_pribor_use">
-		<text>Генератор защитного поля</text>
+		<text>Генератор захисного поля</text>
 	</string>
 	<string id="karlik_psyzone_think_text">
-		<text>Он должен быть где-то здесь!</text>
+		<text>Він має бути десь тут!</text>
 	</string>
 	<string id="tree_koryaga_karlik_think_text">
-		<text>Карлик бросил какой-то рюкзак.</text>
+		<text>Карлик кинув якийсь рюкзак.</text>
 	</string>
 	<string id="bloodsucker_hunter_away_think_text">
-		<text>Кровосос удирает</text>
+		<text>Кровосос тікає</text>
 	</string>
 	<string id="gather_items_box_static1_text">
-		<text>Взять апгрейды для надетой брони (Z)</text>
+		<text>Узяти апгрейди для вдягненої броні (Z)</text>
 	</string>
 	<string id="gather_items_box_static2_text">
-		<text>Взять апгрейды для экипированного оружия (B)</text>
+		<text>Узяти апгрейди для спорядженої зброї (B)</text>
 	</string>
 	<string id="gather_items_box_static3_text">
-		<text>Сгрузить апгрейды и запчасти (U)</text>
+		<text>Вивантажити апгрейди й запчастини (U)</text>
 	</string>
 	<string id="gather_items_box_static4_text">
-		<text>Сгрузить все расходники (U)</text>
+		<text>Вивантажити всі витратники (U)</text>
 	</string>
 	<string id="addtask_bloodsucker_name1">
-		<text>Аномальная рыбалка: подобрать предмет</text>
+		<text>Аномальна риболовля: підібрати предмет</text>
 	</string>
 	<string id="addtask_bloodsucker_name2">
-		<text>Аномальная рыбалка: проверить место</text>
+		<text>Аномальна риболовля: перевірити місце</text>
 	</string>
 	<string id="addtask_bloodsucker_name3">
-		<text>Аномальная рыбалка: взять артефакт</text>
+		<text>Аномальна риболовля: узяти артефакт</text>
 	</string>
 	<string id="addtask_bloodsucker_name4">
-		<text>Аномальная рыбалка: поймать артефакт</text>
+		<text>Аномальна риболовля: зловити артефакт</text>
 	</string>
 	<string id="addtask_bloodsucker_name5">
-		<text>Аномальная рыбалка: найти инструменты</text>
+		<text>Аномальна риболовля: знайти інструменти</text>
 	</string>
 	<string id="addtask_bloodsucker_name6">
-		<text>Аномальная рыбалка: открыть шкаф</text>
+		<text>Аномальна риболовля: відчинити шафу</text>
 	</string>
 	<string id="addtask_bloodsucker_name7">
-		<text>Аномальная рыбалка: поймать артефакт ловушкой</text>
+		<text>Аномальна риболовля: зловити артефакт пасткою</text>
 	</string>
 	<string id="addtask_bloodsucker_desc1">
-		<text>Убив уникального чёрного кровососа, я заметил, что с его туши что-то выпало. Желательно поднять и осмотреть этот предмет, возможно, он имеет ценность.</text>
+		<text>Убивши унікального чорного кровососа, я помітив, що з його туші щось випало. Бажано підняти й оглянути цей предмет, можливо, він має цінність.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc2">
-		<text>Мой трофей - коготь уникального чёрного кровососа. Он, подобно стрелке компаса, указывает на определённое место. Стоит его проверить.</text>
+		<text>Мій трофей - кіготь унікального чорного кровососа. Він, наче стрілка компаса, вказує на певне місце. Варто його перевірити.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc3">
-		<text>Коготь кровососа привёл меня к странному зелёному артефакту на берегу озерца. Стоит попробовать забрать его.</text>
+		<text>Кіготь кровососа привів мене до дивного зеленого артефакту на березі озерця. Варто спробувати забрати його.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc4">
-		<text>Странный артефакт оказался активным и не желает браться в руки. Надо изловчиться и поймать его.</text>
+		<text>Дивний артефакт виявився активним і не дається до рук. Треба вловчитися й спіймати його.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc5">
-		<text>Уникальный артефакт на озере не желает идти в руки. Чтобы его поймать, надо запастись какими-то подходящими средствами. На старой рембазе, должно быть, осталось кое-что полезное.</text>
+		<text>Унікальний артефакт на озері не дається до рук. Щоб його спіймати, треба запастися якимись слушними засобами. На старій рембазі, певно, лишилося щось корисне.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc6">
-		<text>Какие-то инструменты или материалы точно есть в шкафу, но он под замком. Чтобы открыть его, необходимо воспользоваться составом WD-40 для удаления ржавчины, а также найти ключ.</text>
+		<text>Якісь інструменти чи матеріали точно є в шафі, але вона під замком. Щоб відчинити її, треба скористатися засобом WD-40 для видалення іржі, а також знайти ключ.</text>
 	</string>
 	<string id="addtask_bloodsucker_desc7">
-		<text>Для поимки артефакта надо сделать незамысловатую ловушку из крючка на проволоке. Медная проволока имеется, а в качестве крючка послужит коготь того самого кровососа.</text>
+		<text>Щоб спіймати артефакт, треба зробити нехитру пастку з гачка на дроті. Мідний дріт є, а за гачок правитиме кіготь того самого кровососа.</text>
 	</string>
 	<string id="lake_stone_think1_text">
-		<text>Странный артефакт... Он виден без детектора.</text>
+		<text>Дивний артефакт... Його видно без детектора.</text>
 	</string>
 	<string id="lake_stone_art_use">
-		<text>Озёрный артефакт</text>
+		<text>Озерний артефакт</text>
 	</string>
 	<string id="workshop_instrum_box_lock_use1">
-		<text>Замок\n(осмотреть)</text>
+		<text>Замок\n(оглянути)</text>
 	</string>
 	<string id="workshop_instrum_box_lock_use2">
-		<text>Ржавый замок\n(необходимы ключ и состав WD-40)</text>
+		<text>Іржавий замок\n(потрібні ключ і засіб WD-40)</text>
 	</string>
 	<string id="af_frog_name">
-		<text>"Лягушка"</text>
+		<text>"Жаба"</text>
 	</string>
 	<string id="af_frog_descr">
-		<text>Распространённый артефакт "Кровь камня", который долго лежал среди кислотных аномалий, в результате чего поменял свойства. Теперь он лечит любые раны и защищает от кислоты. Может совершать прыжки.</text>
+		<text>Поширений артефакт "Кров каменю", що довго лежав серед кислотних аномалій, через що змінив властивості. Тепер він лікує будь-які рани й захищає від кислоти. Може стрибати.</text>
 	</string>
 	<string id="wire_roll_name">
-		<text>Моток проволоки</text>
+		<text>Моток дроту</text>
 	</string>
 	<string id="wire_roll_descr">
-		<text>Моток крепкой медной проволоки. Практически не пострадал от времени.</text>
+		<text>Моток міцного мідного дроту. Майже не постраждав від часу.</text>
 	</string>
 	<string id="lake_stone_think2_text">
-		<text>Просто так его не поймать! Нужны инструменты.</text>
+		<text>Просто так його не спіймати! Потрібні інструменти.</text>
 	</string>
 	<string id="lake_art2_use">
-		<text>Попробовать схватить артефакт</text>
+		<text>Спробувати схопити артефакт</text>
 	</string>
 	<string id="workshop_instrum_box_key_name">
-		<text>Ключ от шкафа</text>
+		<text>Ключ від шафи</text>
 	</string>
 	<string id="workshop_instrum_box_key_descr">
-		<text>Ключ от шкафа с инструментами, который находится на рембазе.</text>
+		<text>Ключ від шафи з інструментами, що стоїть на рембазі.</text>
 	</string>
 	<string id="lake_art_on_trap_catch_think_text">
-		<text>Сорвался, гад!</text>
+		<text>Зірвався, гад!</text>
 	</string>
 	<string id="karlik_friend_mark_text">
 		<text>Карлик</text>
 	</string>
 	<string id="karlik_friend_commands_hint_text">
-		<text>Карлик (M - говорить)</text>
+		<text>Карлик (M - говорити)</text>
 	</string>
 	<string id="quest_sniper_zone_obj_use">
-		<text>Записка на дереве\n(прочесть)</text>
+		<text>Записка на дереві\n(прочитати)</text>
 	</string>
 	<string id="sniper_quest_tree_think1_text">
-		<text>Записку оставили недавно, можно разобрать надпись.</text>
+		<text>Записку залишили нещодавно, можна розібрати напис.</text>
 	</string>
 	<string id="quest_sniper_note1_name">
 		<text>Записка снайпера</text>
 	</string>
 	<string id="quest_sniper_note1_descr">
-		<text>Неизвестный снайпер оставил кому-то эту записку.</text>
+		<text>Невідомий снайпер залишив комусь цю записку.</text>
 	</string>
 	<string id="quest_sniper_note2_name">
-		<text>Мародёрская "малява"</text>
+		<text>Мародерська "малява"</text>
 	</string>
 	<string id="quest_sniper_note2_descr">
-		<text>Короткая записка с сообщением.</text>
+		<text>Коротка записка з повідомленням.</text>
 	</string>
 	<string id="addtask_sniper_name1">
-		<text>Уловимый мститель: прочесть записку</text>
+		<text>Уловимий месник: прочитати записку</text>
 	</string>
 	<string id="addtask_sniper_name2">
-		<text>Уловимый мститель: найти мародёра Хмыря</text>
+		<text>Уловимий месник: знайти мародера Хмиря</text>
 	</string>
 	<string id="addtask_sniper_name3">
-		<text>Уловимый мститель: обыскать мародёра</text>
+		<text>Уловимий месник: обшукати мародера</text>
 	</string>
 	<string id="addtask_sniper_name3_1">
-		<text>Уловимый мститель: проверить место</text>
+		<text>Уловимий месник: перевірити місце</text>
 	</string>
 	<string id="addtask_sniper_name4">
-		<text>Уловимый мститель: вмешаться в разборку</text>
+		<text>Уловимий месник: утрутитися в розбірку</text>
 	</string>
 	<string id="addtask_sniper_name5">
-		<text>Уловимый мститель: поговорить с неизвестным снайпером</text>
+		<text>Уловимий месник: поговорити з невідомим снайпером</text>
 	</string>
 	<string id="addtask_sniper_name6">
-		<text>Уловимый мститель: получить награду</text>
+		<text>Уловимий месник: отримати нагороду</text>
 	</string>
 	<string id="addtask_sniper_desc1">
-		<text>Странная записка приколота ножом к дереву в безлюдном месте. Кто мог оставить её? Её содержание прояснит этот вопрос.</text>
+		<text>Дивна записка приколота ножем до дерева в безлюдному місці. Хто міг її залишити? Її зміст прояснить це питання.</text>
 	</string>
 	<string id="addtask_sniper_desc2">
-		<text>Записка содержала угрозы в адрес каких-то мародёров, одного из которых якобы можно найти где-то в окрестностях Грачей. Стоит проверить это место.</text>
+		<text>Записка містила погрози на адресу якихось мародерів, одного з яких нібито можна знайти десь в околицях Грачів. Варто перевірити це місце.</text>
 	</string>
 	<string id="addtask_sniper_desc3">
-		<text>На наших глазах упомянутого в записке мародёра убил неизвестный снайпер. Кто стоит за всем этим? Нужно обыскать тело жертвы на предмет зацепок.</text>
+		<text>На наших очах згаданого в записці мародера вбив невідомий снайпер. Хто стоїть за всім цим? Треба обшукати тіло жертви, щоб знайти зачіпки.</text>
 	</string>
 	<string id="addtask_sniper_desc3_1">
-		<text>На теле убитого мародёра обнаружилась записка-малява, в которой есть инфа о местонахождении Сиплого. Надо проверить это место.</text>
+		<text>На тілі вбитого мародера знайшлася записка-малява з інфою про те, де шукати Сиплого. Треба перевірити це місце.</text>
 	</string>
 	<string id="addtask_sniper_desc4">
-		<text>Похоже, мародёры поймали неизвестного снайпера. Стоит вмешаться в эту сцену, чтобы выяснить, в чём дело.</text>
+		<text>Схоже, мародери впіймали невідомого снайпера. Варто втрутитися в цю сцену, щоб з'ясувати, в чому річ.</text>
 	</string>
 	<string id="addtask_sniper_desc5">
-		<text>Мародёры успели расстрелять неизвестного снайпера, но он ещё жив. Надо поговорить с ним, возможно, он расскажет что-то интересное.</text>
+		<text>Мародери встигли розстріляти невідомого снайпера, але він ще живий. Треба поговорити з ним, можливо, він розповість щось цікаве.</text>
 	</string>
 	<string id="addtask_sniper_desc6">
-		<text>Перед смертью снайпер поведал мне о своём схроне. Это благодарность за убийство его врага. Надо забрать содержимое.</text>
+		<text>Перед смертю снайпер розповів мені про свою схованку. Це подяка за вбивство його ворога. Треба забрати вміст.</text>
 	</string>
 	<string id="sniper_maroder_scene_tip1">
-		<text>%c[255,255,118,118]Сиплый:%c[default] Что, влип, очкарик? Говори, кто меня заказал, быстро!</text>
+		<text>%c[255,255,118,118]Сиплий:%c[default] Шо, вляпався, окулярнику? Кажи, хто мене замовив, швидко!</text>
 	</string>
 	<string id="quest_sniper_lay_to_rest_think_text">
-		<text>Надо бы похоронить этого снайпера.</text>
+		<text>Треба б поховати цього снайпера.</text>
 	</string>
 	<string id="sniper_dead_think_text">
-		<text>Зря ты так, парень.</text>
+		<text>Дарма ти так, хлопче.</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip1">
-		<text>Первая фаза выброса</text>
+		<text>Перша фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip2">
-		<text>Вторая фаза выброса</text>
+		<text>Друга фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip3">
-		<text>Третья фаза выброса</text>
+		<text>Третя фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip4">
-		<text>Четвёртая фаза выброса</text>
+		<text>Четверта фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip5">
-		<text>Пятая фаза выброса</text>
+		<text>П'ята фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip6">
-		<text>Шестая фаза выброса</text>
+		<text>Шоста фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip7">
-		<text>Седьмая фаза выброса</text>
+		<text>Сьома фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip8">
-		<text>Последняя фаза выброса</text>
+		<text>Остання фаза викиду</text>
 	</string>
 	<string id="master_difficulty_timer_zone_tip9">
-		<text>Эвакуация! Находитесь у вертолёта.</text>
+		<text>Евакуація! Перебувайте біля вертольота.</text>
 	</string>
 	<string id="mg_npc_actor_killer_mark_text">
-		<text>Головорез</text>
+		<text>Головоріз</text>
 	</string>
 	<string id="mg_npc_actor_bomber_mark_text">
-		<text>Камикадзе</text>
+		<text>Камікадзе</text>
 	</string>
 	<string id="mg_npc_actor_shooter_mark_text">
 		<text>Штурмовик</text>
@@ -1336,337 +1336,337 @@
 		<text>легендарний сталкер</text>
 	</string>
 	<string id="mg_deathzone_mark1_text">
-		<text>Безопасная зона</text>
+		<text>Безпечна зона</text>
 	</string>
 	<string id="mg_task_evacuation_name1">
-		<text>Соревнование: дождаться начала эвакуации</text>
+		<text>Змагання: дочекатися початку евакуації</text>
 	</string>
 	<string id="mg_task_evacuation_name2">
-		<text>Соревнование: добраться до места эвакуации</text>
+		<text>Змагання: дістатися місця евакуації</text>
 	</string>
 	<string id="mg_task_evacuation_name3">
-		<text>Соревнование: дождаться вертолёта</text>
+		<text>Змагання: дочекатися вертольота</text>
 	</string>
 	<string id="mg_task_evacuation_name4">
-		<text>Соревнование: эвакуироваться</text>
+		<text>Змагання: евакуюватися</text>
 	</string>
 	<string id="mg_task_evacuation_desc1">
-		<text>Продержаться до начала эвакуации.</text>
+		<text>Протриматися до початку евакуації.</text>
 	</string>
 	<string id="mg_task_evacuation_desc2">
-		<text>Как можно быстрее добраться до места эвакуации.</text>
+		<text>Якнайшвидше дістатися місця евакуації.</text>
 	</string>
 	<string id="mg_task_evacuation_desc3">
-		<text>Вертолёт приземлится в ближайшее время.</text>
+		<text>Вертоліт приземлиться найближчим часом.</text>
 	</string>
 	<string id="mg_task_evacuation_desc4">
-		<text>Находитесь у вертолёта, он подберёт вас.</text>
+		<text>Перебувайте біля вертольота, він вас забере.</text>
 	</string>
 	<string id="mg_task_companion1_name1">
-		<text>Взаимовыручка: откликнуться на сигнал о помощи</text>
+		<text>Взаємовиручка: відгукнутися на сигнал про допомогу</text>
 	</string>
 	<string id="mg_task_companion1_name2">
-		<text>Взаимовыручка: продержаться до эвакуации</text>
+		<text>Взаємовиручка: протриматися до евакуації</text>
 	</string>
 	<string id="mg_task_companion1_name3">
-		<text>Взаимовыручка: осмотреть бункер</text>
+		<text>Взаємовиручка: оглянути бункер</text>
 	</string>
 	<string id="mg_task_companion1_name4">
-		<text>Взаимовыручка: найти артефакт "Компас"</text>
+		<text>Взаємовиручка: знайти артефакт "Компас"</text>
 	</string>
 	<string id="mg_task_companion1_name5">
-		<text>Взаимовыручка: догнать вора</text>
+		<text>Взаємовиручка: наздогнати злодія</text>
 	</string>
 	<string id="mg_task_companion1_name6">
-		<text>Взаимовыручка: разузнать о способе взлома</text>
+		<text>Взаємовиручка: розвідати про спосіб злому</text>
 	</string>
 	<string id="mg_task_companion1_name7">
-		<text>Взаимовыручка: взломать ПДА</text>
+		<text>Взаємовиручка: зламати КПК</text>
 	</string>
 	<string id="mg_task_companion1_name8">
-		<text>Взаимовыручка: найти курьера</text>
+		<text>Взаємовиручка: знайти кур'єра</text>
 	</string>
 	<string id="mg_task_companion1_name9">
-		<text>Взаимовыручка: разузнать о нычке курьера</text>
+		<text>Взаємовиручка: розвідати про ничку кур'єра</text>
 	</string>
 	<string id="mg_task_companion1_name10">
-		<text>Взаимовыручка: найти схрон курьера</text>
+		<text>Взаємовиручка: знайти схованку кур'єра</text>
 	</string>
 	<string id="mg_task_companion1_name11">
-		<text>Взаимовыручка: выведать информацию</text>
+		<text>Взаємовиручка: випитати інформацію</text>
 	</string>
 	<string id="mg_task_companion1_name12">
-		<text>Взаимовыручка: проследить за помощником Волчары</text>
+		<text>Взаємовиручка: простежити за помічником Вовчари</text>
 	</string>
 	<string id="mg_task_companion1_name13">
-		<text>Взаимовыручка: проследить ещё раз</text>
+		<text>Взаємовиручка: простежити ще раз</text>
 	</string>
 	<string id="mg_task_companion1_name14">
-		<text>Взаимовыручка: проверить место</text>
+		<text>Взаємовиручка: перевірити місце</text>
 	</string>
 	<string id="mg_task_companion1_name15">
-		<text>Взаимовыручка: достать научный костюм</text>
+		<text>Взаємовиручка: дістати науковий костюм</text>
 	</string>
 	<string id="mg_task_companion1_name16">
-		<text>Взаимовыручка: достать ключ от схрона Волчары</text>
+		<text>Взаємовиручка: дістати ключ від схованки Вовчари</text>
 	</string>
 	<string id="mg_task_companion1_name16_1">
-		<text>Взаимовыручка: осмотреть схрон с контрабандой</text>
+		<text>Взаємовиручка: оглянути схованку з контрабандою</text>
 	</string>
 	<string id="mg_task_companion1_name17">
-		<text>Взаимовыручка: сбить вертолёт</text>
+		<text>Взаємовиручка: збити вертоліт</text>
 	</string>
 	<string id="mg_task_companion1_name18">
-		<text>Взаимовыручка: победить Волчару</text>
+		<text>Взаємовиручка: перемогти Вовчару</text>
 	</string>
 	<string id="mg_task_companion1_desc1">
-		<text>В этом районе был пойман сигнал о помощи. Стоит проверить место.</text>
+		<text>У цьому районі перехопили сигнал про допомогу. Варто перевірити місце.</text>
 	</string>
 	<string id="mg_task_companion1_desc2">
-		<text>Сталкер по кличке Одноглазый спасён, теперь надо продержаться вместе с ним до эвакуации.</text>
+		<text>Сталкера на прізвисько Одноокий врятовано, тепер треба протриматися разом із ним до евакуації.</text>
 	</string>
 	<string id="mg_task_companion1_desc3">
-		<text>Во время очередного витка "Соревнования" мне удалось спасти сталкера по кличке Одноглазый. Возможно, теперь он хочет отблагодарить меня.</text>
+		<text>Під час чергового витка "Змагання" мені вдалося врятувати сталкера на прізвисько Одноокий. Можливо, тепер він хоче мені віддячити.</text>
 	</string>
 	<string id="mg_task_companion1_desc4">
-		<text>Мне стало известно о том, что где-то в деревне спрятан артефакт, который может образовать пространственную аномалию. Если войти в неё, то есть шанс спастись из лап Волчары.</text>
+		<text>Я дізнався, що десь у селі захований артефакт, який може утворити просторову аномалію. Якщо ввійти в неї, є шанс вирватися з лап Вовчари.</text>
 	</string>
 	<string id="mg_task_companion1_desc5">
-		<text>Какой-то шустряк по кличке Жиган умыкнул нужный для моего спасения "Компас". Придётся догнать его и отобрать артефакт.</text>
+		<text>Якийсь спритник на прізвисько Жиган поцупив потрібний для мого порятунку "Компас". Доведеться наздогнати його й відібрати артефакт.</text>
 	</string>
 	<string id="mg_task_companion1_desc6">
-		<text>Вор Жиган спёр мой артефакт, перепрятал его, а инфу о схроне зашифровал в своём ПДА. Надо попробовать выспросить у Волчары, есть ли способ взломать носитель информации.</text>
+		<text>Злодій Жиган поцупив мій артефакт, переховав його, а інфу про схованку зашифрував у своєму КПК. Треба спробувати випитати у Вовчари, чи є спосіб зламати носій інформації.</text>
 	</string>
 	<string id="mg_task_companion1_desc7">
-		<text>Компьютер нашелся, теперь инженерное образование поможет мне методом подбора пароля вытащить инфу из ПДА Жигана и продолжить поиск артефакта "Компас".</text>
+		<text>Комп'ютер знайшовся, тепер інженерна освіта допоможе мені підбором пароля витягти інфу з КПК Жигана й продовжити пошук артефакту "Компас".</text>
 	</string>
 	<string id="mg_task_companion1_desc8">
-		<text>В ПДА Жигана, укравшего "Компас", нашлась инфа о том, что он хотел отнести артефакт на оценку какому-то курьеру. Надо проверить место их встречи.</text>
+		<text>У КПК Жигана, що вкрав "Компас", знайшлася інфа про те, що він хотів віднести артефакт на оцінку якомусь кур'єрові. Треба перевірити місце їхньої зустрічі.</text>
 	</string>
 	<string id="mg_task_companion1_desc9">
-		<text>В ПДА курьера обнаружилась информация о том, что Волчара как-то причастен к общему "делу". Также упоминается личный схрон курьера, но его местонахождение неизвестно. Надо получить у Волчары инфу об этом схроне и обыскать его.</text>
+		<text>У КПК кур'єра знайшлася інформація про те, що Вовчара якось причетний до спільної "справи". Також згадується особиста схованка кур'єра, але де вона - невідомо. Треба отримати у Вовчари інфу про цю схованку й обшукати її.</text>
 	</string>
 	<string id="mg_task_companion1_desc10">
-		<text>Выведав у Волчары приблизительные координаты места нахождения схрона курьера, следует обыскать его. Возможно, там обнаружится вещь или информация, которая поможет мне вырваться из лап AD-production.</text>
+		<text>Вивідавши у Вовчари приблизні координати схованки кур'єра, слід обшукати її. Можливо, там знайдеться річ чи інформація, яка допоможе мені вирватися з лап AD-production.</text>
 	</string>
 	<string id="mg_task_companion1_desc11">
-		<text>Теперь в руки ко мне попали материалы, в которых речь идёт о том, что Волчара тайно промышляет торговлей оружием и снаряжением за спиной у руководства AD-production. Это серьезный компромат, его можно использовать в плане собственного освобождения. Также в этих материалах есть информация о том, что артефакт "Компас" тоже находится в лапах у Волчары, и, скорее всего, оружие и артефакт лежат в одном схроне. Надо найти хотя бы какую-то зацепку насчёт местонахождения его личного схрона.</text>
+		<text>Тепер до моїх рук потрапили матеріали, з яких видно, що Вовчара таємно торгує зброєю та спорядженням за спиною в керівництва AD-production. Це серйозний компромат, його можна використати для власного звільнення. Також у цих матеріалах є інформація, що артефакт "Компас" теж у лапах Вовчари, і, найімовірніше, зброя й артефакт лежать в одній схованці. Треба знайти бодай якусь зачіпку щодо розташування його особистої схованки.</text>
 	</string>
 	<string id="mg_task_companion1_desc12">
-		<text>Волчара клюнул на нашу приманку и послал своего человека, чтобы проверить схрон с контрабандой. Нужно проследить за ним и выяснить, где точно он находится. Возможно, в нём лежит и артефакт "Компас", который нам нужен.</text>
+		<text>Вовчара клюнув на нашу приманку й послав свою людину перевірити схованку з контрабандою. Треба простежити за ним і з'ясувати, де саме вона. Можливо, у ній лежить і артефакт "Компас", який нам потрібен.</text>
 	</string>
 	<string id="mg_task_companion1_desc13">
-		<text>Я спугнул помощника Волчары, надо дождаться следующей вылазки и попробовать ещё раз.</text>
+		<text>Я сполохав помічника Вовчари, треба дочекатися наступної вилазки й спробувати ще раз.</text>
 	</string>
 	<string id="mg_task_companion1_desc15">
-		<text>Приятель Волчары, сталкер Димидрол, погиб в огненной аномалии, куда пробраться можно только в научном костюме. Чтобы достать ключ, который он унёс с собой, надо выпросить костюм у Волчары.</text>
+		<text>Приятель Вовчари, сталкер Димедрол, загинув у вогняній аномалії, куди можна пробратися тільки в науковому костюмі. Щоб дістати ключ, який він забрав із собою, треба випросити костюм у Вовчари.</text>
 	</string>
 	<string id="mg_task_companion1_desc16">
-		<text>Наконец-то я узнал расположение схрона Волчары с награбленным. Однако сперва надо достать ключ от места, где он находится...</text>
+		<text>Нарешті я дізнався, де схованка Вовчари з награбованим. Але спершу треба дістати ключ від місця, де вона розташована...</text>
 	</string>
 	<string id="mg_task_companion1_desc16_1">
-		<text>Наконец-то я узнал расположение схрона Волчары с награбленным. Но меня интересует в первую очередь то, что поможет выбраться отсюда.</text>
+		<text>Нарешті я дізнався, де схованка Вовчари з награбованим. Але мене цікавить насамперед те, що допоможе вибратися звідси.</text>
 	</string>
 	<string id="mg_task_companion1_desc17">
-		<text>Волчара смертельно обиделся на меня за то, что я раскрыл его планы. Выхода нет, придётся сбить его, пока не наступил выброс!</text>
+		<text>Вовчара смертельно образився на мене за те, що я розкрив його плани. Виходу немає, доведеться збити його, поки не почався викид!</text>
 	</string>
 	<string id="mg_task_companion1_desc18">
-		<text>"Воздушный волк" сбит, но Волчара ещё жив. Вероятно, на его трупе я найду то, что мне поможет.</text>
+		<text>"Повітряного вовка" збито, але Вовчара ще живий. Певно, на його трупі я знайду те, що мені допоможе.</text>
 	</string>
 	<string id="mg_heli_mark_text">
-		<text>"Воздушный волк" (вертолёт компании)</text>
+		<text>"Повітряний вовк" (вертоліт компанії)</text>
 	</string>
 	<string id="mg_start_heli_tip1">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Поздравляю, ты - в жопе, то есть в Зоне! Не сиди на месте, по твою шкуру уже выдвинулись добры молодцы. Шевели копытами!!!</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Вітаю, ти - в дупі, тобто в Зоні! Не сиди на місці, по твою шкуру вже вирушили добрі молодці. Ворушися!!!</text>
 	</string>
 	<string id="mg_start_heli_tip1_1">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] А вот и наш Французик! Ну, теперь ты уже в курсе дела, так что давай, развлекай зрителей.</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] А ось і наш Французик! Ну, тепер ти вже в курсі справи, тож давай, розважай глядачів.</text>
 	</string>
 	<string id="mg_start_heli_tip1_2">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Всем привет! С вами Волчара, и мы продолжаем серию прямых трансляций с просторов Зоны.</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Усім привіт! З вами Вовчара, і ми продовжуємо серію прямих трансляцій із просторів Зони.</text>
 	</string>
 	<string id="mg_start_heli_tip1_3">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Дамы и господа, наше "Соревнование" продолжается! Все прильнули к мониторам и готовим денежные пожертвования.</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Пані та панове, наше "Змагання" триває! Усі до моніторів і готуємо грошові пожертви.</text>
 	</string>
 	<string id="mg_start_heli_tip2">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Эй, мясо! А ну живо эвакуируйся, я сказал! Кто не успеет, того прихлопнет выброс, а потом сожрут местные твари.</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Гей, м'ясо! А ну хутко евакуйся, я сказав! Хто не встигне, того прихлопне викид, а потім зжеруть місцеві тварюки.</text>
 	</string>
 	<string id="mg_start_heli_tip3">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Начинаем эвакуацию. Долго ждать не буду!</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Починаємо евакуацію. Довго чекати не буду!</text>
 	</string>
 	<string id="mg_start_heli_tip4">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Прости-прощай, парниша.</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Бувай здоров, хлопчино.</text>
 	</string>
 	<string id="mg_start_heli_tip5">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Вынужденная посадка!</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Вимушена посадка!</text>
 	</string>
 	<string id="mg_heli_airdrop_tip">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Я тебе посылочку сброшу. Интересно, кто до неё первым доберётся: ты или мой Гладиатор?</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Я тобі посилочку скину. Цікаво, хто перший до неї добереться: ти чи мій Гладіатор?</text>
 	</string>
 	<string id="mg_heli_door_alarm_tip">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Эй, Французик, ты куда это полез? Там же заминировано!</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Гей, Французику, ти куди це поліз? Там же заміновано!</text>
 	</string>
 	<string id="mg_heli_start_fight_tip">
-		<text>%c[255,255,118,118]Воздушный волк:%c[default] Ну всё, бля, ты допрыгался, придётся тебя слить. А ведь так хорошо всё начиналось!</text>
+		<text>%c[255,255,118,118]Повітряний вовк:%c[default] Ну все, бля, ти допригався, доведеться тебе злити. А так добре все починалося!</text>
 	</string>
 	<string id="mg_companion1_tip1">
-		<text>%c[100,50,250,50]Неизвестный:%c[default] На помощь! Сюда!</text>
+		<text>%c[100,50,250,50]Невідомий:%c[default] Допоможіть! Сюди!</text>
 	</string>
 	<string id="mg_companion1_tip2">
-		<text>%c[100,50,250,50]Одноглазый:%c[default] Я ранен...</text>
+		<text>%c[100,50,250,50]Одноокий:%c[default] Я поранений...</text>
 	</string>
 	<string id="mg_companion1_tip3">
-		<text>%c[255,255,118,118]Ваш напарник Одноглазый погиб.%c[default]</text>
+		<text>%c[255,255,118,118]Ваш напарник Одноокий загинув.%c[default]</text>
 	</string>
 	<string id="mg_companion1_note_tip">
-		<text>%c[100,50,250,50]Одноглазый:%c[default] Ты меня спас - я этого не забуду.</text>
+		<text>%c[100,50,250,50]Одноокий:%c[default] Ти мене врятував - я цього не забуду.</text>
 	</string>
 	<string id="kpp_bunker_radio_tip1">
-		<text>Радио: включить</text>
+		<text>Радіо: увімкнути</text>
 	</string>
 	<string id="kpp_bunker_radio_tip2">
-		<text>Радио: выключить</text>
+		<text>Радіо: вимкнути</text>
 	</string>
 	<string id="mg_zone_workshop_think_text">
-		<text>Точка эвакуации: Рембаза</text>
+		<text>Точка евакуації: Рембаза</text>
 	</string>
 	<string id="mg_zone_willage_think_text">
-		<text>Точка эвакуации: Деревня Грачи</text>
+		<text>Точка евакуації: Село Грачі</text>
 	</string>
 	<string id="mg_zone_radhill_think_text">
-		<text>Точка эвакуации: Очаг радиации</text>
+		<text>Точка евакуації: Осередок радіації</text>
 	</string>
 	<string id="mg_zone_lonlhouse_think_text">
-		<text>Точка эвакуации: Дом отшельника</text>
+		<text>Точка евакуації: Дім відлюдника</text>
 	</string>
 	<string id="mg_zone_island_think_text">
-		<text>Точка эвакуации: Островок</text>
+		<text>Точка евакуації: Острівець</text>
 	</string>
 	<string id="mg_zone_helicrash_think_text">
-		<text>Точка эвакуации: Упавший вертолёт</text>
+		<text>Точка евакуації: Розбитий вертоліт</text>
 	</string>
 	<string id="mg_zone_razlom_think_text">
-		<text>Точка эвакуации: Разлом</text>
+		<text>Точка евакуації: Розлом</text>
 	</string>
 	<string id="mg_zone_graveyard_think_text">
-		<text>Точка эвакуации: Кладбище</text>
+		<text>Точка евакуації: Цвинтар</text>
 	</string>
 	<string id="mg_zone_forest_camp_think_text">
-		<text>Точка эвакуации: Лагерь в лесу</text>
+		<text>Точка евакуації: Табір у лісі</text>
 	</string>
 	<string id="mg_zone_forest_think_text">
-		<text>Точка эвакуации: Роща на холме</text>
+		<text>Точка евакуації: Гай на пагорбі</text>
 	</string>
 	<string id="mg_zone_kpp_think_text">
-		<text>Точка эвакуации: Блокпост</text>
+		<text>Точка евакуації: Блокпост</text>
 	</string>
 	<string id="mg_friend_zapiska1_name">
-		<text>Записка от друга</text>
+		<text>Записка від друга</text>
 	</string>
 	<string id="mg_friend_zapiska1_descr">
-		<text>"Ты спас меня, теперь я хочу вернуть должок. Вижу, что этот Волчара крепко в тебя вцепился, но не унывай. Вот мой совет: найди артефакт "Компас". Я слышал, что им владел легендарный сталкер, который спрятал этот артефакт где-то здесь, в окрестностях деревни. За ним я, собственно, сюда и припёрся. "Компас" поможет тебе найти пространственную аномалию, войдя в которую ты переместишься в случайное место Зоны. Риск есть, но всё же лучше, нежели бегать под пулями каждый день, верно? Итак, вот координаты. Удачи. \nОдноглазый."</text>
+		<text>"Ти врятував мене, тепер я хочу повернути борг. Бачу, цей Вовчара міцно в тебе вчепився, але не журися. Ось моя порада: знайди артефакт "Компас". Я чув, що ним володів легендарний сталкер, який заховав цей артефакт десь тут, в околицях села. По нього я, власне, сюди й приперся. "Компас" допоможе тобі знайти просторову аномалію, ввійшовши в яку ти перенесешся у випадкове місце Зони. Ризик є, але все ж краще, ніж щодня бігати під кулями, правда? Отже, ось координати. Удачі. \nОдноокий."</text>
 	</string>
 	<string id="mg_robber_zapiska_name">
-		<text>Записка вора</text>
+		<text>Записка злодія</text>
 	</string>
 	<string id="mg_robber_zapiska_descr">
-		<text>"Тому, кто здесь хабар свой ныкал:\n Чувак, кем бы ты ни был, не серчай, а помни: деньги от продажи того, что здесь лежало, пойдут на пользу бедным. Удачки!\n Подпись: Жиган."</text>
+		<text>"Тому, хто тут свій хабар ховав:\n Чуваче, хто б ти не був, не сердься, а пам'ятай: гроші з продажу того, що тут лежало, підуть на користь бідним. Удачі!\n Підпис: Жиган."</text>
 	</string>
 	<string id="mg_art_robber_npc_pda_name">
-		<text>ПДА Жигана</text>
+		<text>КПК Жигана</text>
 	</string>
 	<string id="mg_art_robber_npc_pda_descr">
-		<text>Среди многочисленных записей о собутыльниках и долгах имеется информация о личном схроне, но она под паролем.</text>
+		<text>Серед численних записів про товаришів по чарці й борги є інформація про особисту схованку, але вона під паролем.</text>
 	</string>
 	<string id="mg_legend_npc_spawn_tip">
-		<text>%c[100,50,250,50]Обнаружен легендарный сталкер. Добавлена метка на карте.%c[default]</text>
+		<text>%c[100,50,250,50]Виявлено легендарного сталкера. Додано позначку на мапі.%c[default]</text>
 	</string>
 	<string id="mg_quest_box_use">
-		<text>Чья-то нычка\n(заперта)</text>
+		<text>Чиясь ничка\n(замкнена)</text>
 	</string>
 	<string id="mg_komp_vzlom_tip1">
-		<text>%c[100,50,250,50]Процесс подбора пароля. Не отключайте девайс от компьютера...%c[default]</text>
+		<text>%c[100,50,250,50]Триває підбір пароля. Не від'єднуйте девайс від комп'ютера...%c[default]</text>
 	</string>
 	<string id="mg_komp_vzlom_tip2">
-		<text>%c[100,50,250,50]Успешно выполнено!%c[default]</text>
+		<text>%c[100,50,250,50]Успішно виконано!%c[default]</text>
 	</string>
 	<string id="mg_komp_vzlom_tip3">
-		<text>%c[255,255,118,118]Подбор пароля: обрыв связи!%c[default]</text>
+		<text>%c[255,255,118,118]Підбір пароля: обрив зв'язку!%c[default]</text>
 	</string>
 	<string id="mg_legend_npc_reward_tip">
-		<text>%c[100,50,250,50]За помощь легендарному сталкеру вы получили уникальный артефакт.%c[default]</text>
+		<text>%c[100,50,250,50]За допомогу легендарному сталкерові ви отримали унікальний артефакт.%c[default]</text>
 	</string>
 	<string id="mg_companion_mob_mark_text">
-		<text>Мутант-помощник</text>
+		<text>Мутант-помічник</text>
 	</string>
 	<string id="kpp_bunker_habar_box_use">
-		<text>Хранилище артефактов\n(в рейд можно взять только один)</text>
+		<text>Сховище артефактів\n(у рейд можна взяти лише один)</text>
 	</string>
 	<string id="mg_courier_pda_name">
-		<text>ПДА курьера</text>
+		<text>КПК кур'єра</text>
 	</string>
 	<string id="mg_courier_pda_descr">
-		<text>Большинство записей владелец успел перед смертью удалить, об этом свидетельствуют кровавые отпечатки пальцев на экране. Однако всё подчистить он не успел: "...теперь идти к этой деревне. Место глухое, к тому же ходят слухи, что здесь в последнее время творится какой-то беспредел. Ладно, я лишь доберусь до условленного места, дождусь посланника от Волчары и поговорю насчёт партии товара. Если этот лысый хрен не соврал, то бабло можно сорвать нехилое. Потом надо будет наведаться к своей нычке и идти на поклон к Боссу. Надеюсь, он будет в хорошем настроении."</text>
+		<text>Більшість записів власник перед смертю встиг видалити, про це свідчать криваві відбитки пальців на екрані. Проте все підчистити він не встиг: "...тепер іти до цього села. Місце глухе, до того ж ходять чутки, що тут останнім часом коїться якийсь безлад. Гаразд, я лише доберуся до умовленого місця, дочекаюся посланця від Вовчари й поговорю щодо партії товару. Якщо цей лисий хрін не збрехав, то бабла можна зірвати чимало. Потім треба буде навідатися до своєї нички й іти на уклін до Боса. Сподіваюся, він буде в доброму гуморі."</text>
 	</string>
 	<string id="mg_wolf_planshet_name">
 		<text>Компромат</text>
 	</string>
 	<string id="mg_wolf_planshet_descr">
-		<text>Планшет с фотоматериалами, аудиозаписями и документами, свидетельствующими о том, что Волчара занимался хищениями оружия и снаряжения со складов компании AD-production. Все материалы собраны курьером. Очевидно, что он был на самом деле агентом AD-production, задача которого состояла в получении информации о Волчаре. Компромат подробный и обширный, достаточный для того, чтобы создать проходимцу большие проблемы. Также есть информация о том, что Волчара успел завладеть и артефактом "Компас", спрятав его в схроне с контрабандой.</text>
+		<text>Планшет із фотоматеріалами, аудіозаписами й документами, що свідчать про те, що Вовчара розкрадав зброю та спорядження зі складів компанії AD-production. Усі матеріали зібрав кур'єр. Очевидно, насправді він був агентом AD-production, завданням якого було добути інформацію про Вовчару. Компромат докладний і великий, його досить, щоб створити пройдисвітові великі проблеми. Також є інформація, що Вовчара встиг заволодіти й артефактом "Компас", сховавши його в схованці з контрабандою.</text>
 	</string>
 	<string id="mg_wolf_map_name">
-		<text>Карта Волчары</text>
+		<text>Мапа Вовчари</text>
 	</string>
 	<string id="mg_wolf_map_descr">
-		<text>Нарисованная вручную карта окрестностей деревни. Есть пометка с подписью: "Дружище Димидрол, послал его заныкать всё как следует, а он взял и гробанулся, потому что костюмчик я ему дал немного неисправный. Что ж, зато ключик от добра похоронил вместе с собой. Так надёжней будет. Лежи, приятель, я скоро вернусь."</text>
+		<text>Намальована вручну мапа околиць села. Є позначка з підписом: "Друзяку Димедрола послав заховати все як слід, а він узяв і гробанувся, бо костюмчик я йому дав трохи несправний. Що ж, зате ключик від добра поховав разом із собою. Так надійніше буде. Лежи, приятелю, я скоро повернуся."</text>
 	</string>
 	<string id="kpp_bunker_chair_rest_tip">
-		<text>Прибухнуть малёхо\n(нужна водка)</text>
+		<text>Трохи бухнути\n(потрібна горілка)</text>
 	</string>
 	<string id="kpp_bunker_drink_think_text">
-		<text>Накатим.</text>
+		<text>Накотимо.</text>
 	</string>
 	<string id="mg_art_robber_tresure_mark_text">
-		<text>Вероятное местонахождение артефакта "Компас"</text>
+		<text>Імовірне місцезнаходження артефакту "Компас"</text>
 	</string>
 	<string id="mg_airdrop_use">
-		<text>Груз с вертолёта\n(забрать содержимое)</text>
+		<text>Вантаж із вертольота\n(забрати вміст)</text>
 	</string>
 	<string id="mg_airdrop_lost">
-		<text>%c[255,255,118,118]Посылка с вертолёта перехвачена! Гладиатор выдвигается к вам.%c[default]</text>
+		<text>%c[255,255,118,118]Посилку з вертольота перехоплено! Гладіатор рушає до вас.%c[default]</text>
 	</string>
 	<string id="mg_wolf_planshet_finded_tip">
-		<text>Получен предмет: планшет.</text>
+		<text>Отримано предмет: планшет.</text>
 	</string>
 	<string id="mg_wolf_map_finded_tip">
-		<text>Получен предмет: карта Волчары.</text>
+		<text>Отримано предмет: мапа Вовчари.</text>
 	</string>
 	<string id="addtask_comp_name1">
-		<text>Деревенский хакер: собрать компьютер</text>
+		<text>Сільський хакер: зібрати комп'ютер</text>
 	</string>
 	<string id="addtask_comp_name2">
-		<text>Деревенский хакер: установить компьютер в убежище</text>
+		<text>Сільський хакер: встановити комп'ютер у сховищі</text>
 	</string>
 	<string id="addtask_comp_name3">
-		<text>Деревенский хакер: поговорить с профессором</text>
+		<text>Сільський хакер: поговорити з професором</text>
 	</string>
 	<string id="addtask_comp_desc1">
-		<text>Если я отыщу где-нибудь старый компьютер, то профессор Каланча сможет починить его и вытаскивать информацию из ПДА мародёров.</text>
+		<text>Якщо я десь знайду старий комп'ютер, професор Каланча зможе полагодити його й витягати інформацію з КПК мародерів.</text>
 	</string>
 	<string id="addtask_comp_desc2">
-		<text>Комплектующие найдены, теперь надо собрать компьютер и установить его на столе в убежище.</text>
+		<text>Комплектуючі знайдено, тепер треба зібрати комп'ютер і встановити його на столі в сховищі.</text>
 	</string>
 	<string id="addtask_comp_desc3">
-		<text>Уведомить профессора о том, что компьютер собран.</text>
+		<text>Повідомити професора, що комп'ютер зібрано.</text>
 	</string>
 	<string id="maroder_random_pda_name">
-		<text>ПДА мародёра</text>
+		<text>КПК мародера</text>
 	</string>
 	<string id="maroder_random_pda_descr">
-		<text>ПДА главаря одной из мелких шаек мародёров, снующих в окрестностях. Содержит информацию, защищённую паролем.</text>
+		<text>КПК ватажка однієї з дрібних банд мародерів, що снують околицями. Містить інформацію, захищену паролем.</text>
 	</string>
 	<string id="random_pda_shron_mark_text">
-		<text>Схрон по наводке из ПДА случайного мародёра</text>
+		<text>Схованка за підказкою з КПК випадкового мародера</text>
 	</string>
 	<string id="Btn_Cancel">
 		<text>Відмінити</text>
@@ -1729,19 +1729,19 @@
 		<text>Рівень</text>
 	</string>
 	<string id="st_client_spawning">
-		<text>Создание объектов</text>
+		<text>Створення об'єктів</text>
 	</string>
 	<string id="st_client_synchronising">
-		<text>Синхронизация</text>
+		<text>Синхронізація</text>
 	</string>
 	<string id="st_creating_new_game">
-		<text>Создание новой игры</text>
+		<text>Створення нової гри</text>
 	</string>
 	<string id="st_loading_ai_objects">
 		<text>Завантаження ШІ об'єктів</text>
 	</string>
 	<string id="st_loading_alife_simulator">
-		<text>Загрузка симуляции жизни</text>
+		<text>Завантаження симуляції життя</text>
 	</string>
 	<string id="st_loading_cform">
 		<text>Завантаження форми об'єктів</text>
@@ -1789,10 +1789,10 @@
 		<text>карбованців.</text>
 	</string>
 	<string id="st_server_connecting">
-		<text>Подключение</text>
+		<text>Під'єднання</text>
 	</string>
 	<string id="st_server_starting">
-		<text>Запуск игры</text>
+		<text>Запуск гри</text>
 	</string>
 	<string id="st_validating_cdkey">
 		<text>Перевірка ключа</text>
@@ -1807,43 +1807,43 @@
 		<text>Полагодити</text>
 	</string>
 	<string id="ui_inv_repair2">
-		<text>Починить снаряжение?</text>
+		<text>Полагодити спорядження?</text>
 	</string>
 	<string id="ui_inv_repair3">
-		<text>У вас нет набора для ремонта оружия.</text>
+		<text>У вас немає набору для ремонту зброї.</text>
 	</string>
 	<string id="ui_inv_repair4">
-		<text>У вас нет набора для ремонта брони.</text>
+		<text>У вас немає набору для ремонту броні.</text>
 	</string>
 	<string id="ui_inv_repair_outf1">
-		<text>Для ремонта необходимы: Вставки из кожи, Прорезиненная ткань.</text>
+		<text>Для ремонту потрібні: Вставки зі шкіри, Прогумована тканина.</text>
 	</string>
 	<string id="ui_inv_repair_outf2">
-		<text>Для ремонта необходимы: Набор туриста, Прорезиненная ткань.</text>
+		<text>Для ремонту потрібні: Набір туриста, Прогумована тканина.</text>
 	</string>
 	<string id="ui_inv_repair_outf3">
-		<text>Для ремонта необходимы: Синтетическая подкладка, Прорезиненная ткань.</text>
+		<text>Для ремонту потрібні: Синтетична підкладка, Прогумована тканина.</text>
 	</string>
 	<string id="ui_inv_repair_outf4">
-		<text>Для ремонта необходимы: Подкладка под броню, Листы брони.</text>
+		<text>Для ремонту потрібні: Підкладка під броню, Листи броні.</text>
 	</string>
 	<string id="ui_inv_repair_outf5">
-		<text>Для ремонта необходимы: Подкладка под броню, Листы брони.</text>
+		<text>Для ремонту потрібні: Підкладка під броню, Листи броні.</text>
 	</string>
 	<string id="ui_inv_repair_outf6">
-		<text>Для ремонта необходимы: Алюминиевая арматура, Армирующий материал.</text>
+		<text>Для ремонту потрібні: Алюмінієва арматура, Армувальний матеріал.</text>
 	</string>
 	<string id="ui_inv_repair_outf7">
-		<text>Для ремонта необходимы: Усовершенствованные фильтры.</text>
+		<text>Для ремонту потрібні: Удосконалені фільтри.</text>
 	</string>
 	<string id="ui_inv_repair_outf8">
-		<text>Для ремонта необходимы: Листы брони.</text>
+		<text>Для ремонту потрібні: Листи броні.</text>
 	</string>
 	<string id="ui_inv_repair_outf9">
-		<text>Для ремонта необходимы: Полимерные материалы.</text>
+		<text>Для ремонту потрібні: Полімерні матеріали.</text>
 	</string>
 	<string id="ui_inv_repair_outf10">
-		<text>Для ремонта необходимы: Титановые элементы.</text>
+		<text>Для ремонту потрібні: Титанові елементи.</text>
 	</string>
 	<string id="ui_st_cant_run_r2">
 		<text>Ви не можете запустити другий рендер на Вашому комп'ютері</text>
@@ -1945,7 +1945,7 @@
 		<text>Репутація</text>
 	</string>
 	<string id="ui_st_secs">
-		<text>сек.</text>
+		<text>с</text>
 	</string>
 	<string id="ui_st_select_one_map">
 		<text>Будь ласка, виберіть хоча б одну мапу</text>
@@ -2218,7 +2218,7 @@
 		<text>Блокнот</text>
 	</string>
 	<string id="st_note_added_text">
-		<text>Добавлена запись: %s</text>
+		<text>Додано запис: %s</text>
 	</string>
 	<string id="st_note_added_unknown">
 		<text>записка</text>

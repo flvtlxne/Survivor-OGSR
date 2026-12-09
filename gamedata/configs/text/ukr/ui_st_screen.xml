@@ -88,7 +88,7 @@
 		<text>Потрібний код</text>
 	</string>
 	<string id="jup_b205_tip_door_decode">
-		<text>Ввести код ($$ACTION_USE$$)</text>
+		<text>Увести код ($$ACTION_USE$$)</text>
 	</string>
 	<string id="jup_b206_use_plant">
 		<text>Зірвати рослину ($$ACTION_USE$$)</text>
