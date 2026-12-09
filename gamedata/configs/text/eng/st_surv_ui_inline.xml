@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_ui_master_mode">
+		<text>"Master" Mode</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_name">
+		<text>YOU DIED</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_text1">
+		<text>The run is over. You can start the mode again or quit to the main menu.</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_btn_1">
+		<text>TRY AGAIN</text>
+	</string>
+	<string id="surv_ui_after_death_master_interface_btn_2">
+		<text>MAIN MENU</text>
+	</string>
+	<string id="surv_ui_comp_interface_auto_static">
+		<text>Random tasks</text>
+	</string>
+	<string id="surv_ui_comp_interface_name">
+		<text>COMPUTER</text>
+	</string>
+	<string id="surv_ui_comp_interface_text1">
+		<text>Cancel the current random tasks and get a new batch?</text>
+	</string>
+	<string id="surv_ui_btn_yes">
+		<text>YES</text>
+	</string>
+	<string id="surv_ui_btn_no">
+		<text>NO</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_auto_static">
+		<text>Zone border</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_name">
+		<text>ESCAPE ATTEMPT</text>
+	</string>
+	<string id="surv_ui_exit_location_interface_text1">
+		<text>Leave the Exclusion Zone?</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_auto_static">
+		<text>Chemistry table</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_name">
+		<text>LAB</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_text1">
+		<text>Chemicals and other substances can be turned into medical supplies. Click a line to make it; the square lights up when you have everything you need in your backpack.</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint1">
+		<text>antiseptic + bandage</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint2">
+		<text>antiseptic + bandage + tourniquet</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint3">
+		<text>rags + antiseptic</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint4">
+		<text>syringe + injection solution + iodine</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint5">
+		<text>syringe + injection solution + antiseptic</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint6">
+		<text>caffeine + meldonium + hematogen</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint7">
+		<text>syringe + injection solution + charcoal</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_hint8">
+		<text>yeast + sugar</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_1">
+		<text>Homemade medkit</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_2">
+		<text>Improved medkit</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_3">
+		<text>Bandage</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_4">
+		<text>Anti-rad</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_5">
+		<text>Serum</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_6">
+		<text>Stimulant</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_7">
+		<text>Neutralizer</text>
+	</string>
+	<string id="surv_ui_laboratory_interface_btn_8">
+		<text>Mash</text>
+	</string>
+	<string id="surv_ui_btn_exit">
+		<text>EXIT</text>
+	</string>
+	<string id="surv_ui_maroder_icon_name">
+		<text>Marauder</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_auto_static">
+		<text>Weapon assembly</text>
+	</string>
+	<string id="surv_ui_workshop">
+		<text>WORKSHOP</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_text1">
+		<text>A full set of components can be assembled into a weapon. Components are usually found in crates at marauder camps and in named stashes. The square lights up when you have the whole set.</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_3">
+		<text>TOZ-34</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_4">
+		<text>AKS-74U</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_5">
+		<text>AKM</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_7">
+		<text>VSS "Vintorez"</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_8">
+		<text>PP-19 "Bizon"</text>
+	</string>
+	<string id="surv_ui_mechanical_construct_btn_9">
+		<text>Saiga-12K</text>
+	</string>
+	<string id="surv_ui_btn_back">
+		<text>BACK</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_auto_static">
+		<text>Workbench</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_text1">
+		<text>Here you can repair, modify, assemble and strip your weapons for parts. The parts come in handy later for repairing damaged guns. Upgrades require consumables.</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_1">
+		<text>DISASSEMBLY</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_2">
+		<text>ASSEMBLY</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_3">
+		<text>UPGRADE AND REPAIR</text>
+	</string>
+	<string id="surv_ui_mechanical_interface_btn_4">
+		<text>OTHER</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static">
+		<text>Other</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_2">
+		<text>Courier's case</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_3">
+		<text>Repair parts (3 sets)</text>
+	</string>
+	<string id="surv_ui_mechanical_others_auto_static_4">
+		<text>Any three armor consumables</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text1">
+		<text>Put together kits for repairing vehicles, weapons, armor and more. The square lights up when you have all the parts in your backpack.</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text2">
+		<text>Bearings + oil + grease + wrench set + wiring + jack + WD-40 + battery + tire</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_1">
+		<text>CAR REPAIR KIT</text>
+	</string>
+	<string id="surv_ui_mechanical_others_text3">
+		<text>Gas canister + battery + wiring</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_2">
+		<text>HOMEMADE BOMB</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_3">
+		<text>CRACK THE COURIER'S CASE</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_5">
+		<text>WEAPON REPAIR KIT</text>
+	</string>
+	<string id="surv_ui_mechanical_others_btn_4">
+		<text>ARMOR REPAIR KIT</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_auto_static">
+		<text>Weapon disassembly</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_text1">
+		<text>Stripping a weapon gives you sets of parts. Three sets make one repair kit. Weapons in your slots can't be stripped.</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_1">
+		<text>Fort-12</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_2">
+		<text>APB</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_3">
+		<text>BM-16 Sawed-off</text>
+	</string>
+	<string id="surv_ui_mechanical_take_apart_btn_all">
+		<text>STRIP ALL</text>
+	</string>
+	<string id="surv_ui_incoming_call">
+		<text>Incoming call</text>
+	</string>
+	<string id="surv_ui_radio">
+		<text>RADIO</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface1_text1">
+		<text>Greetings, soldier. How you feeling?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface1_btn_1">
+		<text>1. I'm fine. Who am I talking to?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_text1">
+		<text>Call me your savior. Why? Because I'm the one who can get you out of the Zone and back to the outside world safe and sound. All I want in return is one thing: the memory unit you've got on you. How's that sound?</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_btn_1">
+		<text>1. I'll have to pass.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface2_btn_2">
+		<text>2. Gladly.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_text1">
+		<text>Think it over. We've been watching you and your buddy, and we know you're a decent fighter, but we're pros, way better than you. Last chance: hand that thing over!</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_btn_1">
+		<text>1. No. That would be treason.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface3_btn_2">
+		<text>2. Fine, you win.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface4_text1">
+		<text>Sorry, then. Nothing personal.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface4_btn_1">
+		<text>1. Have it your way.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface5_text1">
+		<text>Great, then stay where you are. We're on our way.</text>
+	</string>
+	<string id="surv_ui_merc_radio_interface5_btn_1">
+		<text>1. Okay, I'll wait.</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_name">
+		<text>CHOOSE A DROP POINT</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_text1">
+		<text>The most thrilling contest there is, and the prize is your life! You can pick the point if you carry Degtyarev's talisman; otherwise you get a random spot.</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_1">
+		<text>Helicopter</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_2">
+		<text>Hermit's House</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_3">
+		<text>Grachi Village</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_4">
+		<text>Cemetery</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_5">
+		<text>Checkpoint</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_6">
+		<text>Ravine</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_7">
+		<text>Repair Depot</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_8">
+		<text>Forest Camp</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_9">
+		<text>Radiation Hotspot</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_10">
+		<text>Islet</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_11">
+		<text>Hilltop Grove</text>
+	</string>
+	<string id="surv_ui_mg_start_interface_btn_12">
+		<text>RANDOM SPOT</text>
+	</string>
+	<string id="surv_ui_position_informer_levelname">
+		<text>Level - </text>
+	</string>
+	<string id="surv_ui_position_informer_gamevertexid">
+		<text>Game vertex - </text>
+	</string>
+	<string id="surv_ui_position_informer_levelvertexid">
+		<text>Level vertex - </text>
+	</string>
+	<string id="surv_ui_position_informer_position">
+		<text>Position - </text>
+	</string>
+	<string id="surv_ui_position_informer_direction">
+		<text>Direction - </text>
+	</string>
+	<string id="surv_ui_position_informer_btn_show">
+		<text>Show</text>
+	</string>
+	<string id="surv_ui_position_informer_btn_q">
+		<text>Exit</text>
+	</string>
+	<string id="surv_ui_position_informer_btn_s">
+		<text>Save</text>
+	</string>
+	<string id="surv_ui_position_informer_caption1">
+		<text>You can save the position data, enter a name!</text>
+	</string>
+	<string id="surv_ui_position_informer_caption2">
+		<text>Name - </text>
+	</string>
+	<string id="surv_ui_secret_interface_auto_static">
+		<text>For debugging</text>
+	</string>
+	<string id="surv_ui_secret_interface_auto_static_2">
+		<text>Actions:</text>
+	</string>
+	<string id="surv_ui_secret_interface_name">
+		<text>CHEAT MENU</text>
+	</string>
+	<string id="surv_ui_secret_interface_text1">
+		<text>Go to:</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_11">
+		<text>Grove</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_12">
+		<text>Spawn</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_13">
+		<text>Heal</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_14">
+		<text>Info portion</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_15">
+		<text>Kill mutants</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_16">
+		<text>Kill NPCs</text>
+	</string>
+	<string id="surv_ui_secret_interface_btn_17">
+		<text>God mode</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_auto_static">
+		<text>REST</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_btn_sleep">
+		<text>SLEEP</text>
+	</string>
+	<string id="surv_ui_sleep_dialog_btn_cancel">
+		<text>CANCEL</text>
+	</string>
+	<string id="surv_ui_sleep_format">
+		<text>Sleep: %d h</text>
+	</string>
+</string_table>

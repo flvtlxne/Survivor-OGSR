@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="ls_header">
+		<text>"TIPS FOR THE SURVIVOR"</text>
+	</string>
+	<string id="ls_tip_number">
+		<text>Tip #</text>
+	</string>
+	<string id="ls_tip_1">
+		<text>Vodka doesn't just flush some of the radiation out of the hero's body, it also takes the edge off built-up stress.</text>
+	</string>
+	<string id="ls_tip_2">
+		<text>Weapons, protective suits and helmets can be improved at the workshops in some camps.</text>
+	</string>
+	<string id="ls_tip_3">
+		<text>The PDA filters let you hide and show different types of map markers. The filter buttons are between the map and the active task line.</text>
+	</string>
+	<string id="ls_tip_4">
+		<text>Find and tame Bitch, and you won't have to worry about marauders robbing your shelter. She'll also help you sniff out stashes.</text>
+	</string>
+	<string id="ls_tip_5">
+		<text>Shooting an enemy with a suppressed weapon deals extra damage, as long as he hasn't spotted you first.</text>
+	</string>
+	<string id="ls_tip_6">
+		<text>Tired of refueling the diesel for the hundredth time? Fix the wind turbine at the shelter.</text>
+	</string>
+	<string id="ls_tip_7">
+		<text>You can get fuel for the generator at the repair depot.</text>
+	</string>
+	<string id="ls_tip_8">
+		<text>Marauders' weapons are usually in sorry shape.</text>
+	</string>
+	<string id="ls_tip_9">
+		<text>Marauders scour every corner of the Zone and often turn up rare and valuable items and materials.</text>
+	</string>
+	<string id="ls_tip_10">
+		<text>Food doesn't just fill your belly, it also helps your health a bit.</text>
+	</string>
+	<string id="ls_tip_11">
+		<text>Heading out on a long trip? Pack some grub. Being really hungry slows down stamina recovery.</text>
+	</string>
+	<string id="ls_tip_12">
+		<text>Marauder couriers are very careful and won't let you get close. Better sneak up on them from behind or use a long-range weapon.</text>
+	</string>
+	<string id="ls_tip_13">
+		<text>The hungrier you are, the slower your stamina recovers.</text>
+	</string>
+	<string id="ls_tip_14">
+		<text>Coming back from a good run with a valuable artifact or a quest item? Be ready for an ambush.</text>
+	</string>
+	<string id="ls_tip_15">
+		<text>To get your hands on new weapons, take jobs clearing marauders out of their spots and search the crates at key locations.</text>
+	</string>
+	<string id="ls_tip_16">
+		<text>Sick and tired of running around the Zone shooting at everything that moves? Try drinking yourself silly. It might lead to some unusual consequences...</text>
+	</string>
+	<string id="ls_tip_17">
+		<text>Got a pile of junk you don't need? Burn it in the stove.</text>
+	</string>
+	<string id="ls_tip_18">
+		<text>You can learn important things from the personal notebook in your inventory.</text>
+	</string>
+	<string id="ls_tip_19">
+		<text>Kill any of the five especially dangerous marauder bosses to get a tough new suit.</text>
+	</string>
+	<string id="ls_tip_20">
+		<text>Marauders are dangerous up close. Keep your distance, or they might jump you with knives.</text>
+	</string>
+	<string id="ls_tip_21">
+		<text>To repair a weapon, suit or helmet, find a workshop, pick the item in the upgrade window and press the repair button.</text>
+	</string>
+	<string id="ls_tip_22">
+		<text>Marauders usually move in groups of 5-8. Kill the group leader and some of them might chicken out and run.</text>
+	</string>
+	<string id="ls_tip_23">
+		<text>If "Save only at base" is turned on in the options, saves made outside the safe zone (the shelter) won't work.</text>
+	</string>
+	<string id="ls_tip_24">
+		<text>The dwarf helper is good at grabbing valuable loot in fights with marauders.</text>
+	</string>
+	<string id="ls_tip_25">
+		<text>Marauder stashes sometimes hold weapon components. You can put them together into working guns at the workshop.</text>
+	</string>
+	<string id="ls_tip_26">
+		<text>You need repair kits to fix weapons or armor. You get them by stripping damaged weapons at workshops.</text>
+	</string>
+	<string id="ls_tip_27">
+		<text>Artifacts usually don't stay put and slowly drift around inside anomalous areas. Follow one blindly and you can easily walk right into an anomaly.</text>
+	</string>
+	<string id="ls_tip_28">
+		<text>Some stalkers may offer to sell you information or unique goods, or put in an order for a specific artifact.</text>
+	</string>
+	<string id="ls_tip_29">
+		<text>To modify weapons or armor, you need consumables. You can find them on marauders' bodies.</text>
+	</string>
+	<string id="ls_tip_30">
+		<text>After an Emission, new artifacts can show up in areas you've already explored.</text>
+	</string>
+	<string id="ls_tip_31">
+		<text>Don't let marauders into your shelter, or they might steal your stuff.</text>
+	</string>
+	<string id="ls_tip_32">
+		<text>In a deserted part of the Zone you can starve to death. Food can be found on dead enemies or in marauder stashes.</text>
+	</string>
+	<string id="ls_tip_33">
+		<text>To avoid lugging extra weight around, leave your things in the personal box at the camp. These boxes are usually close to where you rest.</text>
+	</string>
+	<string id="ls_tip_34">
+		<text>If you run into a marauder killer, be careful and don't let him get close.</text>
+	</string>
+	<string id="ls_tip_35">
+		<text>Got irradiated and have no meds? Try making some yourself out of what you already have. That's what the "lab" is for.</text>
+	</string>
+	<string id="ls_tip_36">
+		<text>Once back at camp, it's a good idea to repair your gear and get some rest. While you sleep, something new is bound to happen in the Zone.</text>
+	</string>
+	<string id="ls_tip_37">
+		<text>Playing the guitar at the shelter not only kills time, it also takes the edge off stress (especially after a drink or two).</text>
+	</string>
+	<string id="ls_tip_38">
+		<text>Besides ammo and weapons, dead enemies can carry other valuables, like consumables for modifications.</text>
+	</string>
+	<string id="ls_tip_39">
+		<text>Some key locations have cars. Fix them up and getting around the area becomes faster and easier.</text>
+	</string>
+	<string id="ls_tip_40">
+		<text>Want a drink, but there's no vodka handy? Fire up the moonshine still at the shelter.</text>
+	</string>
+	<string id="ls_tip_41">
+		<text>If the hero kills too many people, his stress level goes up, and that can lead to bad things. Booze and rest in a safe place help relieve stress.</text>
+	</string>
+	<string id="ls_tip_42">
+		<text>Want to take out a marauder boss fast? Go for the head.</text>
+	</string>
+	<string id="ls_tip_43">
+		<text>Kill a marauder boss and you may find info on his body about a personal stash full of valuable loot.</text>
+	</string>
+</string_table>

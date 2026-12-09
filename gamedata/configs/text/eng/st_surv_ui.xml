@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="st_surv_upgr_no_part">
+		<text>No part</text>
+	</string>
+	<string id="st_surv_upgr_no_parts">
+		<text>No suitable parts</text>
+	</string>
+	<string id="st_surv_inv_equipment">
+		<text>GEAR</text>
+	</string>
+	<string id="st_surv_inv_backpack">
+		<text>BACKPACK</text>
+	</string>
+	<string id="st_surv_inv_loot">
+		<text>CONTENTS</text>
+	</string>
+	<string id="st_surv_inv_weapon1">
+		<text>WEAPON 1</text>
+	</string>
+	<string id="st_surv_inv_weapon2">
+		<text>WEAPON 2</text>
+	</string>
+	<string id="st_surv_inv_helmet">
+		<text>HELMET</text>
+	</string>
+	<string id="st_surv_inv_detector">
+		<text>DETECTOR</text>
+	</string>
+	<string id="st_surv_inv_outfit">
+		<text>ARMOR</text>
+	</string>
+	<string id="st_surv_inv_pistol">
+		<text>PISTOL</text>
+	</string>
+	<string id="st_surv_inv_health">
+		<text>HEALTH</text>
+	</string>
+	<string id="st_surv_inv_weight">
+		<text>Weight</text>
+	</string>
+	<string id="st_surv_condition">
+		<text>Condition</text>
+	</string>
+	<string id="st_surv_upg_title">
+		<text>MODIFICATION</text>
+	</string>
+	<string id="st_surv_upg_repair">
+		<text>REPAIR</text>
+	</string>
+	<string id="st_surv_addons">
+		<text>%c[255,201,168,76]Attachments:\n%c[default]</text>
+	</string>
+	<string id="st_surv_rnd_tasks_caption">
+		<text>Additional tasks received.</text>
+	</string>
+	<string id="st_surv_rnd_tasks_text">
+		<text>Check your PDA for the full list.</text>
+	</string>
+</string_table>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="credits_1">
+		<text>Author of the mod "Survivor: Escape from the Zone":</text>
+	</string>
+	<string id="credits_2">
+		<text>Jek@n_Limon</text>
+	</string>
+	<string id="credits_3">
+		<text>The author would like to thank:</text>
+	</string>
+	<string id="credits_4">
+		<text>AMK-team\nPUNK-398\nGaz1k\nBAC-9FLCL\nArtos\nTopSecret (lead tester)\nVampirnik77\nGe_Jorje (SGM mod)\nVlador\nRafael\nMurrrchik\nDiesel</text>
+	</string>
+	<string id="credits_5">
+		<text>And GSC Game World for a cult classic.</text>
+	</string>
+	<string id="credits_6">
+		<text>See you in the Zone.</text>
+	</string>
+</string_table>

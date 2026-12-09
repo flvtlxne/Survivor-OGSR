@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="windows-1251" ?>
+<?xml version="1.0" encoding="windows-1251"?>
 <string_table>
 	<string id="Clear">
 		<text>Clear</text>
@@ -466,7 +466,7 @@
 		<text>Do you really want to delete this file?</text>
 	</string>
 	<string id="ui_mm_detail_density">
-		<text>Grass detail density</text>
+		<text>Grass Density</text>
 	</string>
 	<string id="ui_mm_difficulty">
 		<text>Difficulty</text>
@@ -499,7 +499,7 @@
 		<text>Gamma</text>
 	</string>
 	<string id="ui_mm_geometry_lod">
-		<text>Object detail</text>
+		<text>Detailing of distant objects</text>
 	</string>
 	<string id="ui_mm_invert_mouse">
 		<text>Invert mouse</text>
@@ -563,9 +563,6 @@
 	</string>
 	<string id="ui_mm_novice">
 		<text>Rookie</text>
-	</string>
-	<string id="ui_mm_npc_torch">
-		<text>NPC flashlights</text>
 	</string>
 	<string id="ui_mm_options">
 		<text>OPTIONS</text>
@@ -667,10 +664,10 @@
 		<text>Stalker</text>
 	</string>
 	<string id="ui_mm_sun_quality">
-		<text>Shadow quality</text>
+		<text>Soft sun shadows</text>
 	</string>
 	<string id="ui_mm_sun_shafts">
-		<text>Sun rays</text>
+		<text>Sun Shafts type</text>
 	</string>
 	<string id="ui_mm_supersample">
 		<text>Antialiasing</text>
@@ -777,6 +774,36 @@
 	<string id="ui_mm_quick_save_count">
 		<text>Quicksave slots</text>
 	</string>
+	<string id="ui_mm_base_save_only">
+		<text>Save only at base</text>
+	</string>
+	<string id="ui_mm_achievement_progress">
+		<text>Achievement progress</text>
+	</string>
+	<string id="ui_mm_press_any_key">
+		<text>PRESS ANY KEY</text>
+	</string>
+	<string id="ui_mm_continue">
+		<text>Continue</text>
+	</string>
+	<string id="ui_mm_load_short">
+		<text>Load</text>
+	</string>
+	<string id="ui_mm_save_short">
+		<text>Save</text>
+	</string>
+	<string id="ui_mm_last_save_full">
+		<text>Last save</text>
+	</string>
+	<string id="ui_mm_options_short">
+		<text>Options</text>
+	</string>
+	<string id="ui_mm_main_menu">
+		<text>Main menu</text>
+	</string>
+	<string id="ui_mm_exit">
+		<text>Exit</text>
+	</string>
 	<string id="ui_mm_r1_detail_textures">
 		<text>Detailed textures</text>
 	</string>
@@ -847,7 +874,7 @@
 		<text>SSAO mode</text>
 	</string>
 	<string id="ui_mm_ssao">
-		<text>default</text>
+		<text>AO Quality</text>
 	</string>
 	<string id="ui_mm_hdao">
 		<text>HDAO</text>
@@ -939,13 +966,9 @@
 	<string id="ui_mm_confirm_changes">
 		<text>Apply changes? All changes will be reverted in</text>
 	</string>
-
-	<!-- OGSR SETTINGS LOCALE -->
-
 	<string id="ui_st_money_descr">
 		<text>RU</text>
 	</string>
-
 	<string id="ui_mm_fps_lock">
 		<text>FPS Limit</text>
 	</string>
@@ -967,7 +990,6 @@
 	<string id="ui_mm_always_active">
 		<text>Disable pause on Alt + Tab</text>
 	</string>
-
 	<string id="ui_mm_fov">
 		<text>Field of View (FOV)</text>
 	</string>
@@ -979,6 +1001,9 @@
 	</string>
 	<string id="st_opt_dlss">
 		<text>NVIDIA DLSS</text>
+	</string>
+	<string id="st_opt_fsr3">
+		<text>AMD FSR3</text>
 	</string>
 	<string id="ui_mm_dlss_quality">
 		<text>DLSS quality</text>
@@ -1036,9 +1061,6 @@
 	</string>
 	<string id="st_opt_fsr3_ultra_performance">
 		<text>Ultra Performance</text>
-	</string>
-	<string id="st_opt_fsr3">
-		<text>AMD FSR3</text>
 	</string>
 	<string id="st_opt_taa">
 		<text>TAA</text>
@@ -1120,7 +1142,7 @@
 	</string>
 	<string id="ui_mm_detail_distance">
 		<text>Grass draw distance</text>
-	</string>	
+	</string>
 	<string id="ui_mm_detail_scale">
 		<text>Grass height</text>
 	</string>
@@ -1150,23 +1172,22 @@
 	</string>
 	<string id="ui_mm_mblur">
 		<text>Motion blur</text>
-    </string>
-    <string id="ui_mm_mblur_param">
+	</string>
+	<string id="ui_mm_mblur_param">
 		<text>Motion blur intensity</text>
-    </string>
+	</string>
 	<string id="ui_mm_mask">
 		<text>Helmet effect</text>
-    </string>
+	</string>
 	<string id="ui_mm_visor_refl">
 		<text>Reflections in the helmet</text>
-    </string>
+	</string>
 	<string id="ui_mm_rain_drops">
 		<text>Drops on helmet</text>
-    </string>
+	</string>
 	<string id="ui_mm_volumetric_smoke">
 		<text>Volumetric smoke</text>
-    </string>
-
+	</string>
 	<string id="ui_mm_font_scale_x">
 		<text>Fonts width</text>
 	</string>
@@ -1185,7 +1206,6 @@
 	<string id="ui_mm_switch_slot">
 		<text>Switching the slot using the mouse wheel</text>
 	</string>
-
 	<string id="kb_hide_hud">
 		<text>Hide HUD</text>
 	</string>
@@ -1201,7 +1221,6 @@
 	<string id="kb_cam_2">
 		<text>Third-person view</text>
 	</string>
-
 	<string id="ui_mm_st_check_btn_on">
 		<text>Enabled</text>
 	</string>
@@ -1214,7 +1233,6 @@
 	<string id="ui_mm_opt_warn_yellow">
 		<text>Option with increased load on the hardware</text>
 	</string>
-	
 	<string id="ui_mm_opt_caption_video_1">
 		<text>Screen parameters</text>
 	</string>
@@ -1260,7 +1278,6 @@
 	<string id="ui_mm_opt_caption_gameplay_3">
 		<text>HUD Settings</text>
 	</string>
-
 	<string id="video_settings_desc_61">
 		<text>It makes sense to increase the viewing angle for wide monitors and depending on individual preferences.</text>
 	</string>
@@ -1277,7 +1294,7 @@
 		<text>Tessellation increases the quality of low-polygonal models of NPS, monsters, hands of the actor, animated objects (bottles, etc.). The angular models become more smoothed.</text>
 	</string>
 	<string id="video_settings_desc_19">
-        <text>This setting switches the anti-aliasing type. Available options are NVIDIA DLSS (Deep learning super sampling), AMD FSR3 (FidelityFX Super Resolution 3), TAA (Temporal anti-aliasing), SMAA (Subpixel Morphological AntiAliasing). \n \nNVIDIA DLSS (Deep Learning Super Sampling) is a revolutionary AI-powered rendering technology that improves graphics quality by using specialized tensor cores in GeForce RTX graphics cards. The technology became available in desktop and mobile graphics cards with the arrival of the RTX20 series. Anti-aliasing using DLSS produces results superior in quality to MSAA 8x, without causing performance drops. \n \nFSR is a less demanding and lower quality analogue from AMD. FSR 3.0 is supported by all AMD graphics cards from the RX 590 and newer (Polaris architecture and above), as well as NVIDIA graphics cards from the GTX 10 series (e.g. GTX 1060) and newer.</text>
+		<text>This setting switches the anti-aliasing type. Available options are NVIDIA DLSS (Deep learning super sampling), AMD FSR3 (FidelityFX Super Resolution 3), TAA (Temporal anti-aliasing), SMAA (Subpixel Morphological AntiAliasing). \n \nNVIDIA DLSS (Deep Learning Super Sampling) is a revolutionary AI-powered rendering technology that improves graphics quality by using specialized tensor cores in GeForce RTX graphics cards. The technology became available in desktop and mobile graphics cards with the arrival of the RTX20 series. Anti-aliasing using DLSS produces results superior in quality to MSAA 8x, without causing performance drops. \n \nFSR is a less demanding and lower quality analogue from AMD. FSR 3.0 is supported by all AMD graphics cards from the RX 590 and newer (Polaris architecture and above), as well as NVIDIA graphics cards from the GTX 10 series (e.g. GTX 1060) and newer.</text>
 	</string>
 	<string id="video_settings_desc_20">
 		<text>Contrast Adaptive Sharpening (CAS) is an AMD technology from the FidelityFX SDK. It's often used in conjunction with uscaling technologies (such as AMD FSR) to compensate for the slight blurring that occurs when rendering at low resolutions. The higher the slider value, the sharper the anti-aliasing will be. At the minimum slider value (0), CAS is not applied at all.</text>
@@ -1345,7 +1362,6 @@
 %c[green] \nTransformer:\nJ - less ghosting, more flicker (NVIDIA recommends K).\nK - 1st-gen transformer, default for DLAA / Quality / Balanced.\nL - 2nd-gen transformer, sharper and slower, default for Ultra Performance (RTX 40+).\nM - 2nd-gen transformer, similar to L but faster, default for Performance (RTX 40+).
 Default follows NVIDIA / driver OTA.</text>
 	</string>
-
 	<string id="ui_mm_minimap">
 		<text>Minimap</text>
 	</string>

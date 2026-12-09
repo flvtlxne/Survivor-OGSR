@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="windows-1251"?>
+<string_table>
+	<string id="surv_npc_mg_scavenger_name">
+		<text>Gladiator</text>
+	</string>
+	<string id="surv_npc_mg_scavenger_bio">
+		<text>Experienced stalker. No detailed information available.</text>
+	</string>
+	<string id="surv_npc_mg_kpp_lider_assistant_name">
+		<text>Wolfman's Aide</text>
+	</string>
+	<string id="surv_npc_mg_agent_courier_name">
+		<text>Mikha Severny</text>
+	</string>
+	<string id="surv_npc_mg_art_robber_npc_name">
+		<text>Hotshot</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc1_name">
+		<text>Uncle Yar</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc2_name">
+		<text>Vano</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc3_name">
+		<text>Cardan</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc4_name">
+		<text>Zulu</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc5_name">
+		<text>Marked One</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc6_name">
+		<text>Nitro</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc7_name">
+		<text>Noah</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc8_name">
+		<text>Scar</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc9_name">
+		<text>Strider</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc10_name">
+		<text>Novikov</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc11_name">
+		<text>Sokolov</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc12_name">
+		<text>Father Valerian</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc13_name">
+		<text>Yoga</text>
+	</string>
+	<string id="surv_npc_mg_legend_npc14_name">
+		<text>Major Degtyarev</text>
+	</string>
+	<string id="surv_npc_mg_companion1_name">
+		<text>One-Eye</text>
+	</string>
+	<string id="surv_npc_mg_kpp_guard1_name">
+		<text>Company Guard</text>
+	</string>
+	<string id="surv_npc_mg_kpp_boss_name">
+		<text>Wolfman</text>
+	</string>
+	<string id="surv_npc_quest_sniper2_name">
+		<text>Sniper</text>
+	</string>
+	<string id="surv_npc_quest_sniper_maroder1_name">
+		<text>Raspy</text>
+	</string>
+	<string id="surv_npc_quest_sniper_maroder2_name">
+		<text>Creep</text>
+	</string>
+	<string id="surv_npc_karlik_npc_name">
+		<text>Dwarf</text>
+	</string>
+	<string id="surv_npc_karlik_npc_bio">
+		<text>A freak</text>
+	</string>
+	<string id="surv_npc_karlik_psyzone_zomb1_name">
+		<text>Dwarf's Servant</text>
+	</string>
+	<string id="surv_npc_lw_scientist_name">
+		<text>Professor</text>
+	</string>
+	<string id="surv_npc_lw_mad_npc_name">
+		<text>Weirdo</text>
+	</string>
+	<string id="surv_npc_lw_stranger_name">
+		<text>Stranger</text>
+	</string>
+	<string id="surv_npc_lw_newbie_name">
+		<text>Kolyan</text>
+	</string>
+	<string id="surv_npc_arthunter_friend_name">
+		<text>Shurik</text>
+	</string>
+	<string id="surv_npc_razlom_wound_maroder_name">
+		<text>Vasya Blokh</text>
+	</string>
+	<string id="surv_npc_btr_seif_maroder_name">
+		<text>Safecracker</text>
+	</string>
+	<string id="surv_npc_maroder_killer1_name">
+		<text>Kamikaze Cutthroat</text>
+	</string>
+	<string id="surv_npc_traktor_npc_name">
+		<text>Some Guy</text>
+	</string>
+	<string id="surv_npc_village_roof_maroder_name">
+		<text>Scavenger</text>
+	</string>
+	<string id="surv_npc_maroder_zavhoz_name">
+		<text>Quartermaster</text>
+	</string>
+	<string id="surv_npc_zavhoz_friend_name">
+		<text>Junkie</text>
+	</string>
+	<string id="surv_npc_lost_soldier_name">
+		<text>Lieutenant Mikheev</text>
+	</string>
+	<string id="surv_npc_shron_merc_lider_name">
+		<text>Buzzard</text>
+	</string>
+	<string id="surv_npc_shron_merc_guard_name">
+		<text>Mercenary</text>
+	</string>
+	<string id="surv_npc_kpp_merc_lider_name">
+		<text>Condor</text>
+	</string>
+	<string id="surv_npc_sbu_comand_lider_name">
+		<text>Lieutenant Degtyarev</text>
+	</string>
+	<string id="surv_npc_sbu_comand_sold_name">
+		<text>SBU Agent</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder1_name">
+		<text>Rat</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder2_name">
+		<text>Pickaxe</text>
+	</string>
+	<string id="surv_npc_hostage_scenar_maroder3_name">
+		<text>Nail</text>
+	</string>
+	<string id="surv_npc_ambush_scenar_maroder_guard1_name">
+		<text>Guard</text>
+	</string>
+	<string id="surv_npc_scaner_maroder1_name">
+		<text>Brash</text>
+	</string>
+	<string id="surv_npc_workshop_scenar_maroder_guard1_name">
+		<text>Bodyguard</text>
+	</string>
+	<string id="surv_npc_mechanical_npc1_name">
+		<text>Workshop</text>
+	</string>
+	<string id="surv_npc_helicrash_body1_name">
+		<text>Sergeant Lykov</text>
+	</string>
+	<string id="surv_npc_helicrash_body2_name">
+		<text>Major Dubchenko</text>
+	</string>
+	<string id="surv_npc_helicrash_body3_name">
+		<text>Lieutenant Shchukin</text>
+	</string>
+	<string id="surv_npc_mi24_body1_name">
+		<text>Lieutenant Sukhomlin</text>
+	</string>
+	<string id="surv_npc_marouder_lider1_name">
+		<text>Gramps</text>
+	</string>
+	<string id="surv_npc_marouder_lider2_name">
+		<text>Cocky</text>
+	</string>
+	<string id="surv_npc_marouder_lider3_name">
+		<text>Gogi</text>
+	</string>
+	<string id="surv_npc_marouder_lider4_name">
+		<text>Surgeon</text>
+	</string>
+	<string id="surv_npc_marouder_lider5_name">
+		<text>Noggin</text>
+	</string>
+	<string id="surv_npc_actor_enemy1_name">
+		<text>Engineer</text>
+	</string>
+</string_table>
