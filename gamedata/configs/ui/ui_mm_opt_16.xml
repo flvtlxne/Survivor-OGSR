@@ -166,33 +166,57 @@
 		<cap_always_active x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_always_active</text>
 		</cap_always_active>
-		<check_always_active x="344" y="7" width="15" height="20" stretch="1">
+		<check_always_active x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="rs_always_active" group="mm_opt_video" depend="runtime"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_always_active>
 
 		<cap_fullscreen x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_fullscreen</text>
 		</cap_fullscreen>
-		<check_fullscreen x="344" y="7" width="15" height="20" stretch="1">
+		<check_fullscreen x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="rs_fullscreen" group="mm_opt_video" depend="vid"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_fullscreen>
 
 		<cap_exclusive_input x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_exclusive_input</text>
 		</cap_exclusive_input>
-		<check_exclusive_input x="344" y="7" width="15" height="20" stretch="1">
+		<check_exclusive_input x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="input_exclusive_mode" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_exclusive_input>
 
 		<cap_vsync x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_vsync</text>
 		</cap_vsync>
-		<check_vsync x="344" y="7" width="15" height="20" stretch="1">
+		<check_vsync x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="rs_v_sync" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_vsync>
 
 		<btn_advanced x="650" y="450" width="150" height="36" stretch="1">
@@ -337,17 +361,29 @@
 		<cap_actor_shadow x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_actor_shadow</text>
 		</cap_actor_shadow>
-		<check_actor_shadow x="344" y="7" width="15" height="20" stretch="1">
+		<check_actor_shadow x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_actor_shadow" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_actor_shadow>
 
 		<cap_lens_flare x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_lens_flare</text>
 		</cap_lens_flare>
-		<check_lens_flare x="344" y="7" width="15" height="20" stretch="1">
+		<check_lens_flare x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r_lens_flare" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_lens_flare>
 
 		<cap_ao_mode x="8" y="0" width="330" height="34">
@@ -371,41 +407,71 @@
 		<cap_dynamic_wet_surfaces x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_dynamic_wet_surfaces</text>
 		</cap_dynamic_wet_surfaces>
-		<check_dynamic_wet_surfaces x="344" y="7" width="15" height="20" stretch="1">
+		<check_dynamic_wet_surfaces x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r3_dynamic_wet_surfaces" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dynamic_wet_surfaces>
 
 		<cap_sslr x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_sslr</text>
 		</cap_sslr>
-		<check_sslr x="344" y="7" width="15" height="20" stretch="1">
+		<check_sslr x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r_sslr_enable" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_sslr>
 
 		<cap_tessellation x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_tessellation</text>
 		</cap_tessellation>
-		<check_tessellation x="344" y="7" width="15" height="20" stretch="1">
+		<check_tessellation x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r4_enable_tessellation" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_tessellation>
 
 		<cap_mt_texload x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_mt_texload</text>
 		</cap_mt_texload>
-		<check_mt_texload x="344" y="7" width="15" height="20" stretch="1">
+		<check_mt_texload x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r_mt_texload" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_mt_texload>
 
 		<cap_shadercache x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_shadercache</text>
 		</cap_shadercache>
-		<check_shadercache x="344" y="7" width="15" height="20" stretch="1">
+		<check_shadercache x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r_shader_cache" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_shadercache>
 
 		<cap_detail_density x="8" y="0" width="330" height="34">
@@ -441,57 +507,99 @@
 		<cap_sun_details x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_sun_details</text>
 		</cap_sun_details>
-		<check_sun_details x="344" y="7" width="15" height="20" stretch="1">
+		<check_sun_details x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_sun_details" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_sun_details>
 
 		<cap_steep_parallax x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_steep_parallax</text>
 		</cap_steep_parallax>
-		<check_steep_parallax x="344" y="7" width="15" height="20" stretch="1">
+		<check_steep_parallax x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_steep_parallax" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_steep_parallax>
 
 		<cap_terrain_parallax x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_terrain_parallax</text>
 		</cap_terrain_parallax>
-		<check_terrain_parallax x="344" y="7" width="15" height="20" stretch="1">
+		<check_terrain_parallax x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r_terrain_parallax_enable" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_terrain_parallax>
 
 		<cap_volumetric_light x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_volumetric_light</text>
 		</cap_volumetric_light>
-		<check_volumetric_light x="344" y="7" width="15" height="20" stretch="1">
+		<check_volumetric_light x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_volumetric_lights" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_volumetric_light>
 
 		<cap_npc_torch x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_npc_torch</text>
 		</cap_npc_torch>
-		<check_npc_torch x="344" y="7" width="15" height="20" stretch="1">
+		<check_npc_torch x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="ai_use_torch_dynamic_lights" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_npc_torch>
 
 		<cap_dof_reload x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_dof_reload</text>
 		</cap_dof_reload>
-		<check_dof_reload x="344" y="7" width="15" height="20" stretch="1">
+		<check_dof_reload x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_dof_reload" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dof_reload>
 
 		<cap_dof_zoom x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_dof_zoom</text>
 		</cap_dof_zoom>
-		<check_dof_zoom x="344" y="7" width="15" height="20" stretch="1">
+		<check_dof_zoom x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_dof_zoom" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dof_zoom>
 
 		<cap_dof_zoom_param x="8" y="0" width="330" height="34">
@@ -507,9 +615,15 @@
 		<cap_mblur x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_mblur</text>
 		</cap_mblur>
-		<check_mblur x="344" y="7" width="15" height="20" stretch="1">
+		<check_mblur x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_mblur_enable" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_mblur>
 
 		<cap_mblur_param x="8" y="0" width="330" height="34">
@@ -525,33 +639,57 @@
 		<cap_mask x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_mask</text>
 		</cap_mask>
-		<check_mask x="344" y="7" width="15" height="20" stretch="1">
+		<check_mask x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_mask" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_mask>
 
 		<cap_visor_refl x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_visor_refl</text>
 		</cap_visor_refl>
-		<check_visor_refl x="344" y="7" width="15" height="20" stretch="1">
+		<check_visor_refl x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_visor_refl" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_visor_refl>
 
 		<cap_rain_drops x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_rain_drops</text>
 		</cap_rain_drops>
-		<check_rain_drops x="344" y="7" width="15" height="20" stretch="1">
+		<check_rain_drops x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r2_rain_drops" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_rain_drops>
 
 		<cap_volumetric_smoke x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_volumetric_smoke</text>
 		</cap_volumetric_smoke>
-		<check_volumetric_smoke x="344" y="7" width="15" height="20" stretch="1">
+		<check_volumetric_smoke x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="r3_volumetric_smoke" group="mm_opt_video"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_volumetric_smoke>
 
 		<btn_to_simply x="650" y="450" width="150" height="36" stretch="1">
@@ -595,17 +733,29 @@
 		<cap_check_eax x="24" y="114" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_eax</text>
 		</cap_check_eax>
-		<check_eax x="360" y="121" width="15" height="20" stretch="1">
+		<check_eax x="360" y="121" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="snd_efx" group="mm_opt_sound" depend="snd"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_eax>
 
 		<cap_check_dynamic_music x="24" y="148" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_dynamic_music</text>
 		</cap_check_dynamic_music>
-		<check_dynamic_music x="360" y="155" width="15" height="20" stretch="1">
+		<check_dynamic_music x="360" y="155" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_dynamic_music" group="mm_opt_sound" depend="snd"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dynamic_music>
 	</tab_sound>
 
@@ -632,56 +782,98 @@
 		<cap_crosshair x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_show_crosshair</text>
 		</cap_crosshair>
-		<check_crosshair x="344" y="7" width="15" height="20" stretch="1">
+		<check_crosshair x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="hud_crosshair" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_crosshair>
 
 		<cap_dyn_crosshair x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_dyn_crosshair</text>
 		</cap_dyn_crosshair>
-		<check_dyn_crosshair x="344" y="7" width="15" height="20" stretch="1">
+		<check_dyn_crosshair x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="cl_dynamiccrosshair" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dyn_crosshair>
 
 		<cap_dist x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_crosshair_distance</text>
 		</cap_dist>
-		<check_dist x="344" y="7" width="15" height="20" stretch="1">
+		<check_dist x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="hud_crosshair_dist" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_dist>
 
 		<cap_tips x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_tips</text>
 		</cap_tips>
-		<check_tips x="344" y="7" width="15" height="20" stretch="1">
+		<check_tips x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="hud_info" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_tips>
 
 		<cap_crouch_toggle x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_crouch_toggle</text>
 		</cap_crouch_toggle>
-		<check_crouch_toggle x="344" y="7" width="15" height="20" stretch="1">
+		<check_crouch_toggle x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_crouch_toggle" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_crouch_toggle>
 
 		<cap_important_save x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_important_save</text>
 		</cap_important_save>
-		<check_important_save x="344" y="7" width="15" height="20" stretch="1">
+		<check_important_save x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_important_save" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_important_save>
 
 		<cap_base_save_only x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_base_save_only</text>
 		</cap_base_save_only>
-		<check_base_save_only x="344" y="7" width="15" height="20" stretch="1">
+		<check_base_save_only x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_base_save_only>
 
 		<cap_quick_save_count x="8" y="0" width="330" height="34">
@@ -695,56 +887,98 @@
 		<cap_achievement_progress x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_achievement_progress</text>
 		</cap_achievement_progress>
-		<check_achievement_progress x="344" y="7" width="15" height="20" stretch="1">
+		<check_achievement_progress x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_achievement_progress>
 
 		<cap_hud_draw x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_st_disable_hud</text>
 		</cap_hud_draw>
-		<check_hud_draw x="344" y="7" width="15" height="20" stretch="1">
+		<check_hud_draw x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="hud_draw" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_hud_draw>
 
 		<cap_minimap x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_minimap</text>
 		</cap_minimap>
-		<check_minimap x="344" y="7" width="15" height="20" stretch="1">
+		<check_minimap x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="hud_minimap" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_minimap>
 
 		<cap_weapon_bobbing x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_st_weapon_bobbing</text>
 		</cap_weapon_bobbing>
-		<check_weapon_bobbing x="344" y="7" width="15" height="20" stretch="1">
+		<check_weapon_bobbing x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_weapon_bobbing" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_weapon_bobbing>
 
 		<cap_switch_slot x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_switch_slot</text>
 		</cap_switch_slot>
-		<check_switch_slot x="344" y="7" width="15" height="20" stretch="1">
+		<check_switch_slot x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_mouse_wheel_switch_slot" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_switch_slot>
 
 		<cap_car_driver_hands x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_car_driver_hands</text>
 		</cap_car_driver_hands>
-		<check_car_driver_hands x="344" y="7" width="15" height="20" stretch="1">
+		<check_car_driver_hands x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_car_driver_hands" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_car_driver_hands>
 
 		<cap_car_manual_gearbox x="8" y="0" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_car_manual_gearbox</text>
 		</cap_car_manual_gearbox>
-		<check_car_manual_gearbox x="344" y="7" width="15" height="20" stretch="1">
+		<check_car_manual_gearbox x="344" y="7" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="g_car_manual_gearbox" group="mm_opt_gameplay"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_car_manual_gearbox>
 	</tab_gameplay>
 
@@ -762,9 +996,15 @@
 		<cap_check_mouseinvert x="24" y="46" width="330" height="34">
 			<text font="ui_font_surv_small" r="190" g="184" b="170" align="l" vert_align="c">ui_mm_invert_mouse</text>
 		</cap_check_mouseinvert>
-		<check_mouseinvert x="360" y="53" width="15" height="20" stretch="1">
+		<check_mouseinvert x="360" y="53" width="15" height="20" stretch="1" show_on_off_text="1">
 			<texture>ui_inGame2_checkbox</texture>
 			<options_item entry="mouse_invert" group="mm_opt_controls"/>
+			<text x="-7" y="0" font="ui_font_surv_small" align="l" vert_align="c"/>
+			<text_color>
+				<e r="150" g="145" b="135"/>
+				<t r="214" g="209" b="196"/>
+				<d r="100" g="100" b="100"/>
+			</text_color>
 		</check_mouseinvert>
 
 		<cap_keyboardsetup x="24" y="84" width="736" height="30">
