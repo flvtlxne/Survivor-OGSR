@@ -595,7 +595,7 @@
 		<text>I'll think about it...</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_1">
-		<text>First Lieutenant Degtyarev, Special Operations Department, Security Service of Ukraine. Who are you?</text>
+		<text>Captain Degtyarev, Special Operations Department, Security Service of Ukraine. Who are you?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog1_phrase_2">
 		<text>[...state name and rank]</text>
@@ -634,7 +634,7 @@
 		<text>Yes, sir.</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_1">
-		<text>How are you, Lieutenant?</text>
+		<text>How are you, Captain?</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_2">
 		<text>They roughed us up pretty good, it's a good thing I put on a reinforced armor suit... Are the mercenaries eliminated? Do you have the unit?</text>
@@ -649,7 +649,7 @@
 		<text>Yes, sir! (leave the Zone)</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_6">
-		<text>Lieutenant, sir, request permission to act on my own. (stay in the Zone)</text>
+		<text>Captain, sir, request permission to act on my own. (stay in the Zone)</text>
 	</string>
 	<string id="sbu_comand_lider_dialog3_phrase_7">
 		<text>Permission granted. But if you change your mind - here's a map. With it you can leave the Zone safely at any time. Thank you for your service, and here's your last order - survive.</text>
