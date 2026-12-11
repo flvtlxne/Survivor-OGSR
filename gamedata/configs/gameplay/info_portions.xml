@@ -94,6 +94,7 @@
 <info_portion id="lab_balon_charged"></info_portion>
 <info_portion id="critical_health"></info_portion>
 <info_portion id="artefacts_spawn"></info_portion>
+<info_portion id="artefact_scaner_used"></info_portion>
 <info_portion id="personal_dog_gohome"><disable>personal_dog_stay</disable></info_portion>
 <info_portion id="personal_dog_stay"><disable>personal_dog_gohome</disable></info_portion>
 <info_portion id="wounded_dog_help"></info_portion>

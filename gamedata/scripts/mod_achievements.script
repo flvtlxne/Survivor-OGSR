@@ -159,7 +159,7 @@ local weapon_infos = {
 }
 
 local task_infos = {
-	"deadman_diary_info6", "artefacts_spawn", "lost_soldier_info", "likvidator_treasure_finded",
+	"deadman_diary_info6", "artefact_scaner_used", "lost_soldier_info", "likvidator_treasure_finded",
 	"anomaly_maroder1_pda_info", "scientist_seif_open", "maroder_chimera_end", "maroders_big_treasure_finded",
 	"af_teleport_finded", "btr_seif_maroder_dead", "lake_art_gathered", "karlik_task_end", "quest_sniper_end",
 }
