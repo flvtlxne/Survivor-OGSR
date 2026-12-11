@@ -1469,10 +1469,20 @@ function load_obj(obj, reader)
 	set_save_marker(reader, "load", true, "object"..obj:name())
 end
 
+-- Survivor: логика наёмников КПП берётся из файла, а не из текста, вшитого в сейв при спавне
+local fresh_logic_files = {
+	kpp_merc_lider  = [[scripts\marouders\scenario\kpp_merc_lider.ltx]],
+	kpp_merc_guard1 = [[scripts\marouders\scenario\kpp_merc_guard1.ltx]],
+	kpp_merc_guard2 = [[scripts\marouders\scenario\kpp_merc_guard2.ltx]],
+}
 function get_customdata_or_ini_file(npc, filename)
 	--printf( "get_customdata_or_ini_file: filename=%s", filename )
 	local st = db.storage[npc:id()]
 	if filename == "<customdata>" then
+		local fresh = fresh_logic_files[npc:section()]
+		if fresh then
+			return ini_file(fresh)
+		end
 		--printf("custom_data_or_ini:1!!!")
 		local ini = npc:spawn_ini()
 		if ini then
