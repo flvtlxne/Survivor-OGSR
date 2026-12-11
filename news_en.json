@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Update",
+      "title": "Update 1.0.4 (December 12, 2026)",
+      "summary": "Fixes for the game's finale, grenade icons and the Nosy achievement; the mod is 3.3 GB smaller.",
+      "content": "• The mercenaries at the checkpoint no longer get stuck and run to the bunker as intended. The fix also works in old saves\n• Grenade icons on the HUD are displayed correctly\n• The Nosy achievement now only needs the artefact scanner in your house to be switched on once. If all side quests are done but the achievement is missing, switch the scanner on again\n• Degtyarev is now a captain instead of a first lieutenant\n• Unused Call of Pripyat content has been removed from the configs and scripts\n• Unused textures, sounds and models have been removed from the resources: the game is about 3.3 GB smaller",
+      "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_10.jpg"
+    },
+    {
+      "category": "Update",
       "title": "Update 1.0.3 (December 10, 2026)",
       "summary": "Ukrainian translation of the game text.",
       "content": "• Added a full Ukrainian translation of the game text. The language is picked automatically from your OS language and can be changed in the settings\n• If your OS language is neither Russian nor Ukrainian, the game now starts in English by default",
