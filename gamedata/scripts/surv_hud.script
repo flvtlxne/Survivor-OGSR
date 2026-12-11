@@ -221,10 +221,16 @@ end
 
 local function set_grenade_icon(sect)
 	local ini = system_ini()
-	local gx, gy = ini:r_float(sect, "inv_grid_x"), ini:r_float(sect, "inv_grid_y")
 	local gw = ini:line_exist(sect, "inv_grid_width") and ini:r_float(sect, "inv_grid_width") or 1
 	local gh = ini:line_exist(sect, "inv_grid_height") and ini:r_float(sect, "inv_grid_height") or 1
-	ui.gren_icon:SetTextureRect(Frect():set(gx * GRID, gy * GRID, (gx + gw) * GRID, (gy + gh) * GRID))
+	if ini:line_exist(sect, "icon_name") then
+		-- the icon is a texture description by name (S2WP grenades: own atlas, 100 px cells)
+		ui.gren_icon:InitTexture(ini:r_string(sect, "icon_name"))
+	else
+		local gx, gy = ini:r_float(sect, "inv_grid_x"), ini:r_float(sect, "inv_grid_y")
+		ui.gren_icon:InitTexture("ui\\ui_icon_equipment")
+		ui.gren_icon:SetTextureRect(Frect():set(gx * GRID, gy * GRID, (gx + gw) * GRID, (gy + gh) * GRID))
+	end
 	-- keep the icon's proportions inside its box
 	local b = ui.icon_box
 	local w, h = b.w, b.h
