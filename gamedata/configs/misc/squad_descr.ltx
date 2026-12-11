@@ -1,7 +1,4 @@
 ; «десь содержатс€ дескрипшены сквадов, которые потом можно создавать использу€ спец функции.
-#include "squad_descr_pripyat.ltx"
-#include "squad_descr_jupiter.ltx"
-#include "squad_descr_zaton.ltx"
 #include "squad_descr_labx8.ltx"
 #include "squad_descr_derevnya.ltx"
 
@@ -339,15 +336,6 @@ npc_in_squad = 1, 1
 
 [simulation_dog_01]:simulation_dog
 target_smart = smart_02:smart_01:loop
-
-[merc_jupiter]:jup_b47_merc_guard_squad
-target_smart = {-teleported} smart_01, smart_02
-spawn_point = spawn_01
-story_id = merc_jupiter
-
-[merc_zaton]:zat_b103_lost_merc_squad1
-target_smart = smart_03
-spawn_point = spawn_01
 
 [corr_selo_squad]:online_offline_group
 faction = monster
