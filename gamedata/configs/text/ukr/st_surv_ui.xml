@@ -57,4 +57,7 @@
 	<string id="st_surv_rnd_tasks_text">
 		<text>З повним списком можна ознайомитися в КПК.</text>
 	</string>
+	<string id="mp_si_sec">
+		<text>сек.</text>
+	</string>
 </string_table>

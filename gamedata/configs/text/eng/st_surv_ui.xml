@@ -57,4 +57,7 @@
 	<string id="st_surv_rnd_tasks_text">
 		<text>Check your PDA for the full list.</text>
 	</string>
+	<string id="mp_si_sec">
+		<text>sec</text>
+	</string>
 </string_table>

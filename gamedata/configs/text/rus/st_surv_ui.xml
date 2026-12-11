@@ -58,4 +58,7 @@
 	<string id="st_surv_rnd_tasks_text">
 		<text>С полным списком можно ознакомиться в ПДА.</text>
 	</string>
+	<string id="mp_si_sec">
+		<text>сек.</text>
+	</string>
 </string_table>
