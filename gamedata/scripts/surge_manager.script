@@ -215,6 +215,10 @@ function CSurgeManager:update()
 					xr_sound.play_sound_looped(db.actor:id(), "surge_earthquake_sound_looped")
 					level.add_cam_effector("camera_effects\\earthquake.anm", earthquake_cam_eff, true, "")
 				end
+				-- Survivor: the weather manager does not save weather effects, resume the surge sky
+				if(self.task_given and not level.is_wfx_playing()) then
+					level.start_weather_fx_from_time("fx_surge_day_3", diff_sec*level.get_time_factor())
+				end
 				self.loaded = false
 			end
 			self:launch_rockets()
