@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Update",
+      "title": "Update 1.0.5 (December 14, 2026)",
+      "summary": "Fixes for the weather during an emission, the \"Anomalous Fishing\" quest, the HUD and tactical helmet upgrades; fixed a crash when an achievement reward is given.",
+      "content": "• The emission weather no longer reverts to normal after loading a save made during an emission\n• Quest items of mutants are now taken by searching the body (F key). The unique bloodsucker's claw no longer gets lost in the grass or under the body. In old saves, a claw already lying on the ground can also be taken by searching the body\n• The compass at the bottom of the screen is hidden while the minimap is on\n• The tactical helmet upgrade \"Reinforced respirator for extreme conditions\" now requires the part it consumes, the Early warning system\n• Fixed a crash when an achievement reward is given (thanks to adihodos)",
+      "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_11.jpg"
+    },
+    {
+      "category": "Update",
       "title": "Update 1.0.4 (December 12, 2026)",
       "summary": "Fixes for the game's finale, grenade icons and the Nosy achievement; the mod is 3.3 GB smaller.",
       "content": "• The mercenaries at the checkpoint no longer get stuck and run to the bunker as intended. The fix also works in old saves\n• Grenade icons on the HUD are displayed correctly\n• The Nosy achievement now only needs the artefact scanner in your house to be switched on once. If all side quests are done but the achievement is missing, switch the scanner on again\n• Degtyarev is now a captain instead of a first lieutenant\n• Unused Call of Pripyat content has been removed from the configs and scripts\n• Unused textures, sounds and models have been removed from the resources: the game is about 3.3 GB smaller",
