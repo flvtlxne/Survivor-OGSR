@@ -8,11 +8,11 @@
               - the dog block above the state icons while the dog is near;
               - grenade frame left of the weapon frame (knife, gun or grenade in the hands):
                 grenade in slot 4, count, key;
-              - compass at the bottom centre: heading, cardinal letters, ticks and the target of
-                the active task (marker, distance, the name when the target is a person);
-                with the minimap off (console hud_minimap 0, option «Миникарта») also the PDA
-                contacts the minimap would show: stalkers by relation with the distance (names of
-                neutrals and friends) and bodies;
+              - compass at the bottom centre, only while the minimap is off (console hud_minimap 0,
+                option «Миникарта»): heading, cardinal letters, ticks, the target of the active
+                task (marker, distance, the name when the target is a person) and the PDA contacts
+                the minimap would show: stalkers by relation with the distance (names of neutrals
+                and friends) and bodies;
               - with the minimap off the task title moves to the left edge.
               The parts are described in ui_surv_hud(_16).xml and hang on the custom static
               "surv_hud" (ui_custom_msgs.xml). update() runs every frame from
@@ -145,6 +145,15 @@ local function build(hud)
 	for _, name in ipairs({"compass_center", "compass_marker", "compass_name", "compass_dist"}) do
 		ui[name] = xml:InitStatic(name, holder)
 	end
+	-- all compass parts, to hide them while the minimap is on; the fixed ones are shown back by hand
+	ui.cmp_fixed = {ui.compass_line, ui.compass_cap_l, ui.compass_cap_r, ui.compass_arrow_l, ui.compass_arrow_r, ui.compass_center}
+	ui.cmp_all = {ui.compass_marker, ui.compass_name, ui.compass_dist}
+	for _, t in ipairs({ui.cmp_fixed, ui.cmp_ticks, ui.cmp_letters, ui.cmp_npc, ui.cmp_npc_name, ui.cmp_npc_dist}) do
+		for _, st in ipairs(t) do
+			ui.cmp_all[#ui.cmp_all + 1] = st
+		end
+	end
+	ui.cmp_shown = true
 	ui.npc_w, ui.npc_y = ui.cmp_npc[1]:GetWidth(), ui.cmp_npc[1]:GetWndPos().y
 	ui.npc_name_w, ui.npc_name_y = ui.cmp_npc_name[1]:GetWidth(), ui.cmp_npc_name[1]:GetWndPos().y
 	ui.npc_dist_w, ui.npc_dist_y = ui.cmp_npc_dist[1]:GetWidth(), ui.cmp_npc_dist[1]:GetWndPos().y
@@ -584,5 +593,14 @@ function update()
 	update_task(hud)
 	update_health()
 	update_grenade_frame()
-	update_compass()
+	-- the compass replaces the minimap: with the minimap on it is hidden
+	if ui.cmp_shown ~= not minimap_on then
+		ui.cmp_shown = not minimap_on
+		for _, st in ipairs(minimap_on and ui.cmp_all or ui.cmp_fixed) do
+			show(st, not minimap_on)
+		end
+	end
+	if not minimap_on then
+		update_compass()
+	end
 end
