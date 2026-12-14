@@ -8486,148 +8486,68 @@ local addons_table = { "wpn_addon_silencer_545",
 						"svoboda_heavy_outfit"}
 						
 
-function spawn_random_medicine_in_box(items_table, count, inv_box_story_id)
+function spawn_random_object_in_box(items_table, count, inv_box_story_id)
 	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
 	for i = 1,count do
-		alife():create(medicine_table[math.random(#medicine_table)],
+		alife():create(items_table[math.random(#items_table)],
 			inv_box.position,
 			inv_box.m_level_vertex_id,
 			inv_box.m_game_vertex_id,
 			inv_box.id)
 	end
+end
+
+
+function spawn_random_medicine_in_box(items_table, count, inv_box_story_id)
+	spawn_random_object_in_box(medicine_table, count, inv_box_story_id)
 end
 
 function spawn_random_food_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(food_table[math.random(#food_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(food_table, count, inv_box_story_id)
 end
 
 function spawn_random_wpn_parts_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(wpn_parts_table[math.random(#wpn_parts_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(wpn_parts_table, count, inv_box_story_id)
 end
 
 function spawn_random_ammo_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(ammo_table[math.random(#ammo_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(ammo_table, count, inv_box_story_id)
 end
 
 function spawn_stranger_reward_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(reward_table[math.random(#ammo_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(reward_table, count, inv_box_story_id)
 end
 
 function spawn_some_food_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(food_table[math.random(#ammo_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(food_table, count, inv_box_story_id)
 end
 
 function spawn_random_outfit_upgrade_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(outfit_upgrade_table[math.random(#outfit_upgrade_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(outfit_upgrade_table, count, inv_box_story_id)
 end
 
 function spawn_random_wpn_upgrade_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(wpn_upgrade_table[math.random(#wpn_upgrade_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(wpn_upgrade_table, count, inv_box_story_id)
 end
 
 function spawn_random_treasure_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(random_treasure_table[math.random(#random_treasure_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(random_treasure_table, count, inv_box_story_id)
 end
 
 function spawn_random_mg_treasure_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(random_treasure_table_mg[math.random(#random_treasure_table_mg)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(random_treasure_table_mg, count, inv_box_story_id)
 end
 
-
 function spawn_random_weapon_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(weapon_table[math.random(#weapon_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(weapon_table, count, inv_box_story_id)
 end
 
 function spawn_random_outfit_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(outfit_table[math.random(#outfit_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(outfit_table, count, inv_box_story_id)
 end
 
 function spawn_wpn_addons_in_box(items_table, count, inv_box_story_id)
-	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
-	for i = 1,count do
-		alife():create(addons_table[math.random(#addons_table)],
-			inv_box.position,
-			inv_box.m_level_vertex_id,
-			inv_box.m_game_vertex_id,
-			inv_box.id)
-	end
+	spawn_random_object_in_box(addons_table, count, inv_box_story_id)
 end
 ----------------------------------------------------------------------------------------------------
 
