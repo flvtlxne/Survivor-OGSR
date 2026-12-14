@@ -30,7 +30,7 @@ on_actor_dist_ge_nvis = 50|%=destroy_object +bloodsucker_hunter_away%
 on_info = {=health_le(0.35)} mob_home@away
 
 [mob_death]
-on_info = %+bloodsucker_hunter_dead =bloodsucker_hunter_death_spawn =give_task(addtask_bloodsucker)%
+on_info = %+bloodsucker_hunter_dead =give_task(addtask_bloodsucker)%
 
 
 

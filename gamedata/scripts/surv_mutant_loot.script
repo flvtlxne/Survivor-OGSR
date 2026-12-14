@@ -1,0 +1,63 @@
+--[[ ----------------------------------------------------------------------------------------------
+ File       : surv_mutant_loot.script
+ Description: Survivor: quest items of mutants. The item is not dropped on the ground any more (it got
+              lost in the grass and under the body): the actor looks at the dead mutant, presses the
+              use key (tip "Search") and the item goes straight to the inventory, once.
+              Called from bind_monster.script (update of a dead body, use_object callback).
+              A new quest mutant: its section and the item go to the loot table below, the info
+              "surv_loot_<section>" to info_survivor.xml.
+--]] ----------------------------------------------------------------------------------------------
+
+-- section of the mutant -> section of its quest item
+local loot = {
+	bloodsucker_hunter = "anomal_claw",   -- "Anomalous Fishing": the claw of the black bloodsucker
+}
+
+local function taken_info(obj)
+	return "surv_loot_" .. obj:section()
+end
+
+-- the item the dead mutant still holds, or nil
+local function item_of(obj)
+	local item = loot[obj:section()]
+	if item and not has_alife_info(taken_info(obj)) and not db.actor:object(item) then
+		return item
+	end
+	return nil
+end
+
+-- every update of a dead mutant: the "Search" tip while it holds the item
+function update_body(obj)
+	if not loot[obj:section()] or not db.actor then
+		return
+	end
+	if item_of(obj) then
+		obj:set_tip_text("dead_character_use")
+	else
+		obj:set_tip_text_default()
+	end
+end
+
+-- the actor pressed the use key on the mutant
+function on_use(obj)
+	if obj:alive() or not db.actor then
+		return
+	end
+	local item = item_of(obj)
+	if not item then
+		return
+	end
+	db.actor:give_info_portion(taken_info(obj))
+	obj:set_tip_text_default()
+	-- a story item exists only once: in an old save it already lies on the ground, take it away
+	local id = get_story_object_id(item)
+	local se = id and alife():object(id)
+	if se then
+		if se.parent_id ~= 65535 then
+			return   -- someone already holds it
+		end
+		alife():release(se, true)
+	end
+	alife():create(item, db.actor:position(), db.actor:level_vertex_id(), db.actor:game_vertex_id(), db.actor:id())
+	news_manager.relocate_item(db.actor, "in", item)
+end

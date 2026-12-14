@@ -272,5 +272,6 @@
 	<info_portion id="zat_check_sbu_cell_searched"></info_portion>
 	<info_portion id="zat_get_wireing_heli_key_has"></info_portion>
 	<info_portion id="zat_get_wireing_heli_key_start"></info_portion>
+	<info_portion id="surv_loot_bloodsucker_hunter"></info_portion>
 
 </game_information_portions>

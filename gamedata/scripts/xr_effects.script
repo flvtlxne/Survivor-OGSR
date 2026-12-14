@@ -11848,15 +11848,12 @@ mod_functions.script_spawn("suicider_note", "derevnya", vector():set(-293.33,14.
 mod_functions.script_spawn("suicider_cross2", "derevnya", vector():set(-293.33,14.63,20.04) )
 end
 
+-- Survivor: the claw is no longer dropped on the ground, the body is searched (surv_mutant_loot.script).
+-- Both stay for old saves: the logic of a bloodsucker spawned before still calls them.
 function bloodsucker_hunter_death_spawn()
-start_real_timer(1, "xr_effects.bloodsucker_hunter_death_spawn1")
 end
 
 function bloodsucker_hunter_death_spawn1()
-local npc = get_story_object("bloodsucker_hunter")
-	--alife():create("anomal_claw", npc:position(), npc:level_vertex_id(), npc:game_vertex_id())
-	local pos = npc:position()
-	alife():create("anomal_claw", vector():set(pos.x, pos.y+1, pos.z), npc:level_vertex_id(), npc:game_vertex_id())
 end
 
 function spawn_bloodsucker_hunter()
