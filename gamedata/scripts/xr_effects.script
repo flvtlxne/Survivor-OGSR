@@ -9485,11 +9485,27 @@ xr_effects.spawn_object(actor, nil, {"kpp_merc_helper","post_mutants_atack_spawn
 end
 
 
+-- Survivor: the four used to appear at the very same point and two of them could get stuck in each other
+-- (Degtyarev stayed on the hill and could not be talked to); spread them 2.5 m apart on the AI nodes
 function spawn_kpp_sbu_commandos()
-xr_effects.spawn_object(actor, nil, {"sbu_comand_lider","post_mutants_atack_spawn2"})
-xr_effects.spawn_object(actor, nil, {"sbu_comand_sold1","post_mutants_atack_spawn2"})
-xr_effects.spawn_object(actor, nil, {"sbu_comand_sold2","post_mutants_atack_spawn2"})
-xr_effects.spawn_object(actor, nil, {"sbu_comand_sold3","post_mutants_atack_spawn2"})
+	local ptr = patrol("post_mutants_atack_spawn2")
+	local base = ptr:point(0)
+	local base_lvid = ptr:level_vertex_id(0)
+	local gvid = ptr:game_vertex_id(0)
+	local offsets = { {0, 0}, {2.5, 0}, {0, 2.5}, {-2.5, 0} }
+	local sects = { "sbu_comand_lider", "sbu_comand_sold1", "sbu_comand_sold2", "sbu_comand_sold3" }
+	for i, sect in ipairs(sects) do
+		local pos, lvid = base, base_lvid
+		local try = vector():set(base.x + offsets[i][1], base.y, base.z + offsets[i][2])
+		local id = level.vertex_id(try)
+		if id ~= nil and id < 4294967295 then
+			local vpos = level.vertex_position(id)
+			if math.abs(vpos.y - base.y) < 2 then
+				pos, lvid = vpos, id
+			end
+		end
+		alife():create(sect, pos, lvid, gvid)
+	end
 end
 
 
