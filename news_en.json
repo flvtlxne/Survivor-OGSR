@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Update",
+      "title": "Update 1.0.6 (December 15, 2026)",
+      "summary": "The SBU squad no longer gets stuck at the checkpoint; fixed a crash when killing marauders, the grenade launcher, weapon repair, the artifact quest marker and weapon part drops.",
+      "content": "• The SBU squad no longer gets stuck on the hill near the checkpoint: Captain Degtyarev runs down to the bunker and you can talk to him. If he is already stuck in an old save, just load that save again\n• Fixed a crash when killing marauders, including during the \"Working for the Stranger: take out Gogi and Noggin\" quest (thanks to adihodos)\n• The underbarrel grenade no longer lands at your feet when fired from the hip\n• A weapon repair kit can now repair any firearm, including the \"Sniper's Remington M700\" from \"The Not-So-Elusive Avenger\" quest\n• The \"Find the artifact\" quest marker points to the artifact itself, not to the camp next to it\n• Weapon part drops take into account what you already have in your inventory and the workshop boxes: if a weapon is one part short, that part drops\n• There is a second jack in the box in the main building of the Repair Depot. If the first one went into a car repair kit, you can still move the box of junk in Grachi",
+      "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_2.png"
+    },
+    {
+      "category": "Update",
       "title": "Update 1.0.5 (December 14, 2026)",
       "summary": "Fixes for the weather during an emission, the \"Anomalous Fishing\" quest, the HUD and tactical helmet upgrades; fixed a crash when an achievement reward is given.",
       "content": "• The emission weather no longer reverts to normal after loading a save made during an emission\n• Quest items of mutants are now taken by searching the body (F key). The unique bloodsucker's claw no longer gets lost in the grass or under the body. In old saves, a claw already lying on the ground can also be taken by searching the body\n• The compass at the bottom of the screen is hidden while the minimap is on\n• The tactical helmet upgrade \"Reinforced respirator for extreme conditions\" now requires the part it consumes, the Early warning system\n• Fixed a crash when an achievement reward is given (thanks to adihodos)",
