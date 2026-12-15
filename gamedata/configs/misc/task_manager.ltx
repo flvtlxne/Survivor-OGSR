@@ -175,7 +175,7 @@ prior = 131
 storyline = false
 title = {+kpp_rnd_artefact_gathered} rnd_task_artefact_name2, {-kpp_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+kpp_rnd_artefact_gathered} rnd_task_artefact_desc2, {-kpp_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+kpp_rnd_artefact_gathered} lonl_house_artefact_box, {-kpp_rnd_artefact_gathered} script_zone_blokpost
+target = {+kpp_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(kpp_rnd_artefact)} lonl_house_artefact_box, kpp_rnd_artefact
 condlist_0 = {+rnd_task_kpp_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_tasks_kpp_discard} reversed 
@@ -223,7 +223,7 @@ prior = 135
 storyline = false
 title = {+willage_rnd_artefact_gathered} rnd_task_artefact_name2, {-willage_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+willage_rnd_artefact_gathered} rnd_task_artefact_desc2, {-willage_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+willage_rnd_artefact_gathered} lonl_house_artefact_box, {-willage_rnd_artefact_gathered} script_zone_willage
+target = {+willage_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(willage_rnd_artefact)} lonl_house_artefact_box, willage_rnd_artefact
 condlist_0 = {+rnd_task_willage_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_willage_discard} reversed 
@@ -271,7 +271,7 @@ prior = 139
 storyline = false
 title = {+workshop_rnd_artefact_gathered} rnd_task_artefact_name2, {-workshop_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+workshop_rnd_artefact_gathered} rnd_task_artefact_desc2, {-workshop_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+workshop_rnd_artefact_gathered} lonl_house_artefact_box, {-workshop_rnd_artefact_gathered} script_zone_workshop
+target = {+workshop_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(workshop_rnd_artefact)} lonl_house_artefact_box, workshop_rnd_artefact
 condlist_0 = {+rnd_task_workshop_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_workshop_discard} reversed 
@@ -319,7 +319,7 @@ prior = 143
 storyline = false
 title = {+graveyard_rnd_artefact_gathered} rnd_task_artefact_name2, {-graveyard_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+graveyard_rnd_artefact_gathered} rnd_task_artefact_desc2, {-graveyard_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+graveyard_rnd_artefact_gathered} lonl_house_artefact_box, {-graveyard_rnd_artefact_gathered} script_zone_graveyard
+target = {+graveyard_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(graveyard_rnd_artefact)} lonl_house_artefact_box, graveyard_rnd_artefact
 condlist_0 = {+rnd_task_graveyard_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_graveyard_discard} reversed 
@@ -368,7 +368,7 @@ prior = 147
 storyline = false
 title = {+rad_hill_rnd_artefact_gathered} rnd_task_artefact_name2, {-rad_hill_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+rad_hill_rnd_artefact_gathered} rnd_task_artefact_desc2, {-rad_hill_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+rad_hill_rnd_artefact_gathered} lonl_house_artefact_box, {-rad_hill_rnd_artefact_gathered} script_zone_rad_hill
+target = {+rad_hill_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(rad_hill_rnd_artefact)} lonl_house_artefact_box, rad_hill_rnd_artefact
 condlist_0 = {+rnd_task_rad_hill_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_rad_hill_discard} reversed 
@@ -416,7 +416,7 @@ prior = 151
 storyline = false
 title = {+razlom_rnd_artefact_gathered} rnd_task_artefact_name2, {-razlom_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+razlom_rnd_artefact_gathered} rnd_task_artefact_desc2, {-razlom_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+razlom_rnd_artefact_gathered} lonl_house_artefact_box, {-razlom_rnd_artefact_gathered} script_zone_ground_anomaly
+target = {+razlom_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(razlom_rnd_artefact)} lonl_house_artefact_box, razlom_rnd_artefact
 condlist_0 = {+rnd_task_razlom_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_razlom_discard} reversed 
@@ -464,7 +464,7 @@ prior = 155
 storyline = false
 title = {+island_rnd_artefact_gathered} rnd_task_artefact_name2, {-island_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+island_rnd_artefact_gathered} rnd_task_artefact_desc2, {-island_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+island_rnd_artefact_gathered} lonl_house_artefact_box, {-island_rnd_artefact_gathered} script_zone_island
+target = {+island_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(island_rnd_artefact)} lonl_house_artefact_box, island_rnd_artefact
 condlist_0 = {+rnd_task_island_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_island_discard} reversed 
@@ -512,7 +512,7 @@ prior = 159
 storyline = false
 title = {+forest_rnd_artefact_gathered} rnd_task_artefact_name2, {-forest_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+forest_rnd_artefact_gathered} rnd_task_artefact_desc2, {-forest_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+forest_rnd_artefact_gathered} lonl_house_artefact_box, {-forest_rnd_artefact_gathered} script_zone_forest
+target = {+forest_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(forest_rnd_artefact)} lonl_house_artefact_box, forest_rnd_artefact
 condlist_0 = {+rnd_task_forest_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_forest_discard} reversed 
@@ -560,7 +560,7 @@ prior = 163
 storyline = false
 title = {+forest_camp_rnd_artefact_gathered} rnd_task_artefact_name2, {-forest_camp_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+forest_camp_rnd_artefact_gathered} rnd_task_artefact_desc2, {-forest_camp_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+forest_camp_rnd_artefact_gathered} lonl_house_artefact_box, {-forest_camp_rnd_artefact_gathered} script_zone_forest_camp
+target = {+forest_camp_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(forest_camp_rnd_artefact)} lonl_house_artefact_box, forest_camp_rnd_artefact
 condlist_0 = {+rnd_task_forest_camp_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_task_forest_camp_discard} reversed 
@@ -606,7 +606,7 @@ prior = 174
 storyline = false
 title = {+helicrash_rnd_artefact_gathered} rnd_task_artefact_name2, {-helicrash_rnd_artefact_gathered} rnd_task_artefact_name1
 descr = {+helicrash_rnd_artefact_gathered} rnd_task_artefact_desc2, {-helicrash_rnd_artefact_gathered} rnd_task_artefact_desc1
-target = {+helicrash_rnd_artefact_gathered} lonl_house_artefact_box, {-helicrash_rnd_artefact_gathered} script_zone_helicrash
+target = {+helicrash_rnd_artefact_gathered} lonl_house_artefact_box, {=actor_has_item(helicrash_rnd_artefact)} lonl_house_artefact_box, helicrash_rnd_artefact
 condlist_0 = {+rnd_task_helicrash_artefact_in_box} complete
 condlist_1 = {+critical_health} fail
 condlist_2 = {+rnd_tasks_helicrash_discard} reversed 
