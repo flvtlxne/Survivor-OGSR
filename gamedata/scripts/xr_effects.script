@@ -8507,7 +8507,12 @@ function spawn_random_food_in_box(items_table, count, inv_box_story_id)
 end
 
 function spawn_random_wpn_parts_in_box(items_table, count, inv_box_story_id)
-	spawn_random_object_in_box(wpn_parts_table, count, inv_box_story_id)
+	-- Survivor: the part is picked by what the actor still lacks, see mod_craft.pick_weapon_part
+	local inv_box = alife():object(get_story_object_id(inv_box_story_id))
+	local owned = mod_craft.owned_sections()
+	for i = 1, count do
+		alife():create(mod_craft.pick_weapon_part(owned), inv_box.position, inv_box.m_level_vertex_id, inv_box.m_game_vertex_id, inv_box.id)
+	end
 end
 
 function spawn_random_ammo_in_box(items_table, count, inv_box_story_id)

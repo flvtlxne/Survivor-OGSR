@@ -4006,17 +4006,7 @@ end
 
 -- Survivor: детали для сборки каждого ствола, по порядку кнопок.
 -- У ТОЗ-34 в оригинале проверялись части 1, 3, 3 - теперь 1, 2, 3.
-local construct_recipes = {
-	{"usp_part1", "usp_part2", "usp_part3", "usp_part4"},
-	{"hpsa_part1", "hpsa_part2", "hpsa_part3", "hpsa_part4"},
-	{"toz_part1", "toz_part2", "toz_part3"},
-	{"aksu_part1", "aksu_part2", "aksu_part3", "aksu_part4", "aksu_part5"},
-	{"ak_part1", "ak_part2", "ak_part3", "ak_part4", "aksu_part4"},
-	{"trs_part1", "trs_part2", "trs_part3", "trs_part4", "trs_part5"},
-	{"vintorez_part1", "vintorez_part2", "vintorez_part3", "vintorez_part4"},
-	{"bizon_part_1", "bizon_part_2", "bizon_part_3", "bizon_part_4", "aksu_part4"},
-	{"sayga_part_1", "sayga_part_2", "sayga_part_3", "sayga_part_4"},
-}
+local construct_recipes = mod_craft.weapon_recipes
 
 -- Survivor: доступность кнопок и значки деталей пересчитываем каждый кадр.
 function mechanical_construct:refresh_buttons()

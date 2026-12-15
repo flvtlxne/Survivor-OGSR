@@ -121,3 +121,98 @@ function count(sect)
 	local ids = box_items()[sect]
 	return n + (ids and #ids or 0)
 end
+
+-- Survivor: the weapon recipes of the workshop, in the order of its buttons
+weapon_recipes = {
+	{"usp_part1", "usp_part2", "usp_part3", "usp_part4"},
+	{"hpsa_part1", "hpsa_part2", "hpsa_part3", "hpsa_part4"},
+	{"toz_part1", "toz_part2", "toz_part3"},
+	{"aksu_part1", "aksu_part2", "aksu_part3", "aksu_part4", "aksu_part5"},
+	{"ak_part1", "ak_part2", "ak_part3", "ak_part4", "aksu_part4"},
+	{"trs_part1", "trs_part2", "trs_part3", "trs_part4", "trs_part5"},
+	{"vintorez_part1", "vintorez_part2", "vintorez_part3", "vintorez_part4"},
+	{"bizon_part_1", "bizon_part_2", "bizon_part_3", "bizon_part_4", "aksu_part4"},
+	{"sayga_part_1", "sayga_part_2", "sayga_part_3", "sayga_part_4"},
+}
+
+local weapon_part_set = nil
+
+function is_weapon_part(sect)
+	if not weapon_part_set then
+		weapon_part_set = {}
+		for _, parts in ipairs(weapon_recipes) do
+			for _, p in ipairs(parts) do
+				weapon_part_set[p] = true
+			end
+		end
+	end
+	return weapon_part_set[sect] == true
+end
+
+-- sections the actor or a base container holds; works while the base boxes are offline too
+function owned_sections()
+	local owned = {}
+	local parents = {[0] = true}
+	for _, sid in ipairs(base_boxes) do
+		local id = get_story_object_id(sid)
+		if id then
+			parents[id] = true
+		end
+	end
+	local sim = alife()
+	for i = 1, 65534 do
+		local se = sim:object(i)
+		if se and parents[se.parent_id] then
+			owned[se:section_name()] = true
+		end
+	end
+	return owned
+end
+
+-- a weapon part to drop: the last missing part of a weapon if there is one, otherwise a missing part,
+-- the more parts of its weapon are collected, the likelier; random if nothing is missing.
+-- owned: result of owned_sections(), the picked part is added to it
+function pick_weapon_part(owned)
+	owned = owned or owned_sections()
+	local last, missing, weight, total = {}, {}, {}, 0
+	for _, parts in ipairs(weapon_recipes) do
+		local have, lack = 0, {}
+		for _, p in ipairs(parts) do
+			if owned[p] then
+				have = have + 1
+			else
+				table.insert(lack, p)
+			end
+		end
+		if #lack == 1 then
+			table.insert(last, lack[1])
+		end
+		for _, p in ipairs(lack) do
+			if not weight[p] then
+				weight[p] = 0
+				table.insert(missing, p)
+			end
+			weight[p] = weight[p] + have + 1
+			total = total + have + 1
+		end
+	end
+	local sect
+	if #last > 0 then
+		sect = last[math.random(#last)]
+	elseif #missing > 0 then
+		local r = math.random() * total
+		for _, p in ipairs(missing) do
+			r = r - weight[p]
+			if r <= 0 then
+				sect = p
+				break
+			end
+		end
+		sect = sect or missing[#missing]
+	else
+		local parts = weapon_recipes[math.random(#weapon_recipes)]
+		sect = parts[math.random(#parts)]
+	end
+	owned[sect] = true
+	return sect
+end

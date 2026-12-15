@@ -326,8 +326,15 @@ local random_maroder_item_table = { "upgr_item_novice_outf4",
 
 function maroder_item_reward(items_table, count)
 	--local conut = 7
+	local owned = nil
 	for i = 1,8 do
-		alife():create(random_maroder_item_table[math.random(#random_maroder_item_table)],
+		local sect = random_maroder_item_table[math.random(#random_maroder_item_table)]
+		-- Survivor: a weapon part is replaced by one the actor still lacks
+		if mod_craft.is_weapon_part(sect) then
+			owned = owned or mod_craft.owned_sections()
+			sect = mod_craft.pick_weapon_part(owned)
+		end
+		alife():create(sect,
 			db.actor:position(),
 			db.actor:level_vertex_id(),
 			db.actor:game_vertex_id(),
