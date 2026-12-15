@@ -33,6 +33,16 @@ local function is_armor(section)
 	local cls = ini:r_string(section, "class")
 	return cls == "E_STLK" or cls == "E_HLMET"
 end
+
+-- Survivor: a firearm (not a knife, binoculars or the gauss rifle): repaired with a weapon repair kit
+local function is_repairable_weapon(section)
+	local ini = system_ini()
+	if section == "pri_a17_gauss_rifle" or not ini:section_exist(section) or not ini:line_exist(section, "class") then
+		return false
+	end
+	local cls = ini:r_string(section, "class")
+	return string.sub(cls, 1, 3) == "WP_" and cls ~= "WP_KNIFE" and cls ~= "WP_BINOC"
+end
 function precondition_functor_a( param1, section )
 	if(param_ini:line_exist(mechanic_name.."_upgr", section)) then
 		local param = param_ini:r_string(mechanic_name.."_upgr", section)
@@ -218,35 +228,11 @@ function can_repair_item( item_name, item_condition, mechanic ) --( string, floa
 		return mod_craft.has("armor_remkit") ~= nil
 	end
 	
-	if (item_name=="wpn_fort"
-		or item_name=="wpn_pb"
-		or item_name=="wpn_colt1911"
-		or item_name=="wpn_mp5"
-		or item_name=="wpn_bm16"
-		or item_name=="wpn_toz34"
-		or item_name=="wpn_ak74u"
-		or item_name=="wpn_ak_762"
-		or item_name=="wpn_g36"
-		or item_name=="wpn_zubr"
-		or item_name=="wpn_saiga"
-		or item_name=="wpn_m701"
-		or item_name=="wpn_vintorez") and mod_craft.has("weapon_remkit") ~= nil then
-	return true
-	elseif (item_name=="wpn_fort"
-		or item_name=="wpn_pb"
-		or item_name=="wpn_colt1911"
-		or item_name=="wpn_mp5"
-		or item_name=="wpn_bm16"
-		or item_name=="wpn_toz34"
-		or item_name=="wpn_ak74u"
-		or item_name=="wpn_ak_762"
-		or item_name=="wpn_g36"
-		or item_name=="wpn_zubr"
-		or item_name=="wpn_saiga"
-		or item_name=="wpn_m701"
-		or item_name=="wpn_vintorez") and mod_craft.has("weapon_remkit") ~= nil then
-	return false
+	-- Survivor: any firearm is repaired with a weapon repair kit (the old list of names missed the sniper's wpn_m702 and others)
+	if is_repairable_weapon(item_name) then
+		return mod_craft.has("weapon_remkit") ~= nil
 	end
+	return false
 	
 end
 
@@ -273,34 +259,11 @@ function question_repair_item( item_name, item_condition, can, mechanic ) --( st
 		return game.translate_string("ui_inv_repair2")	--	Починить снаряжение?
 	end
 	
-	if (item_name=="wpn_fort"
-		or item_name=="wpn_pb"
-		or item_name=="wpn_colt1911"
-		or item_name=="wpn_mp5"
-		or item_name=="wpn_bm16"
-		or item_name=="wpn_toz34"
-		or item_name=="wpn_ak74u"
-		or item_name=="wpn_ak_762"
-		or item_name=="wpn_g36"
-		or item_name=="wpn_zubr"
-		or item_name=="wpn_saiga"
-		or item_name=="wpn_m701"
-		or item_name=="wpn_vintorez") and mod_craft.has("weapon_remkit") == nil  then
+	if is_repairable_weapon(item_name) then
+		if mod_craft.has("weapon_remkit") == nil then
 			return game.translate_string("ui_inv_repair3")	--	нет расходных материалов для оружия;
-	elseif (item_name=="wpn_fort"
-		or item_name=="wpn_pb"
-		or item_name=="wpn_colt1911"
-		or item_name=="wpn_mp5"
-		or item_name=="wpn_bm16"
-		or item_name=="wpn_toz34"
-		or item_name=="wpn_ak74u"
-		or item_name=="wpn_ak_762"
-		or item_name=="wpn_g36"
-		or item_name=="wpn_zubr"
-		or item_name=="wpn_saiga"
-		or item_name=="wpn_m701"
-		or item_name=="wpn_vintorez") and mod_craft.has("weapon_remkit") ~= nil  then
-			return game.translate_string("ui_inv_repair2")	--	Починить снаряжение(Да\Нет)?
+		end
+		return game.translate_string("ui_inv_repair2")	--	Починить снаряжение(Да\Нет)?
 	end
 end
 
@@ -317,24 +280,10 @@ function effect_repair_item( item_name, item_condition )
 	end
 	
 	
-	if(item_name=="wpn_fort"
-		or item_name=="wpn_pb"
-		or item_name=="wpn_colt1911"
-		or item_name=="wpn_mp5"
-		or item_name=="wpn_bm16"
-		or item_name=="wpn_toz34"
-		or item_name=="wpn_saiga"
-		or item_name=="wpn_ak74u"
-		or item_name=="wpn_ak_762"
-		or item_name=="wpn_g36"
-		or item_name=="wpn_val"
-		or item_name=="wpn_vintorez"
-		or item_name=="wpn_rpg7"
-		or item_name=="wpn_zubr"
-		or item_name=="wpn_m701" and mod_craft.has("weapon_remkit") == nil ) then
-			mod_craft.take("weapon_remkit", 1)	--	удаляем расходные материалы для оружия
-			soundtrack.repair_sounds()
-			xr_effects.dec_counter(db.actor, nil, {"generator",1})
+	if is_repairable_weapon(item_name) then
+		mod_craft.take("weapon_remkit", 1)	--	удаляем расходные материалы для оружия
+		soundtrack.repair_sounds()
+		xr_effects.dec_counter(db.actor, nil, {"generator",1})
 	end
 end
 
