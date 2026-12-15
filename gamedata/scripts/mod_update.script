@@ -527,6 +527,17 @@ if ( db.actor:object("village_roof_maroder_pda") ~= nil and db.actor:dont_has_in
 	mod_functions.remove_items("village_roof_maroder_pda", 1)
 end
 
+-- Survivor: a second jack in the box in the main building of the repair base: the one in the house goes
+-- into the car repair kit, and the box of junk in Grachi needs one too (clear_box keeps it)
+if db.actor:dont_has_info("surv_workshop_jack") then
+	local id = get_story_object_id("kolhoz_invbox_1")
+	local box = id and alife():object(id)
+	if box then
+		alife():create("car_item_domkrat", box.position, box.m_level_vertex_id, box.m_game_vertex_id, box.id)
+		db.actor:give_info_portion("surv_workshop_jack")
+	end
+end
+
 
 end
 

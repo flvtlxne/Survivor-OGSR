@@ -2680,7 +2680,10 @@ function clear_box(actor, npc, p)
 	inv_box:iterate_inventory_box(add_items, inv_box)
 
 	for k,v in pairs(items_table) do
-		alife():release(alife():object(v:id()), true)
+		-- Survivor: the jack is a quest tool, the random events of the repair base must not take it away
+		if v:section() ~= "car_item_domkrat" then
+			alife():release(alife():object(v:id()), true)
+		end
 	end
 end
 
