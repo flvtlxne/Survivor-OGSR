@@ -17,38 +17,39 @@
 	</weapon_jammed_static>
 
 	<!-- state icons: the engine lines up the visible ones from x,y; custom statics whose name starts
-	     with one of "custom" join the row. Fixed positions below are a fallback without that. -->
+	     with one of "custom" join the row. x,y of the icons stay 0: each is a multi-element
+	     whose inner static reads the same x,y, so the offset would count twice (off screen). -->
 	<indicators_row x="12" y="706" gap="2.25" boost_gap="7.5" custom="stress_indicator,note_using_indicator,gun_jammed,mg_deathzone_hudicon,mg_npc_"/>
-	<indicator_bleeding x="12.0" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_radiation x="29.25" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_starvation x="46.5" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_overweight x="63.75" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_helmet_broken x="81.0" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_outfit_broken x="98.25" y="706" width="15.0" height="20" stretch="1"/>
-	<indicator_weapon_broken x="115.5" y="706" width="15.0" height="20" stretch="1"/>
+	<indicator_bleeding x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_radiation x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_starvation x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_overweight x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_helmet_broken x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_outfit_broken x="0" y="0" width="15.0" height="20" stretch="1"/>
+	<indicator_weapon_broken x="0" y="0" width="15.0" height="20" stretch="1"/>
 
-	<indicator_booster_psy x="150.0" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_psy x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_Psy</texture>
 	</indicator_booster_psy>
-	<indicator_booster_radia x="167.25" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_radia x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_Radiation</texture>
 	</indicator_booster_radia>
-	<indicator_booster_chem x="184.5" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_chem x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_biological</texture>
 	</indicator_booster_chem>
-	<indicator_booster_wound x="201.75" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_wound x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_blood</texture>
 	</indicator_booster_wound>
-	<indicator_booster_weight x="219.0" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_weight x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_force</texture>
 	</indicator_booster_weight>
-	<indicator_booster_health x="236.25" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_health x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_health</texture>
 	</indicator_booster_health>
-	<indicator_booster_power x="253.5" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_power x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_stamina</texture>
 	</indicator_booster_power>
-	<indicator_booster_rad x="270.75" y="706" width="15.0" height="20" stretch="1">
+	<indicator_booster_rad x="0" y="0" width="15.0" height="20" stretch="1">
 		<texture>ui_inGame2_shield_radiation_cleanup</texture>
 	</indicator_booster_rad>
 

@@ -20,6 +20,7 @@
 		<texture id="ui_inGame2_circle_Gunbroken_green" x="960" y="0" width="64" height="64"/>
 		<texture id="ui_inGame2_circle_Gunbroken_yellow" x="0" y="64" width="64" height="64"/>
 		<texture id="ui_inGame2_circle_Gunbroken_red" x="64" y="64" width="64" height="64"/>
+		<texture id="ui_inGame2_circle_Overweight_green" x="128" y="64" width="64" height="64"/>
 		<texture id="ui_inGame2_circle_Overweight_yellow" x="128" y="64" width="64" height="64"/>
 		<texture id="ui_inGame2_circle_Overweight_red" x="192" y="64" width="64" height="64"/>
 		<texture id="ui_inGame2_triangle_Radiation_green" x="256" y="64" width="64" height="64"/>
