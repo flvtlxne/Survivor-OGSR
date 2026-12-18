@@ -2363,6 +2363,7 @@ if db.actor:object("rnd_task_kpp_item") ~= nil or
 	db.actor:object("rnd_task_island_item") ~= nil or
 	db.actor:object("rnd_task_forest_item") ~= nil or
 	db.actor:object("rnd_task_forest_camp_item") ~= nil or
+	db.actor:object("rnd_task_helicrash_item") ~= nil or -- Survivor: the release took it, the precondition did not
 	db.actor:object("kpp_rnd_artefact") ~= nil or
 	db.actor:object("willage_rnd_artefact") ~= nil or
 	db.actor:object("workshop_rnd_artefact") ~= nil or
