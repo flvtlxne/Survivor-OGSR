@@ -2,6 +2,13 @@
   "articles": [
     {
       "category": "Update",
+      "title": "Update 1.0.7 (December 18, 2026)",
+      "summary": "State and effect icons are back on the HUD; fixed crashes when killing NPCs and in the save list, the freeze after the hero's suicide, and the cargo tasks.",
+      "content": "• The HUD shows state icons again (bleeding, radiation, hunger, overweight, worn gear and weapon) and active effects from medkits, bandages, food, energy drinks and drugs\n• Finally fixed the crash when killing NPCs caused by the sound of falling shells\n• Fixed a crash in the Load and Save windows when a save has a long name\n• The game no longer freezes after the hero's suicide with the \"Precious\" artefact: you can open the menu and load a save\n• The Valuable cargo from the task Steal the valuable cargo can now be put into the special container in the shelter\n• The marker of the task Bring the package to base leads to the workshop",
+      "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_3.png"
+    },
+    {
+      "category": "Update",
       "title": "Update 1.0.6 (December 15, 2026)",
       "summary": "The SBU squad no longer gets stuck at the checkpoint; fixed a crash when killing marauders, the grenade launcher, weapon repair, the artifact quest marker and weapon part drops.",
       "content": "• The SBU squad no longer gets stuck on the hill near the checkpoint: Captain Degtyarev runs down to the bunker and you can talk to him. If he is already stuck in an old save, just load that save again\n• Fixed a crash when killing marauders, including during the \"Working for the Stranger: take out Gogi and Noggin\" quest (thanks to adihodos)\n• The underbarrel grenade no longer lands at your feet when fired from the hip\n• A weapon repair kit can now repair any firearm, including the \"Sniper's Remington M700\" from \"The Not-So-Elusive Avenger\" quest\n• The \"Find the artifact\" quest marker points to the artifact itself, not to the camp next to it\n• Weapon part drops take into account what you already have in your inventory and the workshop boxes: if a weapon is one part short, that part drops\n• There is a second jack in the box in the main building of the Repair Depot. If the first one went into a car repair kit, you can still move the box of junk in Grachi",
