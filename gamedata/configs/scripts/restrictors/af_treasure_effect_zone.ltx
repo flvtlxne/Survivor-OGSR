@@ -18,7 +18,7 @@ outdoor = true
 enable_ui_on_end = false
 
 [sr_idle@3]
-on_game_timer = 20|sr_idle@4 %=play_sound_by_story(actor:pistol_shot) =kill_actor%
+on_game_timer = 20|sr_idle@4 %=play_sound_by_story(actor:pistol_shot) =enable_ui(true) =kill_actor%
 
 [sr_idle@4]
 
