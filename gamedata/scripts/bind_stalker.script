@@ -59,6 +59,8 @@ end
 function actor_binder:net_spawn(data)
 --	printf("actor net spawn")
 	level.show_indicators()
+	-- Survivor: 3D-прицелы (3DSS) всегда включены: в меню этой настройки нет, а без неё в прицеле рисуется плоская текстура
+	get_console():execute("g_3d_scopes on")
 	self.bCheckStart = true
 	self.weapon_hide = false -- спрятано или нет оружие при разговоре.
 	self.weapon_hide_in_dialog = false
