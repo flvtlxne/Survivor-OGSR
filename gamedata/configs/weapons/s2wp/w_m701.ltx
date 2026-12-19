@@ -386,9 +386,28 @@ silencer_smoke_particles   					= ghost_particles\weapons\generic_smoke_eft_sil
 
 hud                     = wpn_702_hud
 visual                                             = dynamics\weapons\wpn_m700\wpn_m702.ogf
-3d_fov = 0 ; OGSR
+; Survivor: 3D-прицел, настройки из S2WP-hp225 (своя модель прицела, ночная картинка)
+3d_fov = 1
+3d_zoom_factor = 40
+3d_lense_hud_fov = 21.37
+3d_reticle_size = 2.894
+3d_eye_relief = 8.92
+3d_exit_pupil = 1
+3d_ffp = true
+3d_image_type = 1
+3d_chromatism = true
+3d_chroma_power = 0.02
+3d_parallax_shadow = true
+3d_see_through = true
+3d_aim_hud_offset_pos = 0, 0, 0
+3d_aim_hud_offset_rot = 0, 0, 0
 cur_scope_aim_offsets = false ; OGSR
 
 
 [wpn_702_hud]:wpn_701_hud
 item_visual					= dynamics\weapons\wpn_m700\wpn_m702_hud.ogf
+; Survivor: прицеливание у своей модели прицела, из S2WP-hp225
+aim_hud_offset_pos = -0.066600, -0.002000, -0.123500
+aim_hud_offset_rot = 0.004100, -0.003400, 0.000000
+aim_hud_offset_pos_16x9 = -0.066600, -0.002000, -0.123500
+aim_hud_offset_rot_16x9 = 0.004100, -0.003400, 0.000000
