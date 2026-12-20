@@ -3,8 +3,8 @@
     {
       "category": "Update",
       "title": "Update 1.0.8 (December 20, 2026)",
-      "summary": "Trading with Kalancha and Rat works again, the inventory shows the hero's money, and optical scopes are now 3D.",
-      "content": "• Trading with Kalancha and Rat works again: the trade window shows prices and the Buy and Sell buttons\n• The inventory and the trade window show the hero's money again\n• Optical scopes are now 3D: the lens shows a magnified view instead of a flat picture\n• The Sniper's Remington M700 has a working 3D scope with night vision and the correct aiming position",
+      "summary": "Trading with Kalancha and Rat works again, the inventory shows the hero's money, optical scopes are now 3D, and the Stranger's tasks now also pay in cash.",
+      "content": "• Trading with Kalancha and Rat works again: the trade window shows prices and the Buy and Sell buttons\n• The inventory and the trade window show the hero's money again\n• Optical scopes are now 3D: the lens shows a magnified view instead of a flat picture\n• The Sniper's Remington M700 has a working 3D scope with night vision and the correct aiming position\n• Every completed repeatable task from the Stranger now pays 1000 rubles on top of the reward in the safe",
       "imageUrl": "https://raw.githubusercontent.com/flvtlxne/Survivor-OGSR/main/news/news_4.png"
     },
     {
