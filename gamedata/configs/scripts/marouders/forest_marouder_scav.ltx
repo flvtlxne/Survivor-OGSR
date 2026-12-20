@@ -47,7 +47,9 @@ on_info = {=dist_to_actor_le(3) -forest_marod_hit} %+forest_marod_hit%
 on_game_timer = 800|walker@2 %=play_sound(state_maroder)%
 
 [walker@2]
-path_walk = forest_pnt8_2_walk
+; Survivor: точка forest_pnt8_2_walk в 43 м от центра script_zone_forest (радиус 40), с out_restr до неё не дойти,
+; в лог каждые 0,6 с летел дамп рестрикторов. Стоим на точке 1, смотрим по look-пути 2
+path_walk = forest_pnt8_1_walk
 path_look = forest_pnt8_2_look
 def_state_moving1 = patrol
 gather_items_enabled = false
@@ -56,7 +58,7 @@ out_restr = script_zone_forest
 on_signal       = arriwed|walker@2_1
 
 [walker@2_1]
-path_walk = forest_pnt8_2_walk
+path_walk = forest_pnt8_1_walk
 path_look = forest_pnt8_2_look
 def_state_moving1 = patrol
 gather_items_enabled = false
