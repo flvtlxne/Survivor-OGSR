@@ -71,11 +71,15 @@ end
 
 
 function rnd_task_default_reward()
+	-- Survivor: за каждое циклическое задание Незнакомца ещё 1000 рублей на руки
+	dialogs.relocate_money(nil, 1000, "in")
 mod_achievements.reward_in_box(nil, 2, "lonl_house_invbox_3")
 news_manager.send_tip(db.actor, "lw_stranger_reward_tip", nil, "default", nil, nil)
 end
 
 function rnd_task_item_reward()
+	-- Survivor: за каждое циклическое задание Незнакомца ещё 1000 рублей на руки
+	dialogs.relocate_money(nil, 1000, "in")
 if db.actor:dont_has_info("lw_stranger_dead") then
 	mod_achievements.reward_in_box(nil, 2, "lonl_house_invbox_3")
 	mod_achievements.food_in_box(nil, 1, "lonl_house_invbox_3")
@@ -89,6 +93,8 @@ end
 end
 
 function rnd_task_art_reward()
+	-- Survivor: за каждое циклическое задание Незнакомца ещё 1000 рублей на руки
+	dialogs.relocate_money(nil, 1000, "in")
 if db.actor:dont_has_info("lw_stranger_dead") then
 	mod_achievements.reward_in_box(nil, 2, "lonl_house_invbox_3")
 	mod_achievements.food_in_box(nil, 1, "lonl_house_invbox_3")
