@@ -2677,3 +2677,31 @@ end
 function craft_has_item(actor, npc, p)
 	return p[1] ~= nil and mod_craft.has(p[1]) == true
 end
+
+-- Survivor: мародёры у оврага, которые держат Коляна, убиты или уже пропали из игры.
+-- Нужно, если трупы исчезли раньше, чем это заметила логика helicrash_alarmsnd_zone: иначе Колян навсегда остаётся пленником.
+function surv_razlom_maroders_gone(actor, npc)
+	local story_ids = {
+		"scenar_razlom_marouder_guard1", "scenar_razlom_marouder_guard2", "scenar_razlom_marouder_guard3",
+		"scenar_razlom_marouder_guard4", "scenar_razlom_marouder_guard5", "scenar_razlom_marouder_comandr"
+	}
+	local sim = alife()
+	local registry = story_objects.get_story_objects_registry()
+	local found_dead = false
+	for _, sid in ipairs(story_ids) do
+		local id = registry:get(sid)
+		local se_obj = id and sim:object(id)
+		if se_obj then
+			local obj = level.object_by_id(id)
+			if obj then
+				if obj:alive() then return false end
+			elseif se_obj:alive() then
+				return false
+			end
+			found_dead = true
+		end
+	end
+	-- все шестеро пропали: засчитываем, только если они уже были заспавнены.
+	-- Колян спавнится той же функцией (spawn_razlom_scenario_maroders), так что он есть, только если были и мародёры.
+	return found_dead or get_story_object_id("lw_newbie") ~= nil
+end

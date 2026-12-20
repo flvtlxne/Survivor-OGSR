@@ -1486,6 +1486,8 @@ function destroy_object(actor, obj, p)
 		local target_position, target_id, target_init = xr_remark.init_target(obj, target_str)
 		if target_id == nil then
 			printf("You are trying to set non-existant target [%s] for object [%s] in section [%s]", tostring(target_str), tostring(obj:name()), tostring(db.storage[obj:id()].active_section))
+			-- Survivor: объекта уже нет (например, труп убран), удалять нечего
+			return
 		end
 		sobj = alife():object(target_id)
 	end

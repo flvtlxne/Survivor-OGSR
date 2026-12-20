@@ -19,6 +19,8 @@ on_info = {+stranger_talk2 +forest_camp_fireplace +forest_camp_fireplace2 =actor
 ; Отбиваем заложника возле чёрного оврага:
 [sr_idle@3]
 on_info = {=is_dead(scenar_razlom_marouder_guard1) =story_object_exist(scenar_razlom_marouder_guard1) =is_dead(scenar_razlom_marouder_guard2) =story_object_exist(scenar_razlom_marouder_guard2) =is_dead(scenar_razlom_marouder_guard3) =story_object_exist(scenar_razlom_marouder_guard3) =is_dead(scenar_razlom_marouder_guard4) =story_object_exist(scenar_razlom_marouder_guard4) =is_dead(scenar_razlom_marouder_guard5) =story_object_exist(scenar_razlom_marouder_guard5) =is_dead(scenar_razlom_marouder_comandr) =story_object_exist(scenar_razlom_marouder_comandr)} sr_idle@4 %+scenario_razlom_marodrs_dead%
+; Survivor: страховка, если трупы мародёров исчезли до проверки выше
+on_info2 = {=surv_razlom_maroders_gone} sr_idle@4 %+scenario_razlom_marodrs_dead%
 
 ; Ведём заложника в убежище:
 [sr_idle@4]
